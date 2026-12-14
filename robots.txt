@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+
+# Korean tax / finance calculators
 Sitemap: https://neminiss.github.io/jeolse-etf-hub/sitemap.xml
+# English global tools
+Sitemap: https://neminiss.github.io/sitemap.xml

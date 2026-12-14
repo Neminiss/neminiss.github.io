@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Neminiss Global Tools</title>
+<meta name="description" content="Who runs Neminiss Global Tools, how the calculators are built and tested, where every rate comes from, and how corrections are handled.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://neminiss.github.io/en/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neminiss Global Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="About Neminiss Global Tools">
+<meta property="og:description" content="Who runs Neminiss Global Tools, how the calculators are built and tested, where every rate comes from, and how corrections are handled.">
+<meta property="og:url" content="https://neminiss.github.io/en/about.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="About Neminiss Global Tools">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "About Neminiss Global Tools",
+  "url": "https://neminiss.github.io/en/about.html",
+  "inLanguage": "en",
+  "isPartOf": { "@type": "WebSite", "name": "Neminiss Global Tools", "url": "https://neminiss.github.io/en/" },
+  "dateModified": "2026-12-14"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/en/"><span class="mark" aria-hidden="true">N</span>Neminiss Global Tools</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">All tools</a>
+      <a href="/en/about.html" aria-current="page">About</a>
+      <a href="/en/privacy.html">Privacy</a>
+      <a href="/en/terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container" style="max-width:820px">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Global Tools</a><span aria-hidden="true">/</span>About</nav>
+    <section class="hero" style="padding-bottom:0">
+      <h1>About this site</h1>
+      <p style="color:var(--muted);font-size:0.9rem">Updated December 14, 2026</p>
+    </section>
+
+    <div class="prose">
+      <p>Neminiss Global Tools is a small, independent collection of calculators for people who run a business on the internet — freelancers, indie developers, and founders selling software. It is built and maintained by an individual, not a company, and it stays deliberately narrow: a handful of tools that answer a specific money question well, rather than a portal of thin pages.</p>
+
+      <h2>Why it exists</h2>
+      <p>The same three questions come up constantly when you work for yourself:</p>
+      <ul>
+        <li><strong>What will this AI feature cost at scale?</strong> Token pricing is quoted per million tokens, but the decision is always “per month at my volume, on this model.”</li>
+        <li><strong>What does a 1099 income actually leave me?</strong> The self-employment tax, the QBI deduction and quarterly estimates interact, and the order of the steps changes the answer.</li>
+        <li><strong>Does a customer pay back what it cost to win them?</strong> LTV:CAC and payback are simple formulas that are easy to compute wrongly with revenue instead of gross margin.</li>
+      </ul>
+      <p>Each tool here answers one of them on a single screen, shows the arithmetic, and prints the date its inputs were checked.</p>
+
+      <h2>How the tools are built</h2>
+      <p>The site is static HTML, CSS and JavaScript, served from GitHub Pages. There is no backend, no database and no account system: the calculation engines run entirely in your browser. That is a privacy choice as much as an engineering one — the figures you enter are the most sensitive part of a tool like this, and they never leave your device.</p>
+      <p>Each calculator engine is a separate, pure JavaScript module with no dependency on the page. Before publication, every engine runs through an automated test suite covering the base case, edge cases (no profit, zero customers, wage-base limits, tiered pricing) and the arithmetic against IRS worksheets and provider price lists. When a rate changes, the number, the test and the visible “checked on” date change together.</p>
+
+      <h2>Where the numbers come from</h2>
+      <ul>
+        <li><strong>AI API prices</strong> — the public pricing pages of OpenAI, Anthropic and Google (AI Studio), read on December 14, 2026. Legacy models still in production are listed alongside current flagships so the comparison stays honest.</li>
+        <li><strong>US tax figures</strong> — IRS Revenue Procedure 2025-32 for tax year 2026 and Revenue Procedure 2026-35 for tax year 2027, plus the Social Security Administration’s contribution and benefit base and the Form 1040-ES and Schedule SE instructions.</li>
+        <li><strong>SaaS benchmarks</strong> — the 2026 Benchmarkit SaaS &amp; AI Metrics report, based on 342 companies and CY2025 data.</li>
+        <li><strong>Korean tools</strong> — the tax, loan, insurance and ETF calculators at <a href="https://neminiss.github.io/">neminiss.github.io</a> use Korean tax law, Financial Services Commission rules and KRX data, and are published in Korean.</li>
+      </ul>
+
+      <h2>What this site will not do</h2>
+      <p>It will not tell you what to invest in, which entity to form, or how to price your product. It will not ask for your email, your tax file or your bank details. It will not pretend an estimate is a filing. The tools are meant to make you better prepared for a conversation with an accountant, a lawyer or your own spreadsheets.</p>
+
+      <h2>Corrections</h2>
+      <p>Pricing pages change quietly and tax rules change loudly; both can leave a number stale. If you find an error or an out-of-date rate, write to <a href="mailto:deathyo3@gmail.com">deathyo3@gmail.com</a> with the tool, the figure and the source you are comparing against. Verified corrections are applied and reflected in the page’s update date. Reports are welcome in English or Korean.</p>
+
+      <h2>Independence</h2>
+      <p>The site carries advertising through Google AdSense and has no affiliate relationship with OpenAI, Anthropic, Google or any tax-software vendor. No provider pays for placement in a comparison table, and the order of models in the AI cost table is decided by price, not by partnership.</p>
+
+      <p style="margin-top:2em;font-size:0.85rem;color:var(--muted)">See also: <a href="/en/privacy.html">Privacy Policy</a> · <a href="/en/terms.html">Terms of Use</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="Site">
+      <a href="/en/">All tools</a>
+      <a href="/en/about.html">About</a>
+      <a href="/en/privacy.html">Privacy Policy</a>
+      <a href="/en/terms.html">Terms of Use</a>
+      <a href="mailto:deathyo3@gmail.com">Contact</a>
+      <a href="https://neminiss.github.io/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <p>© 2026 Neminiss Global Tools.</p>
+  </div>
+</footer>
+</body>
+</html>

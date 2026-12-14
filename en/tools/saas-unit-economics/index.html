@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaaS LTV, CAC Payback &amp; ROI Calculator (2026 Benchmarks)</title>
+<meta name="description" content="Calculate LTV:CAC, CAC payback in months, break-even customers and Rule of 40 from your MRR, margin, churn and CAC — with 2026 SaaS benchmarks.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/en/tools/saas-unit-economics/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neminiss Global Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="SaaS LTV, CAC Payback &amp; ROI Calculator">
+<meta property="og:description" content="Is your go-to-market paying for itself? LTV:CAC, payback months and break-even customers from your own MRR and churn.">
+<meta property="og:url" content="https://neminiss.github.io/en/tools/saas-unit-economics/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SaaS LTV, CAC Payback &amp; ROI Calculator">
+<meta name="twitter:description" content="LTV:CAC, CAC payback, break-even customers and Rule of 40 with 2026 SaaS benchmarks.">
+
+<link rel="alternate" hreflang="ko" href="https://neminiss.github.io/">
+<link rel="alternate" hreflang="en" href="https://neminiss.github.io/en/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/en/tools/saas-unit-economics/#app",
+      "name": "SaaS ROI, CAC Payback & LTV Calculator",
+      "url": "https://neminiss.github.io/en/tools/saas-unit-economics/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "FinancialCalculator",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Calculate SaaS unit economics from MRR, customers, gross margin, churn and CAC: ARPA, gross-margin LTV, LTV:CAC ratio, CAC payback months, break-even customers, blended CAC ratio, Magic Number and Rule of 40, benchmarked against 2026 B2B SaaS medians.",
+      "featureList": [
+        "Gross-margin LTV and LTV:CAC ratio",
+        "CAC payback in months, with revenue-basis payback",
+        "CAC derived from sales and marketing spend and new customers",
+        "Break-even customer count and months to reach it",
+        "Net revenue retention, Rule of 40, Magic Number, blended CAC ratio",
+        "Sensitivity grid of LTV:CAC across churn and CAC multiples"
+      ],
+      "dateModified": "2026-12-14"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/en/tools/saas-unit-economics/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a good LTV:CAC ratio for SaaS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The long-standing rule of thumb is 3:1 or better. In the 2026 Benchmarkit data the median B2B SaaS company reports 4.1×, the top quartile 7.8×, and the bottom quartile 1.1×. Below 3× you are usually spending too much to acquire a customer or losing them too fast; above 8× often means you are underinvesting in growth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is CAC payback calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CAC payback in months = customer acquisition cost ÷ monthly gross profit per customer, where monthly gross profit is ARPA × gross margin. It answers how many months of margin it takes to earn back the cost of winning the customer. The 2026 median is 16 months; top-quartile companies recover CAC in 6 months or less."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should LTV use revenue or gross margin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gross margin. Revenue-based LTV overstates the value of a customer whenever delivery costs are material, which is especially true for AI-heavy or services-heavy products. LTV = ARPA × gross margin ÷ monthly churn. Use the same gross-margin basis in the CAC payback so the two numbers tell a consistent story."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which churn figure should I enter — logo or revenue churn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter logo churn to measure customer lifetime, and add monthly expansion as a percentage of MRR if upgrades and seat growth are real. The calculator divides by net revenue churn (churn minus expansion), which is the economically correct denominator for LTV when expansion is meaningful. For a steady-state view, compare the resulting net revenue retention with the 102% median."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What counts as CAC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fully loaded sales and marketing cost — salaries, commissions, tools, agencies and paid media — divided by the new customers won in the same period. If you only count ad spend you will understate CAC and overstate LTV:CAC. Include the costs of the people who close deals, and match the period to when the customers were actually acquired."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should payback be for SMB versus enterprise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Segment matters. Companies with average contract value under $5,000 report a median payback of 11 months, while $50,000–$100,000 ACV deals run about 22 months because of longer cycles and field sales costs. A 20-month payback on $80,000 contracts is normal; the same on a $200-a-month plan is a warning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Rule of 40?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Annual revenue growth rate plus free-cash-flow margin should exceed 40%. A company growing 30% with a 15% margin scores 45 and passes; one growing 10% with a −20% margin scores −10 and does not. It is a rough check that growth is not being bought at any price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it handle expansion and net revenue retention?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enter monthly expansion as a percentage of MRR and the calculator reports net revenue retention (1 − churn + expansion) and uses net revenue churn for lifetime, so a product that expands faster than it churns gets a longer, defensible lifetime instead of an infinite one."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Global Tools", "item": "https://neminiss.github.io/en/" },
+        { "@type": "ListItem", "position": 2, "name": "SaaS ROI, CAC Payback & LTV Calculator", "item": "https://neminiss.github.io/en/tools/saas-unit-economics/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/en/"><span class="mark" aria-hidden="true">N</span>Neminiss Global Tools</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">All tools</a>
+      <a href="/en/tools/ai-token-cost/">AI API cost</a>
+      <a href="/en/tools/freelance-tax/">Freelancer tax</a>
+      <a href="/en/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Global Tools</a><span aria-hidden="true">/</span>SaaS ROI, CAC Payback &amp; LTV Calculator
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">B2B SaaS · unit economics</span>
+      <h1>SaaS ROI, CAC Payback &amp; LTV Calculator</h1>
+      <p class="lead">Is your go-to-market paying for itself? Enter MRR, customers, gross margin, churn and acquisition cost to get LTV:CAC, CAC payback in months, break-even customers and Rule of 40 — with every number placed against 2026 B2B SaaS benchmarks.</p>
+      <p style="font-size:0.85rem;color:var(--muted)">Benchmarks: Benchmarkit 2026 SaaS &amp; AI Metrics (CY2025 data) · updated <strong>December 14, 2026</strong></p>
+    </section>
+
+    <section class="calc" aria-label="SaaS unit economics calculator">
+      <div class="panel">
+        <h2>Your numbers</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="mrr">MRR</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="mrr" type="number" min="0" step="500" value="50000" inputmode="numeric"></div>
+            </div>
+            <div class="field">
+              <label for="customers">Active customers</label>
+              <div class="input-wrap"><input id="customers" type="number" min="0" step="10" value="500" inputmode="numeric"></div>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="grossMargin">Gross margin</label>
+              <div class="input-wrap"><input id="grossMargin" type="number" min="1" max="99" step="1" value="80" inputmode="decimal"><span class="suffix">%</span></div>
+              <p class="hint">Revenue minus hosting, support and delivery cost.</p>
+            </div>
+            <div class="field">
+              <label for="monthlyChurn">Monthly logo churn</label>
+              <div class="input-wrap"><input id="monthlyChurn" type="number" min="0.1" max="20" step="0.1" value="2" inputmode="decimal"><span class="suffix">%</span></div>
+              <p class="hint">Customers lost per month ÷ customers at start.</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="cac">CAC per customer</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="cac" type="number" min="0" step="50" value="1000" inputmode="numeric"></div>
+              <p class="hint">Fully loaded sales &amp; marketing cost per new customer.</p>
+            </div>
+            <div class="field">
+              <label for="monthlyExpansion">Monthly expansion</label>
+              <div class="input-wrap"><input id="monthlyExpansion" type="number" min="0" max="20" step="0.1" value="0" inputmode="decimal"><span class="suffix">%</span></div>
+              <p class="hint">Upgrade and seat-growth MRR as % of MRR.</p>
+            </div>
+          </div>
+
+          <details style="margin-top:6px">
+            <summary style="cursor:pointer;font-weight:700;font-size:0.92rem">More options — spend, operating cost, growth</summary>
+            <div style="margin-top:14px">
+              <div class="grid cols-2" style="gap:12px">
+                <div class="field">
+                  <label for="smSpend">Monthly sales &amp; marketing spend</label>
+                  <div class="input-wrap"><span class="prefix">$</span><input id="smSpend" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+                  <p class="hint">If both this and new customers are filled in, CAC is calculated from them.</p>
+                </div>
+                <div class="field">
+                  <label for="newCustomersPerMonth">New customers per month</label>
+                  <div class="input-wrap"><input id="newCustomersPerMonth" type="number" min="0" step="1" value="0" inputmode="numeric"></div>
+                </div>
+              </div>
+              <div class="field">
+                <label for="monthlyOpex">Monthly operating cost (excl. S&amp;M)</label>
+                <div class="input-wrap"><span class="prefix">$</span><input id="monthlyOpex" type="number" min="0" step="1000" value="0" inputmode="numeric"></div>
+                <p class="hint">Payroll, tools and overhead — used for break-even customers.</p>
+              </div>
+              <div class="grid cols-2" style="gap:12px">
+                <div class="field">
+                  <label for="arrGrowth">Annual ARR growth</label>
+                  <div class="input-wrap"><input id="arrGrowth" type="number" min="-100" max="300" step="1" value="0" inputmode="decimal"><span class="suffix">%</span></div>
+                </div>
+                <div class="field">
+                  <label for="fcfMargin">Free-cash-flow margin</label>
+                  <div class="input-wrap"><input id="fcfMargin" type="number" min="-100" max="100" step="1" value="0" inputmode="decimal"><span class="suffix">%</span></div>
+                  <p class="hint">Both feed Rule of 40.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label">LTV : CAC</p>
+          <p class="value" id="ltvCac">—</p>
+          <p class="sub" id="ltvSub">—</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">CAC payback</p><p class="v" id="payback">—</p><p class="n">months of gross profit</p></div>
+          <div class="kpi"><p class="k">LTV per customer</p><p class="v" id="ltv">—</p></div>
+          <div class="kpi"><p class="k">ARPA</p><p class="v" id="arpa">—</p><p class="n">per month</p></div>
+          <div class="kpi"><p class="k">Payback vs median</p><p class="v" id="paybackVs">—</p><p class="n">16-month benchmark</p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </section>
+
+    <h2>Sensitivity: LTV:CAC across churn and CAC</h2>
+    <p>Unit economics rarely move one input at a time. The grid holds your ARPA, gross margin and expansion fixed, then varies logo churn by row and CAC by column, so you can see how much room a plan has before the ratio falls under 3×.</p>
+    <div class="table-wrap">
+      <table id="sensTable">
+        <caption>LTV:CAC ratio. Green ≥ 3×, amber 1–3×, red &lt; 1×. Bold column is your current CAC.</caption>
+        <thead><tr id="sensHead"></tr></thead>
+        <tbody id="sensBody"></tbody>
+      </table>
+    </div>
+
+    <div class="prose">
+      <h2>How the numbers are calculated</h2>
+      <pre class="formula">ARPA                = MRR ÷ customers
+gross profit/account = ARPA × gross margin
+LTV                 = ARPA × gross margin ÷ monthly churn
+LTV:CAC             = LTV ÷ CAC
+CAC payback (months) = CAC ÷ (ARPA × gross margin)
+net revenue retention = 1 − churn + expansion</pre>
+      <p>If you also enter monthly sales and marketing spend and new customers, CAC becomes spend ÷ new customers, and two extra diagnostics appear: the <strong>blended CAC ratio</strong> (sales and marketing spend per dollar of new ARR, median $1.30) and the <strong>Magic Number</strong> (new ARR ÷ sales and marketing spend, median 1.37). Above 1.0 on the Magic Number means you should probably be spending more; below 0.75 means the channel is not working yet.</p>
+      <p>Expansion changes the denominator. With 2% monthly churn and 0.5% expansion, net revenue churn is 1.5% and the average lifetime extends from 50 to 67 months — which is exactly why net revenue retention above 100% is worth so much.</p>
+
+      <h2>2026 benchmarks to read against</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Benchmarkit 2026 SaaS &amp; AI Metrics, 342 companies; medians and top quartile.</caption>
+          <thead><tr><th scope="col">Metric</th><th scope="col" class="num">Median</th><th scope="col" class="num">Top quartile</th><th scope="col">What it means</th></tr></thead>
+          <tbody>
+            <tr><td>CAC payback</td><td class="num">16 months</td><td class="num">≤ 6 months</td><td>Faster payback frees capital to grow</td></tr>
+            <tr><td>LTV : CAC</td><td class="num">4.1×</td><td class="num">7.8×</td><td>Bottom quartile sits at 1.1×</td></tr>
+            <tr><td>Gross revenue retention</td><td class="num">84%</td><td class="num">&gt; 91%</td><td>Retention without expansion</td></tr>
+            <tr><td>Net revenue retention</td><td class="num">102%</td><td class="num">110%</td><td>Existing accounts grow on their own</td></tr>
+            <tr><td>Gross margin</td><td class="num">76%</td><td class="num">84%</td><td>Delivery cost eats LTV when low</td></tr>
+            <tr><td>Blended CAC ratio</td><td class="num">$1.30</td><td class="num">$1.08</td><td>S&amp;M per $1 of new ARR</td></tr>
+            <tr><td>Magic Number</td><td class="num">1.37</td><td class="num">&gt; 1.0</td><td>New ARR per S&amp;M dollar</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Payback also depends on contract size. Companies with ACV under $5,000 report an 11-month median payback and 98% net revenue retention; $50,000–$100,000 ACV deals run about 22 months with 105% NRR. Judge your payback against your segment, not the all-company average.</p>
+
+      <h2>What actually improves unit economics</h2>
+      <ol>
+        <li><strong>Raise price before raising spend.</strong> A 10% price increase lifts gross profit per account by 10% and cuts payback by about a month at these inputs, with no change in churn assumptions.</li>
+        <li><strong>Fix early-life churn first.</strong> Churn in months 1–3 destroys the payback curve. Onboarding and activation work usually beats new acquisition channels in ROI.</li>
+        <li><strong>Make expansion a product feature.</strong> Seat growth, usage tiers and annual prepay raise net revenue retention, which extends lifetime without any acquisition cost.</li>
+        <li><strong>Cut delivery cost where it is invisible.</strong> Hosting, support tiers and AI inference are the usual gross-margin leaks; a 76% margin instead of 84% costs roughly 10% of LTV.</li>
+        <li><strong>Watch payback, not just LTV:CAC.</strong> A healthy ratio on a 40-month payback still starves the business of cash. The 16-month median exists for a reason.</li>
+      </ol>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>What is a good LTV:CAC ratio for SaaS?</summary>
+          <p>3:1 or better is the classic rule. The 2026 median is 4.1×, the top quartile 7.8×, the bottom quartile 1.1×. Below 3× you are overpaying for customers or losing them too fast; above 8× often means you are underinvesting in growth.</p></details>
+        <details><summary>How is CAC payback calculated?</summary>
+          <p>CAC ÷ monthly gross profit per customer, where monthly gross profit = ARPA × gross margin. The 2026 median is 16 months; top-quartile companies recover CAC in six months or less.</p></details>
+        <details><summary>Should LTV use revenue or gross margin?</summary>
+          <p>Gross margin, always. Revenue-based LTV overstates value whenever delivery costs matter — particularly for AI-heavy products. Keep LTV and payback on the same margin basis.</p></details>
+        <details><summary>Which churn figure should I enter — logo or revenue churn?</summary>
+          <p>Logo churn for customer lifetime, plus monthly expansion if upgrades are real. The calculator divides by net revenue churn (churn − expansion), and reports net revenue retention so you can compare with the 102% median.</p></details>
+        <details><summary>What counts as CAC?</summary>
+          <p>Fully loaded sales and marketing cost — salaries, commissions, tools, agencies, media — divided by customers won in the same period. Ad spend alone understates CAC and flatters the ratio.</p></details>
+        <details><summary>How long should payback be for SMB versus enterprise?</summary>
+          <p>Under $5,000 ACV, the median is 11 months; $50,000–$100,000 ACV runs about 22 months because of longer cycles and field sales. Judge against your segment.</p></details>
+        <details><summary>What is the Rule of 40?</summary>
+          <p>ARR growth plus free-cash-flow margin should exceed 40. Growing 30% at a 15% margin scores 45 and passes; growing 10% at −20% scores −10 and does not.</p></details>
+        <details><summary>Does it handle expansion and net revenue retention?</summary>
+          <p>Yes — enter monthly expansion as a percentage of MRR. The result shows net revenue retention and uses net revenue churn for lifetime, so a product expanding faster than it churns gets a defensible longer lifetime.</p></details>
+      </div>
+
+      <h2>Related tools</h2>
+      <div class="grid cols-2">
+        <a class="card tool-card" href="/en/tools/ai-token-cost/">
+          <span class="tag">AI / LLM</span>
+          <h3>AI API Token Cost Calculator</h3>
+          <p>Inference cost per customer is a gross-margin line — price it exactly.</p>
+          <span class="go">Open calculator →</span>
+        </a>
+        <a class="card tool-card" href="/en/tools/freelance-tax/">
+          <span class="tag">Tax</span>
+          <h3>US Freelancer &amp; 1099 Tax Calculator</h3>
+          <p>What the founder keeps after self-employment tax and QBI.</p>
+          <span class="go">Open calculator →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="Site">
+      <a href="/en/">All tools</a>
+      <a href="/en/about.html">About</a>
+      <a href="/en/privacy.html">Privacy Policy</a>
+      <a href="/en/terms.html">Terms of Use</a>
+      <a href="mailto:deathyo3@gmail.com">Contact</a>
+    </nav>
+    <p class="disclaimer">Benchmarks come from the 2026 Benchmarkit SaaS &amp; AI Metrics report (CY2025 data, 342 companies) and are medians or quartiles, not targets. Results are estimates for planning and are not investment, accounting or legal advice.</p>
+    <p>© 2026 Neminiss Global Tools. Calculations run in your browser.</p>
+  </div>
+</footer>
+
+<script src="calc.js"></script>
+<script>
+(function () {
+  "use strict";
+  var S = window.SaaSUnitEconomics;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function money(n, digits) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var d = digits === undefined ? (Math.abs(n) >= 100 ? 0 : 2) : digits;
+    return (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function months(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    return (n >= 100 ? Math.round(n) : n.toFixed(1)) + " mo";
+  }
+
+  function readInputs() {
+    return {
+      mrr: parseFloat($("mrr").value) || 0,
+      customers: parseFloat($("customers").value) || 0,
+      grossMargin: parseFloat($("grossMargin").value) || 80,
+      monthlyChurn: parseFloat($("monthlyChurn").value) || 2,
+      monthlyExpansion: parseFloat($("monthlyExpansion").value) || 0,
+      cac: parseFloat($("cac").value) || 0,
+      smSpend: parseFloat($("smSpend").value) || 0,
+      newCustomersPerMonth: parseFloat($("newCustomersPerMonth").value) || 0,
+      monthlyOpex: parseFloat($("monthlyOpex").value) || 0,
+      arrGrowth: parseFloat($("arrGrowth").value) || 0,
+      fcfMargin: parseFloat($("fcfMargin").value) || 0
+    };
+  }
+
+  function ratioClass(v) {
+    if (v === null) return "";
+    if (v >= 3) return "tag-good";
+    if (v >= 1) return "tag-warn";
+    return "tag-bad";
+  }
+
+  function render() {
+    var r = S.compute(readInputs());
+
+    // headline
+    var ltvCacText = r.ltvCac === null ? "—" : r.ltvCac.toFixed(2) + "×";
+    $("ltvCac").textContent = ltvCacText;
+    var verdictLabel = { healthy: "healthy — above the 3× rule", watch: "thin — below the 3× rule", losing: "losing money on each customer", unknown: "add CAC to see the ratio" }[r.ltvCacVerdict];
+    $("ltvSub").textContent = (r.ltv !== null ? money(r.ltv) + " lifetime value vs " + money(r.cac) + " CAC" : "enter customers, MRR and CAC") + " · " + verdictLabel;
+
+    $("payback").textContent = months(r.paybackMonths);
+    $("ltv").textContent = money(r.ltv);
+    $("arpa").textContent = money(r.arpa, 2);
+
+    var vs = "";
+    if (r.paybackMonths !== null) {
+      var delta = r.benchmarks.cacPaybackMedian - r.paybackMonths;
+      vs = delta >= 0 ? Math.round(delta) + " mo faster" : Math.round(-delta) + " mo slower";
+    }
+    $("paybackVs").textContent = vs || "—";
+
+    // breakdown
+    var rows = [
+      ["MRR / ARR", money(r.mrr) + " / " + money(r.arr)],
+      ["ARPA", money(r.arpa, 2)],
+      ["Gross profit per account", money(r.grossProfitPerAccount, 2) + " (" + r.grossMarginPct + "% margin)"],
+      ["Monthly gross profit", money(r.monthlyGrossProfit)],
+      ["Average lifetime", months(r.lifetimeMonths)],
+      ["LTV (" + r.ltvBasis + ")", money(r.ltv)],
+      ["CAC" + (r.cacFromSpend !== null ? " (from spend ÷ new customers)" : ""), money(r.cac)],
+      ["LTV : CAC", r.ltvCac === null ? "—" : r.ltvCac.toFixed(2) + "×"],
+      ["CAC payback", months(r.paybackMonths)],
+      ["Payback on revenue basis", months(r.revenuePaybackMonths)],
+      ["Return on CAC over lifetime", r.cacRoiMultiple === null ? "—" : (r.cacRoiMultiple * 100).toFixed(0) + "%"],
+      ["MRR churned per month", money(r.churnedMrrPerMonth)],
+      ["Net revenue retention", r.netRevenueRetention.toFixed(1) + "%"]
+    ];
+    if (r.blendedCacRatio !== null) rows.push(["Blended CAC ratio (S&M ÷ new ARR)", "$" + r.blendedCacRatio.toFixed(2)]);
+    if (r.magicNumber !== null) rows.push(["Magic Number", r.magicNumber.toFixed(2)]);
+    if (r.breakEvenCustomers !== null) rows.push(["Break-even customers", Math.ceil(r.breakEvenCustomers).toLocaleString("en-US")]);
+    if (r.breakEvenMonths !== null) rows.push(["Months to break-even at current new customers", r.breakEvenMonths === 0 ? "already there" : r.breakEvenMonths.toFixed(1)]);
+    if (r.arrGrowth !== 0 || r.fcfMargin !== 0) rows.push(["Rule of 40", r.ruleOf40.toFixed(0) + (r.ruleOf40 >= 40 ? " — passes" : " — below 40")]);
+
+    var html = "";
+    rows.forEach(function (row) {
+      html += '<div class="brow"><span class="k">' + row[0] + '</span><span class="v">' + row[1] + "</span></div>";
+    });
+    $("breakdown").innerHTML = html;
+
+    // verdict
+    var v = $("verdict");
+    if (r.paybackMonths === null) {
+      v.className = "verdict warn";
+      v.innerHTML = "<strong>Add your numbers:</strong> MRR, customers, churn and CAC are enough to produce LTV:CAC and payback.";
+    } else if (r.paybackVerdict === "top") {
+      v.className = "verdict good";
+      v.innerHTML = "<strong>Top-quartile payback.</strong> Recovering CAC in " + months(r.paybackMonths) +
+        " is better than 75% of B2B SaaS companies (median 16 months). With a " + ltvCacText +
+        " ratio, the constraint on growth is likely sales capacity, not unit economics.";
+    } else if (r.paybackVerdict === "strong") {
+      v.className = "verdict good";
+      v.innerHTML = "<strong>Strong payback.</strong> " + months(r.paybackMonths) + " is inside the 12-month target zone, well ahead of the 16-month median. LTV:CAC of " + ltvCacText + " supports more spending on acquisition.";
+    } else if (r.paybackVerdict === "ok") {
+      v.className = "verdict warn";
+      v.innerHTML = "<strong>Workable, not comfortable.</strong> " + months(r.paybackMonths) +
+        " sits just past the 12-month target and near the 16-month median. Cutting CAC by 20% or raising price 10% would bring payback under a year.";
+    } else if (r.paybackVerdict === "watch") {
+      v.className = "verdict warn";
+      v.innerHTML = "<strong>Cash-hungry.</strong> " + months(r.paybackMonths) +
+        " to recover CAC means growth consumes cash for almost two years. Fix churn or CAC before adding spend; the median is 16 months.";
+    } else {
+      v.className = "verdict bad";
+      v.innerHTML = "<strong>Payback is too long.</strong> " + months(r.paybackMonths) +
+        " (bottom quartile is 24+ months) means each new customer ties up cash for years. Either the price is too low, margin too thin, or CAC too high.";
+    }
+
+    // sensitivity table
+    var head = '<th scope="col">Monthly churn</th>';
+    r.cacMultiples.forEach(function (m) {
+      var label = m === 1 ? "Now (" + money(r.cac) + ")" : m + "× (" + money(r.cac * m) + ")";
+      head += '<th scope="col" class="num">' + label + "</th>";
+    });
+    $("sensHead").innerHTML = head;
+    var body = "";
+    r.sensitivity.forEach(function (row) {
+      body += "<tr><td>" + row.churn + "%</td>";
+      row.cells.forEach(function (cell) {
+        body += '<td class="num ' + ratioClass(cell) + '">' + (cell === null ? "—" : cell.toFixed(1) + "×") + "</td>";
+      });
+      body += "</tr>";
+    });
+    $("sensBody").innerHTML = body;
+  }
+
+  ["mrr", "customers", "grossMargin", "monthlyChurn", "monthlyExpansion", "cac", "smSpend",
+   "newCustomersPerMonth", "monthlyOpex", "arrGrowth", "fcfMargin"].forEach(function (id) {
+    $(id).addEventListener("input", render);
+    $(id).addEventListener("change", render);
+  });
+
+  $("calcForm").addEventListener("reset", function () { setTimeout(render, 0); });
+
+  render();
+})();
+</script>
+</body>
+</html>

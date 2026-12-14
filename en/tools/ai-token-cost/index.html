@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI API Token Cost Calculator — GPT-6, Claude 5, Gemini 4 (2026)</title>
+<meta name="description" content="Estimate LLM API spend per request, month and year across 21 models, with prompt-cache savings and Batch API discounts. December 2026 list prices.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/en/tools/ai-token-cost/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neminiss Global Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="AI API Token Cost Calculator — 2026 LLM Pricing">
+<meta property="og:description" content="Work out what your LLM workload really costs: per request, per month, per year — across GPT-6, Claude 5, Claude 4.5 and Gemini 4.">
+<meta property="og:url" content="https://neminiss.github.io/en/tools/ai-token-cost/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI API Token Cost Calculator (2026)">
+<meta name="twitter:description" content="Compare 21 LLM models on your own token volumes, with prompt caching and batch pricing.">
+
+<link rel="alternate" hreflang="ko" href="https://neminiss.github.io/">
+<link rel="alternate" hreflang="en" href="https://neminiss.github.io/en/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/en/tools/ai-token-cost/#app",
+      "name": "AI API Token Cost Calculator",
+      "url": "https://neminiss.github.io/en/tools/ai-token-cost/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "CostCalculator",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Estimate LLM API spend from input and output tokens per request, request volume, prompt-cache hit rate and Batch API discounts, and compare 21 models from OpenAI, Anthropic and Google side by side.",
+      "featureList": [
+        "Per-request, monthly and annual cost for 21 models",
+        "Prompt caching savings from a cache-hit slider",
+        "Batch API 50% discount toggle",
+        "Tiered pricing for Claude Haiku 5.5 prompts over 100K tokens",
+        "Side-by-side comparison table sorted by monthly cost",
+        "Built-in token estimator from pasted text (≈4 characters per token)"
+      ],
+      "dateModified": "2026-12-14"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/en/tools/ai-token-cost/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How are LLM API tokens billed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every provider bills per million tokens, with separate prices for input (everything you send) and output (everything the model writes). On reasoning models, hidden reasoning tokens are billed as output tokens even though you never see them. This calculator applies exactly that split."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is cached input and how much does it save?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prompt caching stores a repeated prefix of your prompt, such as a system prompt or a long document, so later requests read it at a discount instead of paying full input price. In the December 2026 price lists a cache read costs roughly 2–10% of the normal input rate: $0.10 vs $2.00 per million on GPT-6.2 Sol, $0.20 vs $2.00 on Claude Sonnet 5.5, $0.075 vs $0.75 on Gemini 3.8 Flash."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the calculator include the cache write fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It prices cache reads only. Writing a prefix into the cache costs 1.25× the input rate on Anthropic's 5-minute cache and on newer OpenAI models (the 30-minute write), and it is charged once per cache creation, then again only when the cached prefix expires. For workloads that reuse one prompt thousands of times, the write fee is negligible; for a prompt used twice, it can cancel the saving."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my bill higher than the estimate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four common reasons: tokenizers differ (about 4 characters per token for English, but Claude 4.7 and later produce roughly 30% more tokens for the same text), reasoning tokens count as output, prompts above a model's base context move to a higher price tier, and extras such as data residency (+10%), priority or fast mode, and taxes are not included here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do GPT-4o, Claude and Gemini cost per million tokens right now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard list prices per million tokens: GPT-4o $2.50 input / $10.00 output; GPT-6.2 Sol $2.00 / $10.00; Claude Sonnet 5.5 $2.00 / $10.00; Claude Opus 5.5 $4.00 / $20.00; Claude Haiku 5.5 $0.10 / $0.50 for prompts up to 100K tokens; Gemini 4 Neon $3.00 / $15.00; Gemini 3.8 Flash $0.75 / $3.75 until December 31, 2026, then $1.50 / $7.50."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I reduce my monthly LLM bill?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put stable context in a cached prefix, send non-urgent work through the Batch API for a 50% discount, route easy requests to a small model and escalate only hard ones, cap max output tokens, and trim retrieved context before it reaches the prompt. On the same workload the gap between a flagship and a small model is often 20–80×, so model routing is usually the biggest lever."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is what I type sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every calculation runs in your browser with JavaScript. Nothing you type, paste or select is uploaded, stored or logged by this site."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Global Tools", "item": "https://neminiss.github.io/en/" },
+        { "@type": "ListItem", "position": 2, "name": "AI API Token Cost Calculator", "item": "https://neminiss.github.io/en/tools/ai-token-cost/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/en/"><span class="mark" aria-hidden="true">N</span>Neminiss Global Tools</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">All tools</a>
+      <a href="/en/tools/freelance-tax/">Freelancer tax</a>
+      <a href="/en/tools/saas-unit-economics/">SaaS metrics</a>
+      <a href="/en/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Global Tools</a><span aria-hidden="true">/</span>AI API Token Cost Calculator
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">AI / LLM cost planning</span>
+      <h1>AI API Token Cost Calculator</h1>
+      <p class="lead">Work out what your LLM feature costs before the invoice arrives. Enter tokens per request and request volume to get per-request, monthly and annual spend for 21 models from OpenAI, Anthropic and Google — with prompt-cache savings and Batch API discounts included.</p>
+      <p style="font-size:0.85rem;color:var(--muted)">List prices verified <strong>December 14, 2026</strong> · USD, excluding tax · all math runs in your browser</p>
+    </section>
+
+    <section class="calc" aria-label="Token cost calculator">
+      <div class="panel">
+        <h2>Your workload</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="field">
+            <label for="model">Model</label>
+            <select id="model"></select>
+            <p class="hint" id="modelHint">Flagship models cost 20–80× more per token than small models. Try the same workload on a mid-tier model before you commit.</p>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="inputTokens">Input tokens per request</label>
+              <div class="input-wrap"><input id="inputTokens" type="number" min="0" max="2000000" step="100" value="1500" inputmode="numeric"></div>
+              <p class="hint">System prompt + user message + retrieved context.</p>
+            </div>
+            <div class="field">
+              <label for="outputTokens">Output tokens per request</label>
+              <div class="input-wrap"><input id="outputTokens" type="number" min="0" max="200000" step="50" value="500" inputmode="numeric"></div>
+              <p class="hint">Answer length. Reasoning tokens count here too.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cacheHitRate">Prompt-cache hit rate — <span id="cacheVal">40%</span></label>
+            <div class="range-row">
+              <input id="cacheHitRate" type="range" min="0" max="100" step="5" value="40" aria-describedby="cacheHint">
+            </div>
+            <p class="hint" id="cacheHint">Share of input tokens served from a cached prefix. 0% means no caching.</p>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="requestsPerDay">Requests per day</label>
+              <div class="input-wrap"><input id="requestsPerDay" type="number" min="0" max="100000000" step="100" value="2000" inputmode="numeric"></div>
+            </div>
+            <div class="field">
+              <label for="daysPerMonth">Days per month</label>
+              <div class="input-wrap"><input id="daysPerMonth" type="number" min="1" max="31" step="1" value="30" inputmode="numeric"></div>
+            </div>
+          </div>
+
+          <label class="check"><input id="batch" type="checkbox"> Batch API pricing (50% off, asynchronous)</label>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">Reset to defaults</button>
+          </div>
+        </form>
+
+        <details style="margin-top:18px">
+          <summary style="cursor:pointer;font-weight:700">Estimate tokens from text</summary>
+          <div class="field" style="margin-top:12px">
+            <label for="textSample">Paste a sample prompt</label>
+            <textarea id="textSample" rows="4" style="width:100%;padding:10px 12px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:10px"></textarea>
+            <p class="hint" id="tokenEstimate">≈ 0 tokens (English rule of thumb: 4 characters per token).</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label">Estimated monthly cost</p>
+          <p class="value" id="monthlyCost">—</p>
+          <p class="sub" id="monthlySub">—</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">Cost per request</p><p class="v" id="perRequest">—</p></div>
+          <div class="kpi"><p class="k">Per 1,000 requests</p><p class="v" id="per1k">—</p></div>
+          <div class="kpi"><p class="k">Annual cost</p><p class="v" id="annualCost">—</p></div>
+          <div class="kpi"><p class="k">Cache savings / month</p><p class="v" id="cacheSaving">—</p><p class="n" id="cacheSavingPct"></p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+        <div class="verdict" id="cheapestNote"></div>
+      </div>
+    </section>
+
+    <h2>Same workload, every model</h2>
+    <p>The table prices your exact workload on all 21 models, cheapest first. Prices are USD per million tokens at standard tier.</p>
+    <div class="table-wrap">
+      <table id="cmpTable">
+        <caption id="cmpCaption">Monthly cost for the workload above.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Model</th>
+            <th scope="col">Provider</th>
+            <th scope="col" class="num">Input /1M</th>
+            <th scope="col" class="num">Output /1M</th>
+            <th scope="col" class="num">Per request</th>
+            <th scope="col" class="num">Monthly</th>
+            <th scope="col" class="num">vs selected</th>
+          </tr>
+        </thead>
+        <tbody id="cmpBody"></tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <p><strong>Reading the numbers.</strong> Estimates use public list prices and assume every request is the same size. A real bill also reflects prompt-cache write fees, long-context tiers, priority or fast-mode surcharges, failed and retried requests, and taxes. Treat this as a planning figure, not a quote.</p>
+    </div>
+
+    <div class="prose">
+      <h2>How the math works</h2>
+      <p>Every provider prices two flows separately, so the cost of one request is the sum of those flows:</p>
+      <pre class="formula">cost per request =
+  (fresh input tokens × input price
+   + cached input tokens × cached price
+   + output tokens × output price) ÷ 1,000,000
+
+monthly cost = cost per request × requests per day × days per month</pre>
+      <p>With a cache hit rate <em>h</em>, the input splits into <em>input × h</em> cached tokens and <em>input × (1 − h)</em> fresh tokens. With the Batch API switched on, all three token prices are multiplied by 0.5. Monthly cache savings are what those cached tokens would have cost at the full input rate minus what they cost at the cached rate.</p>
+      <p>Tiered models are handled individually: Claude Haiku 5.5 charges $0.50 per million input tokens instead of $0.10 once a single prompt passes 100,000 tokens, and Gemini 3.1 Pro charges double for prompts above 200,000 tokens. The calculator switches to the higher tier automatically when your input size crosses the line.</p>
+
+      <h3>What one request really looks like</h3>
+      <p>A typical chat feature sends a 400-token system prompt, 800 tokens of conversation history and a 300-token user message, then receives a 500-token answer: 1,500 input and 500 output tokens. At 2,000 requests per day that is 60,000 requests a month — the default in this calculator. On a small model the bill is tens of dollars; on a flagship reasoning model it can pass four figures. The comparison table exists to make that gap visible before you build on the expensive option.</p>
+
+      <h2>December 2026 price reference</h2>
+      <p>The calculator prices the models below. Sources: OpenAI API pricing, Anthropic Claude platform pricing, Google AI Studio Gemini pricing (all checked December 14, 2026).</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>USD per 1,000,000 tokens, standard tier, base context window.</caption>
+          <thead>
+            <tr><th scope="col">Model</th><th scope="col" class="num">Input</th><th scope="col" class="num">Cached input</th><th scope="col" class="num">Output</th><th scope="col" class="num">Cache write</th><th scope="col">Note</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="rowgroup" colspan="6" style="text-align:left;background:var(--surface-2)">OpenAI</th></tr>
+            <tr><td>GPT-6.3 Astra</td><td class="num">$8.00</td><td class="num">$0.40</td><td class="num">$40.00</td><td class="num">$10.00</td><td>Flagship reasoning</td></tr>
+            <tr><td>GPT-6.2 Sol</td><td class="num">$2.00</td><td class="num">$0.10</td><td class="num">$10.00</td><td class="num">$2.50</td><td>Balanced flagship</td></tr>
+            <tr><td>GPT-6.1 Terra</td><td class="num">$1.00</td><td class="num">$0.05</td><td class="num">$5.00</td><td class="num">$1.25</td><td>High-volume workhorse</td></tr>
+            <tr><td>GPT-6 Luna</td><td class="num">$0.10</td><td class="num">$0.01</td><td class="num">$0.50</td><td class="num">$0.125</td><td>Cheapest GPT-6</td></tr>
+            <tr><td>GPT-4.1</td><td class="num">$2.00</td><td class="num">$0.50</td><td class="num">$8.00</td><td class="num">—</td><td>Retires Jan 14, 2027</td></tr>
+            <tr><td>GPT-4o</td><td class="num">$2.50</td><td class="num">$1.25</td><td class="num">$10.00</td><td class="num">—</td><td>Retires Jan 14, 2027</td></tr>
+            <tr><td>GPT-4o mini</td><td class="num">$0.15</td><td class="num">$0.075</td><td class="num">$0.60</td><td class="num">—</td><td>Legacy small model</td></tr>
+            <tr><th scope="rowgroup" colspan="6" style="text-align:left;background:var(--surface-2)">Anthropic</th></tr>
+            <tr><td>Claude Fable 5.2</td><td class="num">$8.00</td><td class="num">$0.20</td><td class="num">$40.00</td><td class="num">$10.00</td><td>Top-end reasoning</td></tr>
+            <tr><td>Claude Opus 5.5</td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td class="num">$5.00</td><td>Agentic coding</td></tr>
+            <tr><td>Claude Sonnet 5.5</td><td class="num">$2.00</td><td class="num">$0.10</td><td class="num">$10.00</td><td class="num">$2.50</td><td>Best speed/intelligence mix</td></tr>
+            <tr><td>Claude Haiku 5.5</td><td class="num">$0.10</td><td class="num">$0.01</td><td class="num">$0.50</td><td class="num">$0.125</td><td>5× above 100K prompt tokens</td></tr>
+            <tr><td>Claude Opus 4.8</td><td class="num">$5.00</td><td class="num">$0.50</td><td class="num">$25.00</td><td class="num">$6.25</td><td>Previous-gen Opus</td></tr>
+            <tr><td>Claude Sonnet 4.5</td><td class="num">$3.00</td><td class="num">$0.30</td><td class="num">$15.00</td><td class="num">$3.75</td><td>Older tokenizer</td></tr>
+            <tr><td>Claude Haiku 4.5</td><td class="num">$1.00</td><td class="num">$0.10</td><td class="num">$5.00</td><td class="num">$1.25</td><td>Legacy high-volume</td></tr>
+            <tr><th scope="rowgroup" colspan="6" style="text-align:left;background:var(--surface-2)">Google</th></tr>
+            <tr><td>Gemini 4 Carbon</td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td class="num">—</td><td>Most capable; implicit cache only</td></tr>
+            <tr><td>Gemini 4 Neon</td><td class="num">$3.00</td><td class="num">$0.15</td><td class="num">$15.00</td><td class="num">—</td><td>1M-token context</td></tr>
+            <tr><td>Gemini 4 Hydrogen</td><td class="num">$1.50</td><td class="num">$0.075</td><td class="num">$7.50</td><td class="num">—</td><td>Everyday agentic work</td></tr>
+            <tr><td>Gemini 3.8 Flash</td><td class="num">$0.75</td><td class="num">$0.075</td><td class="num">$3.75</td><td class="num">—</td><td>Doubles on Jan 1, 2027</td></tr>
+            <tr><td>Gemini 3.1 Pro (preview)</td><td class="num">$2.00</td><td class="num">$0.20</td><td class="num">$12.00</td><td class="num">—</td><td>Double above 200K tokens</td></tr>
+            <tr><td>Gemini 3.5 Flash Lite</td><td class="num">$0.30</td><td class="num">$0.03</td><td class="num">$2.50</td><td class="num">—</td><td>Low-cost Flash tier</td></tr>
+            <tr><td>Gemini 3 Flash (preview)</td><td class="num">$0.50</td><td class="num">$0.05</td><td class="num">$3.00</td><td class="num">—</td><td>Legacy preview</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Five ways to cut an LLM bill that actually work</h2>
+      <ol>
+        <li><strong>Cache the stable prefix.</strong> A system prompt or policy document reused on every request is the cheapest token you can buy. At a 70% cache-hit rate on GPT-6.2 Sol, input cost falls from $2.00 to about $0.67 per million effective tokens.</li>
+        <li><strong>Route by difficulty.</strong> Send classification, extraction and short answers to a small model; escalate only the hard 10%. The price difference between GPT-6 Luna and GPT-6.3 Astra is 80× on input.</li>
+        <li><strong>Batch what can wait.</strong> Every major provider halves the price for asynchronous batch jobs. Overnight summarisation, backfills and evaluations belong there.</li>
+        <li><strong>Cap output length.</strong> Output usually costs 4–8× input, and reasoning models bill hidden tokens as output. A tight <code>max_tokens</code> and a shorter answer format usually save more than prompt trimming.</li>
+        <li><strong>Trim context before the prompt.</strong> Retrieved chunks are paid for on every call. Cutting retrieval from 10 documents to 4 often halves the bill without touching the model.</li>
+      </ol>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>How are LLM API tokens billed?</summary>
+          <p>Per million tokens, with separate input and output prices. Input is everything you send — system prompt, history, retrieved text, images transcribed to tokens. Output is everything the model writes, including hidden reasoning tokens on reasoning models.</p></details>
+        <details><summary>What is cached input and how much does it save?</summary>
+          <p>Prompt caching stores a repeated prompt prefix so later requests read it at a discount. In the December 2026 lists a cache read costs about 2–10% of the input price: $0.10 vs $2.00 per million on GPT-6.2 Sol, $0.20 vs $2.00 on Claude Sonnet 5.5, $0.075 vs $0.75 on Gemini 3.8 Flash.</p></details>
+        <details><summary>Does the calculator include the cache write fee?</summary>
+          <p>No — cache reads only. Writing a prefix costs 1.25× the input price on Anthropic's 5-minute cache and on newer OpenAI models, charged once per cache creation. If one prompt is reused thousands of times the write fee disappears in the noise; if it is reused twice, caching can cost more than it saves.</p></details>
+        <details><summary>Why is my bill higher than the estimate?</summary>
+          <p>Tokenizers differ — about four characters per token for English, but Claude 4.7 and later produce roughly 30% more tokens for the same text. Reasoning tokens bill as output, prompts above the base context jump to a higher tier, and surcharges (data residency +10%, priority or fast mode) and taxes are outside this model.</p></details>
+        <details><summary>What do GPT-4o, Claude and Gemini cost per million tokens right now?</summary>
+          <p>GPT-4o $2.50 in / $10.00 out; GPT-6.2 Sol $2.00 / $10.00; Claude Sonnet 5.5 $2.00 / $10.00; Claude Opus 5.5 $4.00 / $20.00; Claude Haiku 5.5 $0.10 / $0.50 up to 100K prompt tokens; Gemini 4 Neon $3.00 / $15.00; Gemini 3.8 Flash $0.75 / $3.75 until December 31, 2026, then $1.50 / $7.50.</p></details>
+        <details><summary>How do I reduce my monthly LLM bill?</summary>
+          <p>Cache the stable prefix, batch non-urgent work for 50% off, route easy requests to small models, cap output length, and trim retrieved context. Model routing is usually the largest single lever because per-token prices differ by 20–80×.</p></details>
+        <details><summary>Is what I type sent anywhere?</summary>
+          <p>No. All calculations run locally in your browser. Nothing is uploaded, stored or logged by this site.</p></details>
+      </div>
+
+      <h2>Related tools</h2>
+      <div class="grid cols-2">
+        <a class="card tool-card" href="/en/tools/saas-unit-economics/">
+          <span class="tag">B2B SaaS</span>
+          <h3>SaaS ROI, CAC Payback &amp; LTV Calculator</h3>
+          <p>Turn AI cost per customer into margin, payback and LTV:CAC.</p>
+          <span class="go">Open calculator →</span>
+        </a>
+        <a class="card tool-card" href="/en/tools/freelance-tax/">
+          <span class="tag">Tax</span>
+          <h3>US Freelancer &amp; 1099 Tax Calculator</h3>
+          <p>2026–2027 self-employment tax, QBI and quarterly estimates.</p>
+          <span class="go">Open calculator →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="Site">
+      <a href="/en/">All tools</a>
+      <a href="/en/about.html">About</a>
+      <a href="/en/privacy.html">Privacy Policy</a>
+      <a href="/en/terms.html">Terms of Use</a>
+      <a href="mailto:deathyo3@gmail.com">Contact</a>
+    </nav>
+    <p class="disclaimer">Prices are public list prices gathered from provider pricing pages on December 14, 2026 and can change without notice. Estimates are for planning only and are not a quote, invoice or financial advice. Verify current pricing with OpenAI, Anthropic or Google before committing to a budget.</p>
+    <p>© 2026 Neminiss Global Tools. Calculations run in your browser.</p>
+  </div>
+</footer>
+
+<script src="calc.js"></script>
+<script>
+(function () {
+  "use strict";
+  var A = window.AITokenCost;
+  var $ = function (id) { return document.getElementById(id); };
+
+  var DEFAULTS = {
+    model: "gpt-6.2-sol", inputTokens: 1500, outputTokens: 500,
+    cacheHitRate: 40, requestsPerDay: 2000, daysPerMonth: 30, batch: false
+  };
+
+  function fmtMoney(n, digits) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var d = digits;
+    if (d === undefined) {
+      if (n === 0) d = 2;
+      else if (Math.abs(n) < 0.01) d = 6;
+      else if (Math.abs(n) < 1) d = 4;
+      else d = 2;
+    }
+    return "$" + n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function fmtInt(n) {
+    return Math.round(n).toLocaleString("en-US");
+  }
+
+  // ---- populate the model select, grouped by provider ----
+  var sel = $("model");
+  var providers = ["OpenAI", "Anthropic", "Google"];
+  providers.forEach(function (provider) {
+    var group = document.createElement("optgroup");
+    group.label = provider;
+    A.CATALOG.filter(function (m) { return m.provider === provider; }).forEach(function (m) {
+      var opt = document.createElement("option");
+      opt.value = m.id;
+      opt.textContent = m.name + " — $" + m.input.toFixed(2) + " / $" + m.output.toFixed(2) + " per 1M";
+      group.appendChild(opt);
+    });
+    sel.appendChild(group);
+  });
+
+  function readParams() {
+    return {
+      model: sel.value,
+      inputTokens: parseFloat($("inputTokens").value) || 0,
+      outputTokens: parseFloat($("outputTokens").value) || 0,
+      cacheHitRate: (parseFloat($("cacheHitRate").value) || 0) / 100,
+      requestsPerDay: parseFloat($("requestsPerDay").value) || 0,
+      daysPerMonth: Math.min(31, Math.max(1, parseFloat($("daysPerMonth").value) || 30)),
+      batch: $("batch").checked
+    };
+  }
+
+  function render() {
+    var p = readParams();
+    $("cacheVal").textContent = Math.round(p.cacheHitRate * 100) + "%";
+
+    var model = A.getModel(p.model) || A.CATALOG[0];
+    var monthlyRequests = p.requestsPerDay * p.daysPerMonth;
+    var rc = A.requestCost(model, p);
+    var monthly = rc.total * monthlyRequests;
+
+    $("monthlyCost").textContent = fmtMoney(monthly, monthly >= 100 ? 0 : 2);
+    $("monthlySub").textContent = model.name + " · " + fmtInt(monthlyRequests) + " requests/month" +
+      (p.batch ? " · Batch pricing (50% off)" : "");
+    $("perRequest").textContent = fmtMoney(rc.total);
+    $("per1k").textContent = fmtMoney(rc.total * 1000, 2);
+    $("annualCost").textContent = fmtMoney(monthly * 12, monthly * 12 >= 1000 ? 0 : 2);
+    $("cacheSaving").textContent = fmtMoney(rc.cacheSavings * monthlyRequests, 2);
+    var noCacheMonthly = rc.noCacheTotal * monthlyRequests;
+    $("cacheSavingPct").textContent = noCacheMonthly > 0
+      ? Math.round((rc.cacheSavings * monthlyRequests / noCacheMonthly) * 100) + "% of the uncached bill"
+      : "";
+
+    var rows = [
+      ["Fresh input tokens", fmtInt(rc.freshTokens) + " × " + fmtMoney(rc.prices.input, 2) + "/1M", fmtMoney(rc.freshCost * monthlyRequests)],
+      ["Cached input tokens", fmtInt(rc.cachedTokens) + " × " + fmtMoney(rc.prices.cached, 2) + "/1M", fmtMoney(rc.cachedCost * monthlyRequests)],
+      ["Output tokens", fmtInt(p.outputTokens) + " × " + fmtMoney(rc.prices.output, 2) + "/1M", fmtMoney(rc.outputCost * monthlyRequests)]
+    ];
+    var html = "";
+    rows.forEach(function (r) {
+      html += '<div class="brow"><span class="k">' + r[0] + ' <span style="color:var(--muted);font-size:0.85em">(' + r[1] + ')</span></span><span class="v">' + r[2] + "</span></div>";
+    });
+    html += '<div class="brow"><span class="k">Total per request</span><span class="v">' + fmtMoney(rc.total) + "</span></div>";
+    if (p.batch) {
+      html += '<div class="brow"><span class="k">Batch discount applied</span><span class="v">−50%</span></div>';
+    }
+    html += '<div class="brow total"><span class="k">' + fmtInt(monthlyRequests) + ' requests / month</span><span class="v">' + fmtMoney(monthly, 2) + "</span></div>";
+    if (rc.prices.tier !== "standard") {
+      html += '<div class="brow"><span class="k">Price tier</span><span class="v">' + rc.prices.tier + "</span></div>";
+    }
+    $("breakdown").innerHTML = html;
+
+    // ---- full comparison ----
+    var sc = A.scenario(p);
+    var body = "";
+    sc.rows.forEach(function (row) {
+      var diff = row.monthly - monthly;
+      var diffText = row.id === model.id
+        ? "current"
+        : (diff < 0 ? "−" + fmtMoney(Math.abs(diff), 0) : "+" + fmtMoney(diff, 0));
+      body += '<tr' + (row.id === model.id ? ' class="is-selected"' : "") + ">" +
+        '<td>' + row.name + (row.badge === "legacy" ? ' <span style="color:var(--muted);font-size:0.8em">legacy</span>' : "") + "</td>" +
+        '<td>' + row.provider + "</td>" +
+        '<td class="num">' + fmtMoney(row.input, 2) + "</td>" +
+        '<td class="num">' + fmtMoney(row.output, 2) + "</td>" +
+        '<td class="num">' + fmtMoney(row.perRequest) + "</td>" +
+        '<td class="num">' + fmtMoney(row.monthly, row.monthly >= 100 ? 0 : 2) + "</td>" +
+        '<td class="num">' + diffText + "</td>" +
+        "</tr>";
+    });
+    $("cmpBody").innerHTML = body;
+    $("cmpCaption").textContent = "Monthly cost for " + fmtInt(monthlyRequests) +
+      " requests at " + fmtInt(p.inputTokens) + " input / " + fmtInt(p.outputTokens) +
+      " output tokens" + (p.cacheHitRate > 0 ? " (" + Math.round(p.cacheHitRate * 100) + "% cached)" : "") + ".";
+
+    var cheapest = sc.cheapest;
+    if (cheapest && cheapest.id !== model.id && cheapest.monthly < monthly) {
+      var save = monthly - cheapest.monthly;
+      $("cheapestNote").className = "verdict good";
+      $("cheapestNote").innerHTML = "<strong>Cheapest match:</strong> " + cheapest.name + " at " +
+        fmtMoney(cheapest.monthly, 2) + "/month — " + fmtMoney(save, 2) + " less per month (" +
+        fmtMoney(save * 12, 0) + "/year) on this workload. Check quality on your task before switching.";
+    } else if (cheapest && cheapest.id === model.id) {
+      $("cheapestNote").className = "verdict good";
+      $("cheapestNote").innerHTML = "<strong>Lowest cost on this workload.</strong> You are already on the cheapest of the 21 models at these token volumes.";
+    } else {
+      $("cheapestNote").className = "verdict warn";
+      $("cheapestNote").innerHTML = "<strong>Note:</strong> enter tokens and request volume above to see costs and the cheapest match.";
+    }
+  }
+
+  ["model", "inputTokens", "outputTokens", "cacheHitRate", "requestsPerDay", "daysPerMonth", "batch"].forEach(function (id) {
+    $(id).addEventListener("input", render);
+    $(id).addEventListener("change", render);
+  });
+
+  $("calcForm").addEventListener("reset", function () {
+    setTimeout(function () {
+      sel.value = DEFAULTS.model;
+      $("inputTokens").value = DEFAULTS.inputTokens;
+      $("outputTokens").value = DEFAULTS.outputTokens;
+      $("cacheHitRate").value = DEFAULTS.cacheHitRate;
+      $("requestsPerDay").value = DEFAULTS.requestsPerDay;
+      $("daysPerMonth").value = DEFAULTS.daysPerMonth;
+      $("batch").checked = DEFAULTS.batch;
+      render();
+    }, 0);
+  });
+
+  var sample = $("textSample");
+  sample.addEventListener("input", function () {
+    var chars = sample.value.length;
+    var tokens = Math.round(chars / 4);
+    $("tokenEstimate").textContent = "≈ " + tokens.toLocaleString("en-US") +
+      " tokens (" + chars.toLocaleString("en-US") + " characters ÷ 4). Non-English text and code use more tokens per character.";
+  });
+
+  sel.value = DEFAULTS.model;
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1099 &amp; Freelancer Tax Calculator (2026–2027) — SE Tax &amp; QBI</title>
+<meta name="description" content="Estimate self-employment tax, federal income tax, the 20% QBI deduction and quarterly estimated payments for 2026 and 2027. Free, no sign-up.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/en/tools/freelance-tax/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neminiss Global Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="US Freelancer &amp; 1099 Tax Calculator (2026–2027)">
+<meta property="og:description" content="Self-employment tax, federal income tax, QBI deduction and quarterly estimates — from your 1099 income and expenses.">
+<meta property="og:url" content="https://neminiss.github.io/en/tools/freelance-tax/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Freelancer &amp; 1099 Tax Calculator (2026–2027)">
+<meta name="twitter:description" content="What you really owe as a 1099 contractor: 15.3% SE tax, QBI, and how much to send the IRS each quarter.">
+
+<link rel="alternate" hreflang="ko" href="https://neminiss.github.io/">
+<link rel="alternate" hreflang="en" href="https://neminiss.github.io/en/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/en/tools/freelance-tax/#app",
+      "name": "US Freelancer & 1099 Self-Employment Tax Calculator",
+      "url": "https://neminiss.github.io/en/tools/freelance-tax/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "TaxCalculator",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Estimate 2026 and 2027 federal tax for US freelancers and 1099 contractors: self-employment tax at 15.3% with the Social Security wage base, the half-SE-tax deduction, the 20% qualified business income deduction, federal income tax by bracket, and quarterly estimated payments with safe-harbor rules.",
+      "featureList": [
+        "Self-employment tax (12.4% Social Security + 2.9% Medicare) with wage-base sharing",
+        "Additional 0.9% Medicare tax above filing-status thresholds",
+        "Half-SE-tax deduction and QBI deduction with 2026/2027 thresholds",
+        "2026 and 2027 federal brackets for single, joint, separate and head of household",
+        "Quarterly estimated payment amounts and due dates",
+        "90% / 100% / 110% safe-harbor calculation"
+      ],
+      "dateModified": "2026-12-14"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/en/tools/freelance-tax/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much tax does a freelancer pay in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A US freelancer pays three federal layers: 15.3% self-employment tax on 92.35% of net profit (12.4% Social Security up to the $184,500 wage base plus 2.9% Medicare), ordinary federal income tax on taxable income after the standard deduction and the 20% QBI deduction, and any state income tax. A single freelancer with $100,000 of net profit owes roughly $22,400 in total federal tax for 2026, an effective rate near 22%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Social Security wage base for 2026 and 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Social Security taxable maximum is $184,500 for 2026 and $192,300 for 2027. Self-employment income above that line is not subject to the 12.4% Social Security portion, but the 2.9% Medicare portion applies to all net earnings with no cap. If you also have a W-2 job, your wages use up that room first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the QBI deduction work for a sole proprietor in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Section 199A lets you deduct up to 20% of qualified business income, capped at 20% of taxable income before the deduction. QBI is net profit minus the deductible half of SE tax, self-employed health insurance and retirement contributions. For 2026 the wage/property limits phase in above $201,750 of taxable income ($403,500 married filing jointly); for 2027 above $208,300 ($416,600). The One Big Beautiful Bill Act made the deduction permanent and added a $400 minimum deduction for taxpayers with at least $1,000 of QBI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should I set aside each quarter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estimate your total tax for the year, subtract withholding and refundable credits, and divide the balance across four payments due April 15, June 15, September 15 and January 15. To avoid an underpayment penalty you must pay the smaller of 90% of this year's tax or 100% of last year's tax — 110% if last year's AGI was over $150,000 ($75,000 married filing separately)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I deduct half of my self-employment tax?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You deduct 50% of the Social Security and Medicare portion of SE tax as an adjustment to income, which lowers AGI and therefore income tax. The 0.9% additional Medicare tax is not included in that deduction. The deduction does not reduce the SE tax itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I have a W-2 job and freelance income — does this handle both?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enter your W-2 wages and they are added to income and to the additional Medicare test, while your wages also consume Social Security wage-base room before your freelance profit is taxed at 12.4%. Note that the calculator does not model withholding from the W-2 job, so enter what was withheld in the tax-already-paid field if you want a balance-due figure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this work for an S-corp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An S-corp owner pays Social Security and Medicare only on a reasonable salary, with remaining profit taxed as ordinary income without SE tax, so the answer depends on your salary election. This calculator models a sole proprietor, single-member LLC or partnership partner reporting income on Schedule C or Schedule E."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it include state taxes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only as an optional flat rate you supply, applied to estimated AGI. Real state tax uses its own brackets, deductions and credits, and some states tax pass-through income differently. Leave the rate at zero to see the federal figure alone, or enter your state's top marginal rate for a rough combined estimate."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Global Tools", "item": "https://neminiss.github.io/en/" },
+        { "@type": "ListItem", "position": 2, "name": "Freelancer & 1099 Tax Calculator", "item": "https://neminiss.github.io/en/tools/freelance-tax/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/en/"><span class="mark" aria-hidden="true">N</span>Neminiss Global Tools</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">All tools</a>
+      <a href="/en/tools/ai-token-cost/">AI API cost</a>
+      <a href="/en/tools/saas-unit-economics/">SaaS metrics</a>
+      <a href="/en/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Global Tools</a><span aria-hidden="true">/</span>Freelancer &amp; 1099 Tax Calculator
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">US tax · 1099 / sole proprietor</span>
+      <h1>US Freelancer &amp; 1099 Self-Employment Tax Calculator</h1>
+      <p class="lead">Enter your 1099 income and business expenses to see the whole federal picture for tax years 2026 and 2027: 15.3% self-employment tax, income tax after the standard and QBI deductions, and exactly how much to send the IRS each quarter.</p>
+      <p style="font-size:0.85rem;color:var(--muted)">Brackets and limits: IRS Rev. Proc. 2025-32 (TY2026) and Rev. Proc. 2026-35 (TY2027) · SSA wage base · updated <strong>December 14, 2026</strong></p>
+    </section>
+
+    <section class="calc" aria-label="Freelancer tax calculator">
+      <div class="panel">
+        <h2>Your income and deductions</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="taxYear">Tax year</label>
+              <select id="taxYear">
+                <option value="2026" selected>2026 (filed in 2027)</option>
+                <option value="2027">2027 (filed in 2028)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="filingStatus">Filing status</label>
+              <select id="filingStatus">
+                <option value="single" selected>Single</option>
+                <option value="mfj">Married filing jointly</option>
+                <option value="mfs">Married filing separately</option>
+                <option value="hoh">Head of household</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="grossReceipts">Gross 1099 / freelance receipts</label>
+            <div class="input-wrap"><span class="prefix">$</span><input id="grossReceipts" type="number" min="0" step="1000" value="120000" inputmode="numeric"></div>
+            <p class="hint">Everything clients paid you before expenses, including platform fees you paid yourself.</p>
+          </div>
+
+          <div class="field">
+            <label for="expenses">Business expenses</label>
+            <div class="input-wrap"><span class="prefix">$</span><input id="expenses" type="number" min="0" step="500" value="20000" inputmode="numeric"></div>
+            <p class="hint">Software, hardware, contract labor, home-office share, mileage, platform and payment fees.</p>
+          </div>
+
+          <div class="field">
+            <label for="seHealthInsurance">Self-employed health insurance premiums</label>
+            <div class="input-wrap"><span class="prefix">$</span><input id="seHealthInsurance" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+            <p class="hint">Premiums for you and your family, deducted above the line.</p>
+          </div>
+
+          <div class="field">
+            <label for="retirementContributions">Retirement contributions (SEP / Solo 401k)</label>
+            <div class="input-wrap"><span class="prefix">$</span><input id="retirementContributions" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+            <p class="hint">Deducted above the line and excluded from QBI. Contribution limits are not enforced here.</p>
+          </div>
+
+          <details style="margin-top:6px">
+            <summary style="cursor:pointer;font-weight:700;font-size:0.92rem">More options — W-2 job, other income, payments</summary>
+            <div style="margin-top:14px">
+              <div class="grid cols-2" style="gap:12px">
+                <div class="field">
+                  <label for="w2Wages">W-2 wages</label>
+                  <div class="input-wrap"><span class="prefix">$</span><input id="w2Wages" type="number" min="0" step="1000" value="0" inputmode="numeric"></div>
+                  <p class="hint">Uses up Social Security wage-base room.</p>
+                </div>
+                <div class="field">
+                  <label for="otherIncome">Other income</label>
+                  <div class="input-wrap"><span class="prefix">$</span><input id="otherIncome" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+                  <p class="hint">Interest, dividends, rent.</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="otherAdjustments">Other above-the-line adjustments</label>
+                <div class="input-wrap"><span class="prefix">$</span><input id="otherAdjustments" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+                <p class="hint">HSA, student-loan interest, educator expenses.</p>
+              </div>
+
+              <div class="field">
+                <label for="itemizedDeduction">Itemized deductions</label>
+                <div class="input-wrap"><span class="prefix">$</span><input id="itemizedDeduction" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+                <p class="hint">Leave at 0 to use the standard deduction; the larger amount always wins.</p>
+              </div>
+
+              <div class="field">
+                <label for="taxPaid">Federal tax already paid (withholding + estimates)</label>
+                <div class="input-wrap"><span class="prefix">$</span><input id="taxPaid" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+              </div>
+
+              <div class="grid cols-2" style="gap:12px">
+                <div class="field">
+                  <label for="priorYearTax">Prior-year total tax</label>
+                  <div class="input-wrap"><span class="prefix">$</span><input id="priorYearTax" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+                  <p class="hint">From last year's return, for safe harbor.</p>
+                </div>
+                <div class="field">
+                  <label for="priorYearAgi">Prior-year AGI</label>
+                  <div class="input-wrap"><span class="prefix">$</span><input id="priorYearAgi" type="number" min="0" step="1000" value="0" inputmode="numeric"></div>
+                  <p class="hint">Above $150,000 raises the safe harbor to 110%.</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="stateRate">State income tax rate (optional)</label>
+                <div class="input-wrap"><input id="stateRate" type="number" min="0" max="20" step="0.1" value="0" inputmode="decimal"><span class="suffix">%</span></div>
+                <p class="hint">A flat rate applied to estimated AGI — a rough combined figure, not a state return.</p>
+              </div>
+            </div>
+          </details>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label">Estimated total tax</p>
+          <p class="value" id="totalTax">—</p>
+          <p class="sub" id="totalSub">—</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">Self-employment tax</p><p class="v" id="seTax">—</p><p class="n" id="seTaxNote"></p></div>
+          <div class="kpi"><p class="k">Federal income tax</p><p class="v" id="fedTax">—</p></div>
+          <div class="kpi"><p class="k">Effective rate</p><p class="v" id="effRate">—</p><p class="n">of net profit</p></div>
+          <div class="kpi"><p class="k">Top marginal rate</p><p class="v" id="margRate">—</p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+
+        <div class="note" id="quarterBox" style="margin-bottom:0"></div>
+        <div class="verdict" id="qbiNote"></div>
+      </div>
+    </section>
+
+    <h2>Quarterly estimated payments</h2>
+    <p id="quarterIntro">Freelancers pay as they earn. The four federal due dates for each tax year, and what each payment works out to on your numbers:</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Form 1040-ES due dates. Payments are due even if you will file for an extension.</caption>
+        <thead><tr><th scope="col">Payment</th><th scope="col">Tax year 2026</th><th scope="col">Tax year 2027</th><th scope="col" class="num">Your payment</th></tr></thead>
+        <tbody id="quarterRows">
+          <tr><td>Q1 — Jan 1 to Mar 31</td><td>April 15, 2026</td><td>April 15, 2027</td><td class="num" id="q1">—</td></tr>
+          <tr><td>Q2 — Apr 1 to May 31</td><td>June 15, 2026</td><td>June 15, 2027</td><td class="num" id="q2">—</td></tr>
+          <tr><td>Q3 — Jun 1 to Aug 31</td><td>September 15, 2026</td><td>September 15, 2027</td><td class="num" id="q3">—</td></tr>
+          <tr><td>Q4 — Sep 1 to Dec 31</td><td>January 15, 2027</td><td>January 18, 2028</td><td class="num" id="q4">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose">
+      <h2>How the estimate is built</h2>
+      <p>The calculator follows the order of Form 1040 and Schedule SE, which matters because each step changes the next one.</p>
+
+      <h3>1. Self-employment tax (Schedule SE)</h3>
+      <pre class="formula">net earnings      = net profit × 92.35%
+Social Security   = 12.4% × min(net earnings, wage base − W-2 wages)
+Medicare          = 2.9%  × net earnings
+SE tax            = Social Security + Medicare
+half-SE deduction = SE tax × 50%</pre>
+      <p>The 92.35% factor exists because employees do not pay Social Security and Medicare on the employer half of their wages; multiplying by 0.9235 approximates the same base. For 2026 the Social Security wage base is <strong>$184,500</strong> and for 2027 it is <strong>$192,300</strong>. Medicare has no cap, and above $200,000 of combined wages and net earnings ($250,000 joint, $125,000 separate) an extra 0.9% applies.</p>
+
+      <h3>2. Adjusted gross income and deductions</h3>
+      <p>AGI is net profit plus wages and other income, minus half of SE tax, self-employed health insurance, retirement contributions and other adjustments. Then the larger of the standard deduction ($16,100 single / $32,200 joint for 2026; $16,600 / $33,200 for 2027) or your itemized deductions is subtracted.</p>
+
+      <h3>3. The QBI deduction</h3>
+      <pre class="formula">QBI             = net profit − half SE tax − SE health insurance − retirement
+QBI deduction   = min(20% × QBI, 20% × taxable income before the deduction)</pre>
+      <p>Below the threshold ($201,750 single, $403,500 joint for 2026) that is the whole story. Above it, the deduction is limited by the business's W-2 wages and property, phasing in over $75,000 ($150,000 joint) and fully applying above $276,750 ($553,500 joint). This calculator assumes no wage limitation, so for high earners the result is an upper bound — the note in the results panel tells you when that applies.</p>
+
+      <h3>4. Income tax and totals</h3>
+      <p>The remaining taxable income is taxed through the 10%–37% brackets, and the result is added to SE tax and any additional Medicare tax. State tax, if you entered a rate, is added on top.</p>
+
+      <h2>2026 and 2027 at a glance</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Key federal figures for a self-employed filer.</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col" class="num">2026</th><th scope="col" class="num">2027</th></tr></thead>
+          <tbody>
+            <tr><td>Self-employment tax rate</td><td class="num">15.3%</td><td class="num">15.3%</td></tr>
+            <tr><td>Social Security wage base</td><td class="num">$184,500</td><td class="num">$192,300</td></tr>
+            <tr><td>Standard deduction — single</td><td class="num">$16,100</td><td class="num">$16,600</td></tr>
+            <tr><td>Standard deduction — married filing jointly</td><td class="num">$32,200</td><td class="num">$33,200</td></tr>
+            <tr><td>QBI threshold — single / other</td><td class="num">$201,750</td><td class="num">$208,300</td></tr>
+            <tr><td>QBI threshold — married filing jointly</td><td class="num">$403,500</td><td class="num">$416,600</td></tr>
+            <tr><td>Additional Medicare threshold — single / joint</td><td class="num">$200,000 / $250,000</td><td class="num">$200,000 / $250,000</td></tr>
+            <tr><td>SE tax filing threshold</td><td class="num">$400</td><td class="num">$400</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2026 federal brackets</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>Taxable income thresholds (Rev. Proc. 2025-32). Married filing separately follows the single table with a lower 35% ceiling.</caption>
+          <thead><tr><th scope="col">Rate</th><th scope="col" class="num">Single</th><th scope="col" class="num">Married filing jointly</th><th scope="col" class="num">Head of household</th></tr></thead>
+          <tbody>
+            <tr><td>10%</td><td class="num">$0 – $12,400</td><td class="num">$0 – $24,800</td><td class="num">$0 – $17,700</td></tr>
+            <tr><td>12%</td><td class="num">$12,401 – $50,400</td><td class="num">$24,801 – $100,800</td><td class="num">$17,701 – $67,450</td></tr>
+            <tr><td>22%</td><td class="num">$50,401 – $105,700</td><td class="num">$100,801 – $211,400</td><td class="num">$67,451 – $105,700</td></tr>
+            <tr><td>24%</td><td class="num">$105,701 – $201,775</td><td class="num">$211,401 – $403,550</td><td class="num">$105,701 – $201,750</td></tr>
+            <tr><td>32%</td><td class="num">$201,776 – $256,225</td><td class="num">$403,551 – $512,450</td><td class="num">$201,751 – $256,200</td></tr>
+            <tr><td>35%</td><td class="num">$256,226 – $640,600</td><td class="num">$512,451 – $768,700</td><td class="num">$256,201 – $640,600</td></tr>
+            <tr><td>37%</td><td class="num">over $640,600</td><td class="num">over $768,700</td><td class="num">over $640,600</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2027 federal brackets</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>Taxable income thresholds (Rev. Proc. 2026-35, released November 2026).</caption>
+          <thead><tr><th scope="col">Rate</th><th scope="col" class="num">Single</th><th scope="col" class="num">Married filing jointly</th><th scope="col" class="num">Head of household</th></tr></thead>
+          <tbody>
+            <tr><td>10%</td><td class="num">$0 – $12,800</td><td class="num">$0 – $25,600</td><td class="num">$0 – $18,250</td></tr>
+            <tr><td>12%</td><td class="num">$12,801 – $52,025</td><td class="num">$25,601 – $104,050</td><td class="num">$18,251 – $69,650</td></tr>
+            <tr><td>22%</td><td class="num">$52,026 – $109,125</td><td class="num">$104,051 – $218,250</td><td class="num">$69,651 – $109,100</td></tr>
+            <tr><td>24%</td><td class="num">$109,126 – $208,325</td><td class="num">$218,251 – $416,650</td><td class="num">$109,101 – $208,300</td></tr>
+            <tr><td>32%</td><td class="num">$208,326 – $264,550</td><td class="num">$416,651 – $529,100</td><td class="num">$208,301 – $264,550</td></tr>
+            <tr><td>35%</td><td class="num">$264,551 – $661,375</td><td class="num">$529,101 – $793,650</td><td class="num">$264,551 – $661,350</td></tr>
+            <tr><td>37%</td><td class="num">over $661,375</td><td class="num">over $793,650</td><td class="num">over $661,350</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note">
+        <p><strong>This is an estimate, not a tax return.</strong> It models a sole proprietor or single-member LLC on Schedule C with no credits, no AMT, no self-employment tax adjustments for multiple businesses, no S-corp salary, and only a flat state rate. The QBI wage/property limitation is approximated. Confirm anything that matters with a CPA or the IRS instructions for your form.</p>
+      </div>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>How much tax does a freelancer pay in 2026?</summary>
+          <p>Three layers: 15.3% self-employment tax on 92.35% of net profit (12.4% Social Security to the $184,500 wage base plus 2.9% Medicare), ordinary federal income tax after the standard deduction and 20% QBI deduction, and state tax. A single filer with $100,000 of net profit lands near $22,400 of federal tax — roughly 22% of profit.</p></details>
+        <details><summary>What is the Social Security wage base for 2026 and 2027?</summary>
+          <p>$184,500 for 2026 and $192,300 for 2027. Profit above the line escapes the 12.4% Social Security portion; the 2.9% Medicare portion has no cap. W-2 wages from another job consume that room first.</p></details>
+        <details><summary>How does the QBI deduction work for a sole proprietor in 2026?</summary>
+          <p>Deduct up to 20% of qualified business income, capped at 20% of taxable income before the deduction. QBI is net profit minus half of SE tax, self-employed health insurance and retirement contributions. Wage/property limits phase in above $201,750 ($403,500 joint) in 2026 and above $208,300 ($416,600 joint) in 2027. The $400 minimum deduction applies once you have $1,000 of QBI.</p></details>
+        <details><summary>How much should I set aside each quarter?</summary>
+          <p>Take your projected total tax, subtract what has already been withheld or paid, and divide by four. The safe harbor matters more than precision: pay the smaller of 90% of this year's tax or 100% of last year's (110% if last year's AGI exceeded $150,000) and you avoid the underpayment penalty even if the final bill is higher.</p></details>
+        <details><summary>Can I deduct half of my self-employment tax?</summary>
+          <p>Yes — 50% of the Social Security and Medicare portion is an above-the-line deduction that lowers AGI and income tax. The 0.9% additional Medicare tax is excluded, and the deduction does not reduce SE tax itself.</p></details>
+        <details><summary>I have a W-2 job and freelance income — does this handle both?</summary>
+          <p>Yes. Wages add to income and to the additional Medicare test, and they consume Social Security wage-base room before your profit is taxed at 12.4%. W-2 withholding is not modelled automatically, so enter it in the tax-already-paid field to get a balance due.</p></details>
+        <details><summary>Does this work for an S-corp?</summary>
+          <p>No. S-corp owners pay Social Security and Medicare only on a reasonable salary, with remaining profit free of SE tax. This calculator models Schedule C / partnership income, not a salary election.</p></details>
+        <details><summary>Does it include state taxes?</summary>
+          <p>Only as a flat rate you supply, applied to AGI. Real state returns have their own brackets and credits; leave the rate at zero for the federal-only figure.</p></details>
+      </div>
+
+      <h2>Related tools</h2>
+      <div class="grid cols-2">
+        <a class="card tool-card" href="/en/tools/saas-unit-economics/">
+          <span class="tag">B2B SaaS</span>
+          <h3>SaaS ROI, CAC Payback &amp; LTV Calculator</h3>
+          <p>Check whether your pricing covers acquisition cost and churn.</p>
+          <span class="go">Open calculator →</span>
+        </a>
+        <a class="card tool-card" href="/en/tools/ai-token-cost/">
+          <span class="tag">AI / LLM</span>
+          <h3>AI API Token Cost Calculator</h3>
+          <p>Price GPT-6, Claude 5 and Gemini 4 on your real traffic.</p>
+          <span class="go">Open calculator →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="Site">
+      <a href="/en/">All tools</a>
+      <a href="/en/about.html">About</a>
+      <a href="/en/privacy.html">Privacy Policy</a>
+      <a href="/en/terms.html">Terms of Use</a>
+      <a href="mailto:deathyo3@gmail.com">Contact</a>
+    </nav>
+    <p class="disclaimer">Tax figures come from IRS Revenue Procedure 2025-32 (tax year 2026), Revenue Procedure 2026-35 (tax year 2027), Form 1040-ES and Schedule SE instructions, plus SSA wage-base announcements. Results are estimates for planning, not tax, legal or accounting advice. Your situation may involve credits, entity elections or state rules this calculator does not model.</p>
+    <p>© 2026 Neminiss Global Tools. Calculations run in your browser.</p>
+  </div>
+</footer>
+
+<script src="calc.js"></script>
+<script>
+(function () {
+  "use strict";
+  var T = window.FreelanceTax;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function money(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var neg = n < 0;
+    var v = Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+    return (neg ? "−$" : "$") + v;
+  }
+  function money2(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    return (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+  }
+  function pct(x) { return (x * 100).toFixed(1) + "%"; }
+
+  function readInputs() {
+    return {
+      taxYear: parseInt($("taxYear").value, 10),
+      filingStatus: $("filingStatus").value,
+      grossReceipts: parseFloat($("grossReceipts").value) || 0,
+      expenses: parseFloat($("expenses").value) || 0,
+      seHealthInsurance: parseFloat($("seHealthInsurance").value) || 0,
+      retirementContributions: parseFloat($("retirementContributions").value) || 0,
+      w2Wages: parseFloat($("w2Wages").value) || 0,
+      otherIncome: parseFloat($("otherIncome").value) || 0,
+      otherAdjustments: parseFloat($("otherAdjustments").value) || 0,
+      itemizedDeduction: parseFloat($("itemizedDeduction").value) || 0,
+      taxPaid: parseFloat($("taxPaid").value) || 0,
+      priorYearTax: parseFloat($("priorYearTax").value) || 0,
+      priorYearAgi: parseFloat($("priorYearAgi").value) || 0,
+      stateRate: parseFloat($("stateRate").value) || 0
+    };
+  }
+
+  function render() {
+    var r = T.estimate(readInputs());
+
+    $("totalTax").textContent = money(r.totalTax);
+    $("totalSub").textContent = "on " + money(r.netProfit) + " net profit · tax year " + r.taxYear + " · " + r.filingLabel;
+
+    $("seTax").textContent = money(r.seTax);
+    $("seTaxNote").textContent = r.owesSETax
+      ? "15.3% of " + money(r.seNetEarnings)
+      : "not required below $400";
+    $("fedTax").textContent = money(r.federalIncomeTax);
+    $("effRate").textContent = pct(r.effectiveRate);
+    $("margRate").textContent = pct(r.marginalRate);
+
+    var rows = [
+      ["Gross receipts", money(r.grossReceipts)],
+      ["Business expenses", "−" + money(r.expenses)],
+      ["<strong>Net profit</strong>", "<strong>" + money(r.netProfit) + "</strong>"],
+      ["Net earnings subject to SE tax (92.35%)", money(r.seNetEarnings)],
+      ["Social Security 12.4% on " + money(r.seSSBase) + " of " + money(r.ssWageBase) + " wage base", money(r.seSSTax)],
+      ["Medicare 2.9% (no cap)", money(r.seMedicareTax)],
+      ["Self-employment tax", money(r.seTax)],
+      ["Additional Medicare 0.9%", money(r.additionalMedicare)],
+      ["Half-SE-tax deduction", "−" + money(r.halfSETax)],
+      ["Self-employed health insurance", "−" + money(r.seHealthInsurance || 0)],
+      ["Retirement contributions", "−" + money(r.retirementContributions || 0)],
+      ["<strong>Adjusted gross income</strong>", "<strong>" + money(r.agi) + "</strong>"],
+      [(r.usedItemized ? "Itemized deductions" : "Standard deduction") + " (" + r.filingLabel + ")", "−" + money(r.deductionUsed)],
+      ["QBI deduction (20%)", "−" + money(r.qbiDeduction)],
+      ["<strong>Taxable income</strong>", "<strong>" + money(r.taxableIncome) + "</strong>"],
+      ["Federal income tax", money(r.federalIncomeTax)],
+      ["State income tax" + (r.stateRate > 0 ? " (" + r.stateRate + "%)" : ""), money(r.stateTax)],
+      ["<strong>Total tax</strong>", "<strong>" + money(r.totalTax) + "</strong>"]
+    ];
+    if (r.paid > 0) {
+      rows.push(["Already paid / withheld", "−" + money(r.paid)]);
+      rows.push(["Balance due", "<strong>" + money(r.balanceDue) + "</strong>"]);
+    }
+    var html = "";
+    rows.forEach(function (row) {
+      html += '<div class="brow"><span class="k">' + row[0] + '</span><span class="v">' + row[1] + "</span></div>";
+    });
+    $("breakdown").innerHTML = html;
+
+    // quarterly payments
+    ["q1", "q2", "q3", "q4"].forEach(function (id) { $(id).textContent = "—"; });
+    $("quarterIntro").textContent = "Freelancers pay as they earn. The four federal due dates for tax year " +
+      r.taxYear + ", and what each payment works out to on your numbers:";
+    var perQuarter = r.balanceDue > 0 ? r.balanceDue / 4 : 0;
+    if (perQuarter > 0) {
+      ["q1", "q2", "q3", "q4"].forEach(function (id) { $(id).textContent = money(perQuarter); });
+    }
+    var qBox = "";
+    if (r.totalTax <= 0) {
+      qBox = "<p><strong>No federal tax estimated.</strong> Below the $400 SE-tax threshold and the standard deduction there is usually nothing to pay, though you may still have to file.</p>";
+    } else if (r.paid >= r.totalTax) {
+      qBox = "<p><strong>You are covered.</strong> Payments of " + money(r.paid) +
+        " already exceed the estimated tax of " + money(r.totalTax) + ", so the expected result is a refund of about " +
+        money(r.paid - r.totalTax) + ".</p>";
+    } else {
+      qBox = "<p><strong>Set aside about " + money(r.balanceDue / 12) + " per month</strong> to cover the remaining " +
+        money(r.balanceDue) + ". Four payments of " + money(perQuarter) + " are due " + r.dueDates.join(", ") + ".</p>";
+    }
+    if (r.safeHarbor) {
+      qBox += "<p><strong>Safe harbor:</strong> pay at least " + money(r.safeHarbor.required) +
+        " for the year (" + money(r.safeHarbor.perQuarter) + " per remaining quarter) to avoid the underpayment penalty. " +
+        r.safeHarbor.note + "</p>";
+    }
+    $("quarterBox").innerHTML = qBox;
+
+    // QBI / structure notes
+    var note = $("qbiNote");
+    if (r.qbiStatus === "above") {
+      note.className = "verdict warn";
+      note.innerHTML = "<strong>High-income QBI limitation:</strong> taxable income before the QBI deduction (" +
+        money(r.tiBeforeQbi) + ") is above " + money(r.qbiPhaseoutEnd) + ", so the 20% deduction is fully subject to the W-2 wage and property limits for your business. This estimate assumes no such limit and is therefore an upper bound — a CPA should recompute it.";
+    } else if (r.qbiStatus === "phasein") {
+      note.className = "verdict warn";
+      note.innerHTML = "<strong>QBI phase-in:</strong> taxable income of " + money(r.tiBeforeQbi) + " is between " +
+        money(r.qbiThreshold) + " and " + money(r.qbiPhaseoutEnd) + ", so the wage/property limitation phases in. The deduction shown is the un-limited maximum.";
+    } else if (r.qbiMinApplied) {
+      note.className = "verdict good";
+      note.innerHTML = "<strong>Minimum QBI deduction applied:</strong> the $400 floor raises the deduction above the straight 20% calculation for this income level.";
+    } else {
+      note.className = "verdict good";
+      note.innerHTML = "<strong>QBI deduction:</strong> 20% of qualified business income, limited to 20% of taxable income before the deduction. No wage/property limit applies at this income level.";
+    }
+  }
+
+  ["taxYear", "filingStatus", "grossReceipts", "expenses", "seHealthInsurance", "retirementContributions",
+   "w2Wages", "otherIncome", "otherAdjustments", "itemizedDeduction", "taxPaid", "priorYearTax",
+   "priorYearAgi", "stateRate"].forEach(function (id) {
+    $(id).addEventListener("input", render);
+    $(id).addEventListener("change", render);
+  });
+
+  $("calcForm").addEventListener("reset", function () {
+    setTimeout(render, 0);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

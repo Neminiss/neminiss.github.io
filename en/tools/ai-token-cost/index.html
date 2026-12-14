@@ -471,9 +471,11 @@ monthly cost = cost per request × requests per day × days per month</pre>
     var body = "";
     sc.rows.forEach(function (row) {
       var diff = row.monthly - monthly;
-      var diffText = row.id === model.id
-        ? "current"
-        : (diff < 0 ? "−" + fmtMoney(Math.abs(diff), 0) : "+" + fmtMoney(diff, 0));
+      var diffText;
+      if (row.id === model.id) diffText = "current";
+      else if (Math.abs(diff) < 0.5) diffText = "≈ same";
+      else if (diff < 0) diffText = "−" + fmtMoney(Math.abs(diff), 0);
+      else diffText = "+" + fmtMoney(diff, 0);
       body += '<tr' + (row.id === model.id ? ' class="is-selected"' : "") + ">" +
         '<td>' + row.name + (row.badge === "legacy" ? ' <span style="color:var(--muted);font-size:0.8em">legacy</span>' : "") + "</td>" +
         '<td>' + row.provider + "</td>" +

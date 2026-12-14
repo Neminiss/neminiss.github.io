@@ -492,26 +492,31 @@ QBI deduction   = min(20% × QBI, 20% × taxable income before the deduction)</p
     $("effRate").textContent = pct(r.effectiveRate);
     $("margRate").textContent = pct(r.marginalRate);
 
-    var rows = [
-      ["Gross receipts", money(r.grossReceipts)],
-      ["Business expenses", "−" + money(r.expenses)],
-      ["<strong>Net profit</strong>", "<strong>" + money(r.netProfit) + "</strong>"],
-      ["Net earnings subject to SE tax (92.35%)", money(r.seNetEarnings)],
-      ["Social Security 12.4% on " + money(r.seSSBase) + " of " + money(r.ssWageBase) + " wage base", money(r.seSSTax)],
-      ["Medicare 2.9% (no cap)", money(r.seMedicareTax)],
-      ["Self-employment tax", money(r.seTax)],
-      ["Additional Medicare 0.9%", money(r.additionalMedicare)],
-      ["Half-SE-tax deduction", "−" + money(r.halfSETax)],
-      ["Self-employed health insurance", "−" + money(r.seHealthInsurance || 0)],
-      ["Retirement contributions", "−" + money(r.retirementContributions || 0)],
-      ["<strong>Adjusted gross income</strong>", "<strong>" + money(r.agi) + "</strong>"],
-      [(r.usedItemized ? "Itemized deductions" : "Standard deduction") + " (" + r.filingLabel + ")", "−" + money(r.deductionUsed)],
-      ["QBI deduction (20%)", "−" + money(r.qbiDeduction)],
-      ["<strong>Taxable income</strong>", "<strong>" + money(r.taxableIncome) + "</strong>"],
-      ["Federal income tax", money(r.federalIncomeTax)],
-      ["State income tax" + (r.stateRate > 0 ? " (" + r.stateRate + "%)" : ""), money(r.stateTax)],
-      ["<strong>Total tax</strong>", "<strong>" + money(r.totalTax) + "</strong>"]
-    ];
+    var rows = [];
+    rows.push(["Gross receipts", money(r.grossReceipts)]);
+    rows.push(["Business expenses", "−" + money(r.expenses)]);
+    rows.push(["<strong>Net profit</strong>", "<strong>" + money(r.netProfit) + "</strong>"]);
+    rows.push(["Net earnings subject to SE tax (92.35%)", money(r.seNetEarnings)]);
+    rows.push(["Social Security 12.4% on " + money(r.seSSBase) + " of " + money(r.ssWageBase) + " wage base", money(r.seSSTax)]);
+    rows.push(["Medicare 2.9% (no cap)", money(r.seMedicareTax)]);
+    rows.push(["Self-employment tax", money(r.seTax)]);
+    if (r.additionalMedicare > 0) {
+      rows.push(["Additional Medicare 0.9% above " + money(r.additionalMedicareThreshold), money(r.additionalMedicare)]);
+    }
+    rows.push(["Half-SE-tax deduction", "−" + money(r.halfSETax)]);
+    if (r.seHealthInsurance > 0) {
+      rows.push(["Self-employed health insurance", "−" + money(r.seHealthInsurance)]);
+    }
+    if (r.retirementContributions > 0) {
+      rows.push(["Retirement contributions", "−" + money(r.retirementContributions)]);
+    }
+    rows.push(["<strong>Adjusted gross income</strong>", "<strong>" + money(r.agi) + "</strong>"]);
+    rows.push([(r.usedItemized ? "Itemized deductions" : "Standard deduction") + " (" + r.filingLabel + ")", "−" + money(r.deductionUsed)]);
+    rows.push(["QBI deduction (20%)", "−" + money(r.qbiDeduction)]);
+    rows.push(["<strong>Taxable income</strong>", "<strong>" + money(r.taxableIncome) + "</strong>"]);
+    rows.push(["Federal income tax", money(r.federalIncomeTax)]);
+    rows.push(["State income tax" + (r.stateRate > 0 ? " (" + r.stateRate + "%)" : ""), money(r.stateTax)]);
+    rows.push(["<strong>Total tax</strong>", "<strong>" + money(r.totalTax) + "</strong>"]);
     if (r.paid > 0) {
       rows.push(["Already paid / withheld", "−" + money(r.paid)]);
       rows.push(["Balance due", "<strong>" + money(r.balanceDue) + "</strong>"]);

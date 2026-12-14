@@ -142,6 +142,21 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--surface-2);
 .tool-card p { margin: 0; font-size: 0.94rem; }
 .tool-card .go { margin-top: auto; font-weight: 700; color: var(--brand); font-size: 0.92rem; }
 
+/* ---------- partner / affiliate card ---------- */
+.partner-card {
+  margin: 22px 0 6px;
+  border-color: color-mix(in srgb, var(--brand) 32%, var(--line));
+  background: linear-gradient(180deg, var(--brand-soft), var(--surface) 72%);
+}
+.partner-card .tag {
+  display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 9px;
+}
+.partner-card h3 { margin: 0 0 9px; font-size: 1.2rem; }
+.partner-card p { margin: 0 0 12px; }
+.partner-card p:last-child { margin-bottom: 0; }
+.partner-card .disclosure { font-size: 0.78rem; line-height: 1.5; color: var(--muted); margin: 14px 0 0; max-width: 72ch; }
+
 /* ---------- breadcrumbs ---------- */
 .crumbs { font-size: 0.85rem; color: var(--muted); padding: 18px 0 0; }
 .crumbs a { color: var(--muted); }
@@ -287,6 +302,7 @@ tr.is-selected td { font-weight: 700; }
 .site-footer nav a { color: var(--ink-soft); }
 .site-footer p { font-size: 0.83rem; color: var(--muted); margin: 0 0 6px; }
 .site-footer .disclaimer { max-width: 85ch; }
+.site-footer .disclosure-footer { max-width: 85ch; }
 
 .skip-link { position: absolute; left: -9999px; top: auto; }
 .skip-link:focus { left: 12px; top: 12px; background: var(--brand); color: #fff; padding: 10px 14px; border-radius: 8px; z-index: 100; }

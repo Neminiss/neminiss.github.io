@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment Processing Fee Calculator 2026 — Stripe vs PayPal vs Paddle vs Gumroad</title>
+<meta name="description" content="See what a payment processor actually takes: fee per order, effective rate, monthly and annual cost for Stripe, PayPal, Paddle, Lemon Squeezy and Gumroad. Includes merchant-of-record premium, the price you must charge to net a target amount, and December 2026 US rates.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/en/tools/payment-fees/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neminiss Global Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Payment Processing Fee Calculator — Stripe vs PayPal vs Paddle">
+<meta property="og:description" content="Fee per order, effective rate and monthly cost on your own order value, with international and subscription shares — plus the price that nets you a target amount.">
+<meta property="og:url" content="https://neminiss.github.io/en/tools/payment-fees/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Payment Processing Fee Calculator (2026)">
+<meta name="twitter:description" content="What Stripe, PayPal, Paddle, Lemon Squeezy and Gumroad really take from a $49 sale.">
+
+<link rel="alternate" hreflang="ko" href="https://neminiss.github.io/">
+<link rel="alternate" hreflang="en" href="https://neminiss.github.io/en/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/en/tools/payment-fees/#app",
+      "name": "Payment Processing Fee Calculator",
+      "url": "https://neminiss.github.io/en/tools/payment-fees/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "CostCalculator",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Compare card and merchant-of-record fees per order and per month for Stripe, PayPal Checkout, Paddle, Lemon Squeezy and Gumroad using published December 2026 US rates, including international surcharges, subscription add-ons and the price needed to net a target amount.",
+      "featureList": [
+        "Fee per order, effective rate, monthly and annual cost for 5 providers",
+        "International card and PayPal-wallet shares as sliders",
+        "Stripe Billing (subscription) and Stripe Tax add-on toggles",
+        "Merchant-of-record premium in dollars per month",
+        "Reverse pricing: how much to charge to net a target amount",
+        "Order-value sensitivity table from $9 to $199"
+      ],
+      "dateModified": "2026-12-15"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/en/tools/payment-fees/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does Stripe take from a $49 sale in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a US account, Stripe charges 2.9% + 30¢ for a domestic card, so a $49 sale costs $1.72 and you keep $47.28. If the card was issued outside the US, add 1.5% ($0.74), and if Stripe also converts currency add another 1%. With Stripe Billing on subscription volume add 0.7%, and Stripe Tax adds 0.5% per transaction. At a 30% international share and half of revenue on subscriptions, the blended cost of that $49 sale is about $2.11."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a merchant of record worth 5% when Stripe charges 2.9%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The headline difference is roughly 2 percentage points, and on $24,500 of monthly revenue that is about $400–500 a month. A merchant of record such as Paddle or Gumroad also calculates, collects and remits sales tax and VAT in every jurisdiction, absorbs fraud losses and chargebacks, and issues compliant invoices. If doing that yourself means one or two accounting services plus voluntary VAT registrations, the gap is often smaller than it looks — and the time saved is real. Above roughly $50K a year, processors plus a tax service usually win on cost; below that, many sellers prefer the flat fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my effective rate higher than the advertised percentage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because of the fixed fee and the extras. A 30¢ fixed charge is 3% of a $10 order and 0.6% of a $50 order, so small-ticket products pay far more than the headline rate. On top of that come international card surcharges (1.5%), currency conversion (1%), subscription billing add-ons (0.5–0.7%), dispute fees ($15–20 each), refunds that do not return the processing fee, and payout fees if the money leaves in a foreign currency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a processor and a merchant of record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As a processor, Stripe or PayPal moves money for a business that remains the seller — you are the merchant of record, so sales tax registration, calculation, filing and remittance are yours, along with chargeback liability and refund policy. A merchant of record (Paddle, Gumroad, Lemon Squeezy) is the legal seller to the customer: it handles tax, invoices and chargebacks on your behalf, which is why its all-in rate is higher."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator include chargebacks, refunds and payout fees?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It prices the per-transaction rate only. Chargebacks cost $15–20 each at Stripe and PayPal, refunds keep the processing cost, and payouts can add fees when money crosses currencies or goes to PayPal (Gumroad, for example, charges 2% for a PayPal payout and 3% for an instant payout). Add those where they matter for you; for most digital products under 1% of revenue is a realistic allowance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I price to cover the fee or absorb it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you need $40 in hand, charging $40 leaves you with about $38 at a 2.9% + 30¢ rate. The reverse-pricing table shows the price that nets your target after each provider's fee — about $41.70 at Stripe and $42.63 at Paddle at a $40 target. Rounding up to a psychological price point such as $42 or $44 usually covers the fee without a visible surcharge line at checkout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is what I type sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every calculation runs in your browser with JavaScript. Nothing you type is uploaded, stored or logged by this site."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Global Tools", "item": "https://neminiss.github.io/en/" },
+        { "@type": "ListItem", "position": 2, "name": "Payment Processing Fee Calculator", "item": "https://neminiss.github.io/en/tools/payment-fees/" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  .brow .k{flex:1}
+  #cmpTable tbody tr.is-selected{background:var(--surface-2);font-weight:700}
+  .hint code{font-size:0.9em}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/en/"><span class="mark" aria-hidden="true">N</span>Neminiss Global Tools</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">All tools</a>
+      <a href="/en/tools/ai-token-cost/">AI API cost</a>
+      <a href="/en/tools/freelance-tax/">Freelancer tax</a>
+      <a href="/en/tools/saas-unit-economics/">SaaS metrics</a>
+      <a href="/en/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Global Tools</a><span aria-hidden="true">/</span>Payment Processing Fee Calculator
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">Payments / unit cost</span>
+      <h1>Payment Processing Fee Calculator</h1>
+      <p class="lead">The advertised rate is not the rate you pay. Enter your order value and volume to see the fee per order, the effective percentage after fixed fees and surcharges, and the monthly cost at Stripe, PayPal, Paddle, Lemon Squeezy and Gumroad — plus how much to charge so a sale nets what you meant it to.</p>
+      <p style="font-size:0.85rem;color:var(--muted)">US-account list rates verified <strong>December 15, 2026</strong> · USD, excluding tax · all math runs in your browser</p>
+    </section>
+
+    <section class="calc" aria-label="Payment fee calculator">
+      <div class="panel">
+        <h2>Your checkout</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="orderValue">Average order value (USD)</label>
+              <div class="input-wrap"><input id="orderValue" type="number" min="1" max="100000" step="1" value="49" inputmode="decimal"></div>
+              <p class="hint">Price actually paid by the customer, before tax.</p>
+            </div>
+            <div class="field">
+              <label for="salesPerMonth">Sales per month</label>
+              <div class="input-wrap"><input id="salesPerMonth" type="number" min="0" max="10000000" step="10" value="500" inputmode="numeric"></div>
+              <p class="hint">Successful charges. Refunds still cost you the processing fee.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="intl">Share paid with a non-US card — <span id="intlVal">30%</span></label>
+            <div class="range-row"><input id="intl" type="range" min="0" max="100" step="5" value="30"></div>
+            <p class="hint">Stripe and PayPal add 1.5% for cards issued abroad; merchants of record quote one all-in rate.</p>
+          </div>
+
+          <div class="field">
+            <label for="wallet">Share paid from a PayPal wallet — <span id="walletVal">20%</span></label>
+            <div class="range-row"><input id="wallet" type="range" min="0" max="100" step="5" value="20"></div>
+            <p class="hint">PayPal charges 3.49% + 49¢ for wallets and 2.99% + 49¢ for cards; Lemon Squeezy adds 1.5%.</p>
+          </div>
+
+          <div class="field">
+            <label for="subs">Share that is recurring subscription revenue — <span id="subsVal">50%</span></label>
+            <div class="range-row"><input id="subs" type="range" min="0" max="100" step="5" value="50"></div>
+            <p class="hint">Subscription volume triggers Stripe Billing's 0.7% and Lemon Squeezy's 0.5%.</p>
+          </div>
+
+          <label class="check"><input id="billing" type="checkbox" checked> Include Stripe Billing (0.7% on subscription volume)</label>
+          <label class="check"><input id="tax" type="checkbox"> Include Stripe Tax (0.5% per transaction, calculates but does not file)</label>
+
+          <div class="field" style="margin-top:14px">
+            <label for="targetNet">Target net per order (USD)</label>
+            <div class="input-wrap"><input id="targetNet" type="number" min="0" max="100000" step="1" value="40" inputmode="decimal"></div>
+            <p class="hint">Used for the reverse-pricing table: the price to charge so this amount lands in your account.</p>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">Reset to defaults</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label" id="headlineLabel">Monthly processing fees — Stripe</p>
+          <p class="value" id="monthlyFees">—</p>
+          <p class="sub" id="monthlySub">—</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">Fee per order</p><p class="v" id="perOrder">—</p></div>
+          <div class="kpi"><p class="k">Effective rate</p><p class="v" id="effectiveRate">—</p></div>
+          <div class="kpi"><p class="k">Net revenue / month</p><p class="v" id="netRevenue">—</p></div>
+          <div class="kpi"><p class="k">Merchant-of-record premium</p><p class="v" id="morPremium">—</p><p class="n" id="morPremiumNote"></p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </section>
+
+    <h2>Same checkout, every provider</h2>
+    <p>Your exact order value, volume and shares, cheapest first. Rates are per successful transaction at published US pricing.</p>
+    <div class="table-wrap">
+      <table id="cmpTable">
+        <caption id="cmpCaption">Monthly cost for the checkout above.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Provider</th>
+            <th scope="col">Type</th>
+            <th scope="col" style="text-align:right">Rate card</th>
+            <th scope="col" class="num">Fee / order</th>
+            <th scope="col" class="num">Effective</th>
+            <th scope="col" class="num">Monthly</th>
+            <th scope="col" class="num">vs selected</th>
+          </tr>
+        </thead>
+        <tbody id="cmpBody"></tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <p><strong>Reading the numbers.</strong> Fees are calculated per order and rounded to the cent, the way processors do it, then multiplied by volume. Nothing here covers chargebacks ($15–20 each), refund processing, payout or currency-conversion fees at payout, taxes, or negotiated enterprise pricing — all of which move the real number. Treat this as a planning figure, not a quote.</p>
+    </div>
+
+    <h2>Order value decides who is cheapest</h2>
+    <p>A fixed fee hurts small orders most. The same rate card produces very different take-home rates at $9 and at $199.</p>
+    <div class="table-wrap">
+      <table id="aovTable">
+        <caption>Fee per order at different order values, with your international and subscription shares.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Order value</th>
+            <th scope="col" class="num">Stripe</th>
+            <th scope="col" class="num">PayPal</th>
+            <th scope="col" class="num">Paddle</th>
+            <th scope="col" class="num">Lemon Squeezy</th>
+            <th scope="col" class="num">Gumroad</th>
+            <th scope="col" class="num">Best effective rate</th>
+          </tr>
+        </thead>
+        <tbody id="aovBody"></tbody>
+      </table>
+    </div>
+
+    <h2>How much to charge to net your target</h2>
+    <p>Solving <em>price − (price × rate + fixed) = target</em> gives the price that leaves the target in hand. Round up to a clean price rather than adding a visible surcharge at checkout.</p>
+    <div class="table-wrap">
+      <table id="netTable">
+        <caption id="netCaption">Price needed to net $40 per order.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Provider</th>
+            <th scope="col" class="num">Fee at that price</th>
+            <th scope="col" class="num">Price to charge</th>
+            <th scope="col" class="num">Rounded up</th>
+          </tr>
+        </thead>
+        <tbody id="netBody"></tbody>
+      </table>
+    </div>
+
+    <div class="prose">
+      <h2>How the math works</h2>
+      <pre class="formula">fee per order = order value × blended rate + fixed fee
+blended rate  = base rate
+              + 1.5% × international share      (Stripe, PayPal)
+              + 0.7% × subscription share        (Stripe Billing, if on)
+              + 0.5% per transaction             (Stripe Tax, if on)
+              + 1.5% × wallet and international   (Lemon Squeezy)
+
+monthly fees  = fee per order × sales per month
+effective     = fee per order ÷ order value
+price to net  = (target + fixed) ÷ (1 − blended rate)</pre>
+      <p>PayPal is a blend because it prices two flows differently: 2.99% + 49¢ when the customer pays by card through PayPal, and 3.49% + 49¢ when the money comes from a PayPal or Venmo balance. Lemon Squeezy adds 1.5% for wallet payments and another 1.5% for non-US cards. Gumroad's headline 10% + 50¢ sits on top of card processing at 2.9% + 30¢, which is why the all-in line is about 12.9% + 80¢.</p>
+
+      <h3>December 2026 rate reference</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>US-account list pricing, USD, read from provider pages on December 15, 2026.</caption>
+          <thead>
+            <tr><th scope="col">Provider</th><th scope="col">Type</th><th scope="col">Base fee</th><th scope="col">Extras</th><th scope="col">Sales tax</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Stripe</td><td>Processor</td><td>2.9% + 30¢</td><td>+1.5% international card, +1% currency conversion, Billing 0.7%, Tax 0.5%, dispute $15</td><td>You register and file</td></tr>
+            <tr><td>PayPal Checkout</td><td>Processor</td><td>2.99% + 49¢ cards · 3.49% + 49¢ wallet</td><td>+1.5% international, chargeback $20</td><td>You register and file</td></tr>
+            <tr><td>Paddle</td><td>Merchant of record</td><td>5% + 50¢</td><td>Included: processing, fraud, chargebacks, tax remittance</td><td>Paddle files</td></tr>
+            <tr><td>Lemon Squeezy</td><td>Merchant of record</td><td>5% + 50¢</td><td>+1.5% international, +1.5% PayPal, +0.5% subscriptions; 30% marketplace</td><td>Included</td></tr>
+            <tr><td>Gumroad</td><td>Merchant of record</td><td>10% + 50¢ + processing 2.9% + 30¢</td><td>30% via Discover marketplace; 5% + 50¢ above $20K of monthly direct sales</td><td>Gumroad files</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.82rem;color:var(--muted)">Lemon Squeezy stopped accepting new stores on November 16, 2026 and is winding down on March 31, 2027. It is shown for existing sellers comparing a migration. Paddle and Gumroad require custom pricing for products under $10. Sources: Stripe pricing and fees pages, PayPal merchant fee schedule (updated November 2026), Paddle pricing, Lemon Squeezy fees and shutdown notice, Gumroad pricing and fee guide — all read December 15, 2026.</p>
+
+      <h2>When the merchant of record earns its 2 points</h2>
+      <p>The gap between Stripe at 2.9% + 30¢ and Paddle at 5% + 50¢ is real money: on $24,500 a month it is roughly $400–500, or $5,000–6,000 a year. Whether it is worth paying depends on what the fee replaces. A merchant of record takes on the sales-tax and VAT registration, calculation, filing and remittance for every jurisdiction you sell into; it is the legal seller, so chargebacks and fraud sit with it; and it issues invoices your customers' accountants accept. If you sell software to consumers in the EU, the UK, Canada, Australia and a growing list of US states, that obligation is a real cost — either accounting fees, or your evenings.</p>
+      <p>The usual break-even is not a revenue number but an obligation count. Selling to one country with one tax rate, a processor plus a $30-a-month tax service is almost always cheaper. Selling subscriptions in twenty jurisdictions, the all-in 5% often costs less than the compliance it removes. The calculator's "merchant-of-record premium" line shows the dollar gap on your own volume so the trade-off is at least visible.</p>
+
+      <h2>Five fees people forget to budget</h2>
+      <ol>
+        <li><strong>The fixed fee on small tickets.</strong> 30¢ is 3% of a $10 product on top of the 2.9% — a third of your margin if you price in single digits.</li>
+        <li><strong>Chargebacks.</strong> $15 at Stripe, $20 at PayPal, per disputed payment, win or lose. Above 0.5% of transactions you also risk a monitoring programme.</li>
+        <li><strong>Refunds.</strong> The processing fee is not returned. A 10% refund rate costs you the fee twice on those orders.</li>
+        <li><strong>Currency at payout.</strong> Selling in USD and banking in EUR adds 1–3% at the payout step, which no rate card shows.</li>
+        <li><strong>Failed payments and dunning.</strong> Involuntary churn on subscriptions usually costs more than the processing fee itself; recovery tools charge their own percentage.</li>
+      </ol>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>How much does Stripe take from a $49 sale in 2026?</summary>
+          <p>$1.72 on a domestic US card (2.9% + 30¢), leaving $47.28. Add 0.74 for a non-US card, 0.35 for Billing on half-subscription revenue and 0.25 for Tax, and the blended cost lands near $2.11.</p></details>
+        <details><summary>Is a merchant of record worth 5% when Stripe charges 2.9%?</summary>
+          <p>It depends on what the extra points replace. A merchant of record files sales tax and VAT, absorbs chargebacks and issues compliant invoices. One or two tax countries: no. Twenty jurisdictions with subscriptions: often yes.</p></details>
+        <details><summary>Why is my effective rate higher than the advertised percentage?</summary>
+          <p>Fixed fees, international surcharges, currency conversion, subscription add-ons, dispute fees, unreturned processing on refunds and payout conversion. The effective rate in this calculator includes the fixed fee and your international share, but not chargebacks or payouts.</p></details>
+        <details><summary>What is the difference between a processor and a merchant of record?</summary>
+          <p>A processor moves money while you remain the seller and the merchant of record; a merchant of record is the legal seller, so tax, invoices and chargebacks are its job, which is why its rate is higher.</p></details>
+        <details><summary>Does this calculator include chargebacks, refunds and payout fees?</summary>
+          <p>No — per-transaction rates only. Budget roughly 0.5–1% of revenue for disputes, refunds and payouts on a typical digital product.</p></details>
+        <details><summary>Should I price to cover the fee or absorb it?</summary>
+          <p>Absorb it and round the price up. A visible card surcharge at checkout costs more in conversion than the 3% it recovers, and in several markets it is restricted or prohibited for card payments.</p></details>
+        <details><summary>Is what I type sent anywhere?</summary>
+          <p>No. All calculations run locally in your browser. Nothing is uploaded, stored or logged by this site.</p></details>
+      </div>
+
+      <h2>Related tools</h2>
+      <div class="grid cols-2">
+        <a class="card tool-card" href="/en/tools/saas-unit-economics/">
+          <span class="tag">B2B SaaS</span>
+          <h3>SaaS ROI, CAC Payback &amp; LTV Calculator</h3>
+          <p>Fold processing fees into gross margin, then see payback and LTV:CAC.</p>
+          <span class="go">Open calculator →</span>
+        </a>
+        <a class="card tool-card" href="/en/tools/freelance-tax/">
+          <span class="tag">Tax</span>
+          <h3>US Freelancer &amp; 1099 Tax Calculator</h3>
+          <p>2026–2027 self-employment tax, QBI and quarterly estimates.</p>
+          <span class="go">Open calculator →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="Site">
+      <a href="/en/">All tools</a>
+      <a href="/en/about.html">About</a>
+      <a href="/en/privacy.html">Privacy Policy</a>
+      <a href="/en/terms.html">Terms of Use</a>
+      <a href="mailto:deathyo3@gmail.com">Contact</a>
+    </nav>
+    <p class="disclaimer">Fees are published US-account list prices gathered from provider pricing pages on December 15, 2026 and change without notice. Estimates are for planning only and are not a quote, invoice or financial advice. Verify current pricing with your provider before committing to a budget.</p>
+    <p>© 2026 Neminiss Global Tools. Calculations run in your browser.</p>
+  </div>
+</footer>
+
+<script src="calc.js"></script>
+<script>
+(function () {
+  "use strict";
+  var A = window.PaymentFees;
+  var $ = function (id) { return document.getElementById(id); };
+
+  var DEFAULTS = {
+    orderValue: 49, salesPerMonth: 500, intl: 30, wallet: 20, subs: 50,
+    billing: true, tax: false, targetNet: 40
+  };
+
+  function fmtMoney(n, digits) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var d = digits;
+    if (d === undefined) {
+      if (n === 0) d = 2;
+      else if (Math.abs(n) < 1) d = 3;
+      else d = 2;
+    }
+    return "$" + n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function fmtInt(n) {
+    return Math.round(n).toLocaleString("en-US");
+  }
+  function fmtPct(v, d) {
+    return (v * 100).toFixed(d === undefined ? 2 : d) + "%";
+  }
+
+  /* provider select lives in the results panel heading via a small select
+     placed under the panel, so the headline can follow the chosen provider */
+  var selectedId = "stripe";
+
+  function readParams() {
+    return {
+      orderValue: parseFloat($("orderValue").value) || 0,
+      salesPerMonth: parseFloat($("salesPerMonth").value) || 0,
+      intl: (parseFloat($("intl").value) || 0) / 100,
+      wallet: (parseFloat($("wallet").value) || 0) / 100,
+      subs: (parseFloat($("subs").value) || 0) / 100,
+      billing: $("billing").checked,
+      tax: $("tax").checked,
+      targetNet: parseFloat($("targetNet").value) || 0
+    };
+  }
+
+  function providerRow(sc, id) {
+    for (var i = 0; i < sc.rows.length; i++) {
+      if (sc.rows[i].id === id) return sc.rows[i];
+    }
+    return sc.rows[0];
+  }
+
+  function morPremium(sc) {
+    var cheapestMor = null;
+    var cheapestProcessor = null;
+    sc.rows.forEach(function (r) {
+      if (r.kind === "Merchant of record") {
+        if (!cheapestMor || r.monthly < cheapestMor.monthly) cheapestMor = r;
+      } else if (!cheapestProcessor || r.monthly < cheapestProcessor.monthly) {
+        cheapestProcessor = r;
+      }
+    });
+    if (!cheapestMor || !cheapestProcessor) return null;
+    return {
+      mor: cheapestMor,
+      processor: cheapestProcessor,
+      diff: cheapestMor.monthly - cheapestProcessor.monthly
+    };
+  }
+
+  function render() {
+    var p = readParams();
+    $("intlVal").textContent = Math.round(p.intl * 100) + "%";
+    $("walletVal").textContent = Math.round(p.wallet * 100) + "%";
+    $("subsVal").textContent = Math.round(p.subs * 100) + "%";
+
+    var sc = A.compare(p);
+    var sel = providerRow(sc, selectedId);
+
+    $("headlineLabel").textContent = "Monthly processing fees — " + sel.name;
+    $("monthlyFees").textContent = fmtMoney(sel.monthly, sel.monthly >= 1000 ? 0 : 2);
+    $("monthlySub").textContent = fmtInt(p.salesPerMonth * (p.orderValue > 0 ? 1 : 0)) + " orders/month at " +
+      fmtMoney(p.orderValue, 2) + " · " + fmtMoney(sel.annual, 0) + "/year";
+
+    $("perOrder").textContent = fmtMoney(sel.perOrder);
+    $("effectiveRate").textContent = fmtPct(sel.effective);
+    $("netRevenue").textContent = fmtMoney(sel.net, 0);
+
+    var prem = morPremium(sc);
+    if (prem) {
+      $("morPremium").textContent = fmtMoney(prem.diff, 0) + "/mo";
+      $("morPremiumNote").textContent = prem.mor.name + " vs " + prem.processor.name;
+    }
+
+    var rows = [
+      ["Rate card", sel.headline],
+      ["Blended rate used", fmtPct(sel.rate)],
+      ["Fixed fee per order", fmtMoney(sel.fixed, 2)],
+      ["Fee per order", sel.name + " · " + fmtMoney(sel.perOrder)],
+      ["Monthly fees", fmtMoney(sel.monthly, 2)],
+      ["Annual fees", fmtMoney(sel.annual, 0)],
+      ["Net revenue per month", fmtMoney(sel.net, 2)],
+      ["Sales tax handling", sel.tax]
+    ];
+    var html = "";
+    rows.forEach(function (r) {
+      html += '<div class="brow"><span class="k">' + r[0] + '</span><span class="v">' + r[1] + "</span></div>";
+    });
+    $("breakdown").innerHTML = html;
+
+    var cheapest = sc.cheapest;
+    var verdict = $("verdict");
+    if (cheapest && sel && cheapest.id !== sel.id) {
+      var save = sel.monthly - cheapest.monthly;
+      verdict.className = "verdict good";
+      verdict.innerHTML = "<strong>Cheapest on this checkout:</strong> " + cheapest.name + " at " +
+        fmtMoney(cheapest.monthly, 2) + "/month (" + fmtPct(cheapest.effective) + " effective) — " +
+        fmtMoney(save, 2) + " less per month than " + sel.name + ", or " +
+        fmtMoney(save * 12, 0) + " a year. Compare what each one includes before switching: tax filing and chargebacks are inside a merchant-of-record fee.";
+    } else if (cheapest) {
+      verdict.className = "verdict good";
+      verdict.innerHTML = "<strong>Lowest cost on this checkout.</strong> " + sel.name + " is the cheapest of the five at this order value and volume.";
+    } else {
+      verdict.className = "verdict warn";
+      verdict.innerHTML = "<strong>Note:</strong> enter an order value and volume to compare providers.";
+    }
+
+    /* comparison table */
+    var body = "";
+    sc.rows.forEach(function (row) {
+      var diff = row.monthly - sel.monthly;
+      var diffText;
+      if (row.id === sel.id) diffText = "selected";
+      else if (Math.abs(diff) < 0.5) diffText = "≈ same";
+      else if (diff < 0) diffText = "−" + fmtMoney(Math.abs(diff), 0);
+      else diffText = "+" + fmtMoney(diff, 0);
+      body += '<tr' + (row.id === sel.id ? ' class="is-selected"' : "") + ">" +
+        "<td>" + row.name + (row.badge === "legacy" ? ' <span style="color:var(--muted);font-size:0.8em">closing</span>' : "") + "</td>" +
+        "<td>" + row.kind + "</td>" +
+        '<td style="text-align:right;white-space:nowrap">' + row.headline + "</td>" +
+        '<td class="num">' + fmtMoney(row.perOrder) + "</td>" +
+        '<td class="num">' + fmtPct(row.effective) + "</td>" +
+        '<td class="num">' + fmtMoney(row.monthly, row.monthly >= 1000 ? 0 : 2) + "</td>" +
+        '<td class="num">' + diffText + "</td>" +
+        "</tr>";
+    });
+    $("cmpBody").innerHTML = body;
+    $("cmpCaption").textContent = "Monthly cost for " + fmtInt(p.salesPerMonth) + " orders at " +
+      fmtMoney(p.orderValue, 2) + " (" + Math.round(p.intl * 100) + "% international, " +
+      Math.round(p.wallet * 100) + "% wallet, " + Math.round(p.subs * 100) + "% subscriptions).";
+
+    /* order-value sensitivity */
+    var values = [9, 19, 29, 49, 99, 199];
+    var aovHtml = "";
+    values.forEach(function (v) {
+      var local = {
+        orderValue: v, salesPerMonth: p.salesPerMonth, intl: p.intl, wallet: p.wallet,
+        subs: p.subs, billing: p.billing, tax: p.tax, targetNet: p.targetNet
+      };
+      var s = A.compare(local);
+      var best = s.rows[0];
+      aovHtml += "<tr" + (Math.abs(v - p.orderValue) < 0.5 ? ' class="is-selected"' : "") + ">" +
+        "<th scope=\"row\">" + fmtMoney(v, 0) + "</th>" +
+        s.rows.map(function (r) { return '<td class="num">' + fmtMoney(r.perOrder) + "</td>"; }).join("") +
+        '<td class="num">' + fmtPct(best.effective) + " · " + best.name + "</td>" +
+        "</tr>";
+    });
+    $("aovBody").innerHTML = aovHtml;
+
+    /* reverse pricing */
+    var netHtml = "";
+    var netbies = A.PLATFORMS;
+    netbies.forEach(function (platform) {
+      var price = A.priceForNet(platform, p.targetNet, p);
+      var fee = price > 0 ? (price - p.targetNet) : 0;
+      var rounded = price > 0 ? Math.ceil(price) : 0;
+      netHtml += "<tr>" +
+        "<td>" + platform.name + "</td>" +
+        '<td class="num">' + (price > 0 ? fmtMoney(fee) : "—") + "</td>" +
+        '<td class="num">' + (price > 0 ? fmtMoney(price) : "—") + "</td>" +
+        '<td class="num">' + (price > 0 ? fmtMoney(rounded, 0) : "—") + "</td>" +
+        "</tr>";
+    });
+    $("netBody").innerHTML = netHtml;
+    $("netCaption").textContent = "Price needed to net " + fmtMoney(p.targetNet, 2) + " per order.";
+  }
+
+  ["orderValue", "salesPerMonth", "intl", "wallet", "subs", "billing", "tax", "targetNet"].forEach(function (id) {
+    $(id).addEventListener("input", render);
+    $(id).addEventListener("change", render);
+  });
+
+  /* let a click on a comparison row change the headline provider */
+  $("cmpBody").addEventListener("click", function (e) {
+    var cell = e.target;
+    while (cell && cell.tagName !== "TR") cell = cell.parentNode;
+    if (!cell) return;
+    var name = cell.firstChild ? cell.firstChild.textContent.trim() : "";
+    A.PLATFORMS.forEach(function (platform) {
+      if (name.indexOf(platform.name) === 0) selectedId = platform.id;
+    });
+    render();
+  });
+
+  $("calcForm").addEventListener("reset", function () {
+    setTimeout(function () {
+      $("orderValue").value = DEFAULTS.orderValue;
+      $("salesPerMonth").value = DEFAULTS.salesPerMonth;
+      $("intl").value = DEFAULTS.intl;
+      $("wallet").value = DEFAULTS.wallet;
+      $("subs").value = DEFAULTS.subs;
+      $("billing").checked = DEFAULTS.billing;
+      $("tax").checked = DEFAULTS.tax;
+      $("targetNet").value = DEFAULTS.targetNet;
+      selectedId = "stripe";
+      render();
+    }, 0);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

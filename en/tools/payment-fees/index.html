@@ -65,7 +65,7 @@
           "name": "How much does Stripe take from a $49 sale in 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On a US account, Stripe charges 2.9% + 30¢ for a domestic card, so a $49 sale costs $1.72 and you keep $47.28. If the card was issued outside the US, add 1.5% ($0.74), and if Stripe also converts currency add another 1%. With Stripe Billing on subscription volume add 0.7%, and Stripe Tax adds 0.5% per transaction. At a 30% international share and half of revenue on subscriptions, the blended cost of that $49 sale is about $2.11."
+            "text": "On a US account, Stripe charges 2.9% + 30¢ for a domestic card, so a $49 sale costs $1.72 and you keep $47.28. Cards issued outside the US add 1.5%, subscription volume adds 0.7% with Stripe Billing, and Stripe Tax adds 0.5% per transaction. With a 30% international share and half of revenue on subscriptions, the blended cost of that $49 sale is about $2.11 — an effective 4.3%, not 2.9%."
           }
         },
         {
@@ -105,7 +105,7 @@
           "name": "Should I price to cover the fee or absorb it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If you need $40 in hand, charging $40 leaves you with about $38 at a 2.9% + 30¢ rate. The reverse-pricing table shows the price that nets your target after each provider's fee — about $41.70 at Stripe and $42.63 at Paddle at a $40 target. Rounding up to a psychological price point such as $42 or $44 usually covers the fee without a visible surcharge line at checkout."
+            "text": "If you need $40 in hand, charging $40 leaves you with about $38 at a 2.9% + 30¢ rate. The reverse-pricing table shows the price that nets your target after each provider's fee — about $41.85 at Stripe (Billing on) and $42.63 at Paddle at a $40 target. Rounding up to a psychological price point such as $42 or $44 usually covers the fee without a visible surcharge line at checkout."
           }
         },
         {
@@ -342,7 +342,7 @@ price to net  = (target + fixed) ÷ (1 − blended rate)</pre>
       <h2>Frequently asked questions</h2>
       <div class="faq">
         <details><summary>How much does Stripe take from a $49 sale in 2026?</summary>
-          <p>$1.72 on a domestic US card (2.9% + 30¢), leaving $47.28. Add 0.74 for a non-US card, 0.35 for Billing on half-subscription revenue and 0.25 for Tax, and the blended cost lands near $2.11.</p></details>
+          <p>$1.72 on a domestic US card (2.9% + 30¢), leaving $47.28. With a 30% international share and half of revenue on subscriptions the blended cost is about $2.11, because the surcharges apply only to the part of revenue that triggers them.</p></details>
         <details><summary>Is a merchant of record worth 5% when Stripe charges 2.9%?</summary>
           <p>It depends on what the extra points replace. A merchant of record files sales tax and VAT, absorbs chargebacks and issues compliant invoices. One or two tax countries: no. Twenty jurisdictions with subscriptions: often yes.</p></details>
         <details><summary>Why is my effective rate higher than the advertised percentage?</summary>
@@ -554,7 +554,7 @@ price to net  = (target + fixed) ÷ (1 − blended rate)</pre>
       var best = s.rows[0];
       aovHtml += "<tr" + (Math.abs(v - p.orderValue) < 0.5 ? ' class="is-selected"' : "") + ">" +
         "<th scope=\"row\">" + fmtMoney(v, 0) + "</th>" +
-        s.rows.map(function (r) { return '<td class="num">' + fmtMoney(r.perOrder) + "</td>"; }).join("") +
+        s.rows.map(function (r) { return '<td class="num">' + fmtMoney(r.perOrder, 2) + "</td>"; }).join("") +
         '<td class="num">' + fmtPct(best.effective) + " · " + best.name + "</td>" +
         "</tr>";
     });

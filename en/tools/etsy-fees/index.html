@@ -434,8 +434,7 @@ shopify break-even     = $39 ÷ (etsy fee − shopify fee per order)</pre>
 
   function money(n, digits) {
     if (n === null || n === undefined || !isFinite(n)) return "—";
-    var d = digits;
-    if (d === undefined) d = Math.abs(n) < 1 ? 3 : 2;
+    var d = digits === undefined ? 2 : digits;
     return "$" + n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
   }
   function int(n) { return Math.round(n).toLocaleString("en-US"); }
@@ -497,21 +496,30 @@ shopify break-even     = $39 ÷ (etsy fee − shopify fee per order)</pre>
     $("breakdown").innerHTML = html;
 
     var verdict = $("verdict");
+    var priceTarget = A.priceForNet(p.targetProfit, p);
     if (f.net < 0) {
       verdict.className = "verdict warn";
       verdict.innerHTML = "<strong>You lose money on this order.</strong> Fees, materials and shipping come to " +
         money(f.total + p.cogs + p.shipCost) + " against " + money(f.itemPlusShip) + " charged. Raise the price to at least " +
-        money(A.priceForNet(0, p), 2) + " to break even, or " + money(A.priceForNet(p.targetProfit, p), 2) + " to net " + money(p.targetProfit, 0) + ".";
+        money(A.priceForNet(0, p), 2) + " to break even, or " + money(priceTarget, 2) + " to net " + money(p.targetProfit, 0) + ".";
     } else if (f.takeRate > 0.2) {
       verdict.className = "verdict warn";
       verdict.innerHTML = "<strong>Fees take " + pct(f.takeRate) + " of this order.</strong> Offsite Ads is the main reason — at " +
-        p.offsiteShare + "% of orders the ad commission averages " + money(f.offsite) + " per sale. Dropping the share to 0 would keep " +
-        money(f.offsite) + " more per order, and the price that nets " + money(p.targetProfit, 0) + " is " + money(A.priceForNet(p.targetProfit, p), 2) + ".";
+        p.offsiteShare + "% of orders the ad commission averages " + money(f.offsite) + " per sale. At zero ad share you would keep " +
+        money(f.offsite) + " more and net " + money(f.net + f.offsite) + "; the price that nets " + money(p.targetProfit, 0) +
+        " at your current mix is " + money(priceTarget, 2) + ".";
     } else {
       verdict.className = "verdict good";
-      verdict.innerHTML = "<strong>Fees take " + pct(f.takeRate) + ".</strong> To net " + money(p.targetProfit, 0) +
-        " per order after fees, materials and label, charge " + money(A.priceForNet(p.targetProfit, p), 2) +
-        " instead of " + money(p.price, 2) + ". Round up to a clean price rather than adding a surcharge at checkout.";
+      if (f.net >= p.targetProfit) {
+        verdict.innerHTML = "<strong>Fees take " + pct(f.takeRate) + ".</strong> This order nets " + money(f.net) +
+          ", above your " + money(p.targetProfit, 0) + " target. The price that nets exactly that is " + money(priceTarget, 2) +
+          ", so you have room to discount — or keep the price and bank the difference. Each extra dollar of price keeps about " +
+          money(1 - f.takeRate) + " after fees.";
+      } else {
+        verdict.innerHTML = "<strong>Fees take " + pct(f.takeRate) + ".</strong> This order nets " + money(f.net) +
+          ", short of your " + money(p.targetProfit, 0) + " target. Charge " + money(priceTarget, 2) +
+          " to net it — rounding up to a clean price converts better than a visible surcharge at checkout.";
+      }
     }
 
     /* fee table */

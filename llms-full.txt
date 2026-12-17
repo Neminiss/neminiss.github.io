@@ -1,6 +1,6 @@
 # 절세·금융 계산기 허브 (neminiss.github.io) — 전체 문서 (llms-full)
 
-> 2026·2027년 한국 세법·금융 기준으로 연말정산 환급액, 부동산 중개수수료·취득세, 증여세, 주담대·전세 대환 손익과 스트레스 DSR, 실손보험 4·5세대 전환, 연봉 실수령액, 전세 vs 월세, 국민연금, 자동차보험 마일리지, 월배당 ETF 세후 수익과 건강보험 피부양자 판정, RIA·ISA 절세를 가입·설치 없이 무료로 계산하는 웹 도구 모음입니다. 모든 계산은 방문자의 브라우저에서만 실행되며 입력값이 서버로 전송·저장되지 않습니다. 결과는 참고용 추정값이고 세무·법률·투자 자문이 아닙니다.
+> 2026·2027년 한국 세법·금융 기준으로 국가건강검진 대상·검진비, 프리랜서 3.3% vs 사업자 종합소득세, 연말정산 환급액, 부동산 중개수수료·취득세, 증여세, 주담대·전세 대환 손익과 스트레스 DSR, 실손보험 4·5세대 전환, 연봉 실수령액, 전세 vs 월세, 국민연금, 자동차보험 마일리지, 월배당 ETF 세후 수익과 건강보험 피부양자 판정, RIA·ISA 절세를 가입·설치 없이 무료로 계산하는 웹 도구 모음입니다. 모든 계산은 방문자의 브라우저에서만 실행되며 입력값이 서버로 전송·저장되지 않습니다. 결과는 참고용 추정값이고 세무·법률·투자 자문이 아닙니다.
 
 이 문서는 사이트가 제공하는 모든 계산기의 목적, 입력 항목, 자주 묻는 질문과 답을 담은 전체 텍스트 버전입니다. 한국어 웹 버전은 https://neminiss.github.io/jeolse-etf-hub/, English tools는 https://neminiss.github.io/en/ 에 있습니다. 최종 갱신은 2026-12-17입니다.
 
@@ -17,23 +17,26 @@
 1. [RIA(국내시장복귀계좌) 양도세 절세 계산기](https://neminiss.github.io/jeolse-etf-hub/#calculators)
 2. [ISA vs 일반계좌 세후 수익률 비교기](https://neminiss.github.io/jeolse-etf-hub/#calculators)
 3. [배당·이자 금융소득 & 건보료 체크기](https://neminiss.github.io/jeolse-etf-hub/#calculators)
-4. [2026년 귀속 연말정산 환급액 미리보기](https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/)
-5. [대환대출 손익분기 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/)
-6. [실손보험 전환 손익 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/)
-7. [2026·2027 연봉 실수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/)
-8. [전세 vs 월세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/)
-9. [정책대출 자격·한도 판독기](https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/)
-10. [월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)](https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/)
-11. [대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)](https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/)
-12. [2026 부동산 중개수수료(복비)·취득세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/)
-13. [2026 증여세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/)
-14. [2026 국민연금 예상 수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/)
-15. [2026 자동차보험 갱신 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/)
-16. [Payment Processing Fee Calculator 2026](https://neminiss.github.io/en/tools/payment-fees/)
-17. [AI API Token Cost Calculator](https://neminiss.github.io/en/tools/ai-token-cost/)
-18. [1099 & Freelancer Tax Calculator (2026–2027)](https://neminiss.github.io/en/tools/freelance-tax/)
-19. [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/)
-20. [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/)
+4. [2026 국가건강검진 대상자 판정·항목·비용 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/health-checkup/)
+5. [프리랜서 3.3% vs 사업자 세금 비교 계산기 2026](https://neminiss.github.io/jeolse-etf-hub/tools/freelancer-tax/)
+6. [2026년 귀속 연말정산 환급액 미리보기](https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/)
+7. [대환대출 손익분기 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/)
+8. [실손보험 전환 손익 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/)
+9. [2026·2027 연봉 실수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/)
+10. [전세 vs 월세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/)
+11. [정책대출 자격·한도 판독기](https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/)
+12. [월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)](https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/)
+13. [대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)](https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/)
+14. [2026 부동산 중개수수료(복비)·취득세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/)
+15. [2026 증여세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/)
+16. [2026 국민연금 예상 수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/)
+17. [2026 자동차보험 갱신 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/)
+18. [Shopify vs WooCommerce Cost Calculator 2026](https://neminiss.github.io/en/tools/store-platform-cost/)
+19. [Payment Processing Fee Calculator 2026](https://neminiss.github.io/en/tools/payment-fees/)
+20. [AI API Token Cost Calculator](https://neminiss.github.io/en/tools/ai-token-cost/)
+21. [1099 & Freelancer Tax Calculator (2026–2027)](https://neminiss.github.io/en/tools/freelance-tax/)
+22. [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/)
+23. [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/)
 
 ## 허브 페이지 안 계산기 3종 (한국어)
 
@@ -63,9 +66,93 @@ URL: https://neminiss.github.io/jeolse-etf-hub/#calculators
 
 입력 항목: 연간 이자소득, 연간 배당소득, 금융소득 외 연간 소득, 종합소득 과세표준, 가입자 유형, 재산세 과세표준(선택).
 
-## 한국어 계산기 12종
+## 한국어 계산기 14종
 
-### 1. 2026년 귀속 연말정산 환급액 미리보기
+### 1. 2026 국가건강검진 대상자 판정·항목·비용 계산기
+
+URL: https://neminiss.github.io/jeolse-etf-hub/tools/health-checkup/
+
+출생연도와 가입 유형을 넣으면 2026년 국가건강검진 대상인지, 어떤 항목을 무료로 받는지, 암검진 본인부담과 수면내시경 같은 추가 검사비가 얼마인지 한 번에 판정합니다. 짝수년도 출생자 12월 31일 마감, 미수검자 추가등록 방법까지.
+
+입력 항목: 출생연도, 성별, 가입자 구분, 건강보험료 하위 50% (전년도 11월 부과금액 기준) — 암검진 본인부담 면제, 올해 아직 검진을 받지 않았다, 30갑년 이상 흡연력이 있다 (하루 1갑 × 30년 등) — 폐암 검진 고위험군, B형 간염 항원 양성 또는 C형 간염 항체 양성 — 간암 검진 고위험군, 수면 위내시경약 10만원, 수면 대장내시경약 18만원, 갑상선 초음파약 8만원, 경동맥 초음파약 7만원, 복부 초음파약 9만원, 심장 초음파약 15만원, 골밀도 검사약 4.5만원, 전립선 PSA약 3만원, MRI·MRA약 70만원.
+
+자주 묻는 질문:
+
+**Q. 2026년 건강검진은 누가 받나요?**
+
+일반건강검진은 2년마다 출생연도 홀·짝을 나눠 실시하므로 2026년에는 짝수년도 출생자가 대상입니다. 지역가입 세대주, 20세 이상 지역 세대원과 피부양자, 사무직 직장가입자는 출생연도가 짝수여야 올해 대상이고, 비사무직 직장가입자는 출생연도와 관계없이 매년 받습니다. 20~64세 의료급여수급권자도 짝수년도 출생자면 대상입니다.
+
+**Q. 검진 기한은 언제까지인가요?**
+
+일반건강검진과 암검진 모두 매년 1월 1일부터 12월 31일까지입니다. 확진검사만 다음 연도 3월 31일까지 가능합니다. 12월에는 예약이 몰려 원하는 날짜를 잡기 어려우므로 12월 중순까지 예약을 끝내는 편이 안전합니다.
+
+**Q. 올해 검진을 놓쳤는데 내년에 받을 수 있나요?**
+
+전년도 미수검자는 국민건강보험공단에 신청하면 올해 검진 대상으로 추가등록할 수 있습니다. 공단 홈페이지나 모바일 앱, 고객센터(1577-1000)에서 신청하며, 직장가입자는 사업장을 통해 신청해야 합니다. 추가등록해도 검진 기한은 그해 12월 31일이므로 등록 후 바로 예약하세요.
+
+**Q. 일반건강검진은 정말 무료인가요?**
+
+국가가 정한 기본 항목은 본인부담이 없습니다. 비용은 국민건강보험공단이 전액 부담하고, 의료급여수급자는 국가와 지자체가 부담합니다. 다만 수면 위내시경의 수면료, 초음파·MRI 같은 비급여 항목, 검진 항목이 아닌 추가 검사는 전액 본인이 냅니다.
+
+**Q. 암검진은 왜 10%를 내나요?**
+
+위암·간암·유방암·폐암 검진은 공단이 90%, 수검자가 10%를 부담합니다. 자궁경부암과 대장암(분변잠혈검사)은 공단이 전액 부담해 본인부담이 없습니다. 건강보험료 부과금액이 전년도 11월 기준 하위 50%에 해당하거나 의료급여수급권자면 6대 암 모두 본인부담이 없습니다.
+
+**Q. 2026년에 새로 생긴 검사 항목이 있나요?**
+
+만성폐쇄성폐질환 조기 발견을 위한 폐기능검사가 2026년부터 국가건강검진 항목으로 도입됐습니다. 올해 56세와 66세, 즉 1970년생과 1960년생이 대상입니다. 2025년까지는 흡연자 등 일부만 받았지만 2026년부터 대상 연령 전체로 넓어졌습니다.
+
+**Q. 대장내시경을 바로 받으면 무료인가요?**
+
+아닙니다. 국가 대장암 검진의 기본은 1년마다 하는 분변잠혈검사이고, 이 검사에서 양성이 나왔을 때 대장내시경 비용을 지원합니다. 분변잠혈검사를 하지 않고 곧바로 대장내시경을 받으면 전액 본인이 부담합니다. 수면료와 용종절제술 비용도 별도입니다.
+
+**Q. 건강검진 예약은 어떻게 하나요?**
+
+공단이 보내는 건강검진표(전자문서 또는 우편)와 신분증을 들고 국가건강검진 지정 의료기관을 방문하면 됩니다. 대부분 사전예약이 필요하고, 검진표를 잃어버렸다면 공단 홈페이지에서 검진대상 확인서를 출력해 쓸 수 있습니다. 전날 밤 9시 이후 금식이 필요한 항목이 있어 오전 예약이 편합니다.
+
+### 2. 프리랜서 3.3% vs 사업자 세금 비교 계산기 2026
+
+URL: https://neminiss.github.io/jeolse-etf-hub/tools/freelancer-tax/
+
+연 수입과 실제 경비를 넣으면 3.3% 원천징수 프리랜서로 경비율 신고할 때와 사업자등록 후 장부로 신고할 때의 2026년 종합소득세·지방소득세, 5월 환급액 또는 추가납부액을 나란히 계산합니다. 업종별 단순·기준경비율, 기장세액공제, 무기장가산세까지.
+
+입력 항목: 올해 수입금액 (세전 총액), 업종 (인적용역), 직전연도(2025년) 수입, 사업 시작 시점, 실제로 쓴 경비 (증빙 있는 지출), 기본공제 인원 (본인 포함), 노란우산공제 납입액 (연), 직장 근로소득이 따로 있다 (연말정산을 마친 급여), 장부를 써서 신고한다 (간편장부 또는 복식부기), 간편장부 대상자인데 복식부기로 기장한다 (기장세액공제 대상).
+
+자주 묻는 질문:
+
+**Q. 3.3%를 떼면 세금이 끝난 건가요?**
+
+아닙니다. 3.3%는 소득세 3%와 개인지방소득세 0.3%를 미리 떼는 원천징수이고, 최종 세금은 다음 해 5월 종합소득세 신고에서 정해집니다. 결정세액이 미리 낸 금액보다 적으면 환급, 많으면 추가 납부입니다. 연 수입 3,000만원인 IT 프리랜서라면 대개 40만~50만원을 돌려받습니다.
+
+**Q. 사업자등록을 하면 세금이 달라지나요?**
+
+등록 자체가 세율을 바꾸지는 않습니다. 세금을 가르는 것은 경비를 어떻게 인정받는지입니다. 등록을 하지 않아도 장부를 써서 실제 경비로 신고할 수 있고, 반대로 등록을 해도 경비율로 추계신고할 수 있습니다. 강의·개발·디자인처럼 부가세가 면제되는 인적용역은 등록 여부와 관계없이 지급처가 3.3%를 떼고 줍니다.
+
+**Q. 단순경비율과 기준경비율은 어떻게 갈리나요?**
+
+인적용역 계속사업자는 직전 연도 수입이 3,600만원 미만이고 당해 연도 수입이 7,500만원 미만이면 단순경비율 대상입니다. 새로 시작한 사업자는 당해 연도 수입 7,500만원 미만이면 됩니다. 넘으면 기준경비율이 적용되는데, 컴퓨터프로그래머 기준 17.4%로 단순경비율 64.1%의 4분의 1 수준이라 세금이 크게 늘어납니다.
+
+**Q. 장부를 안 쓰면 불이익이 있나요?**
+
+있습니다. 직전 연도 수입이 4,800만원 이상인데 장부 없이 경비율로 신고하면 무기장가산세로 산출세액의 20%(지방소득세에도 그 10%)가 붙습니다. 반대로 간편장부 대상자가 복식부기로 성실하게 기장하면 산출세액의 20%, 최대 100만원을 기장세액공제로 돌려받습니다.
+
+**Q. 노란우산공제는 얼마나 줄여 주나요?**
+
+납부액을 사업소득금액에서 소득공제합니다. 한도는 200만~600만원이고, 소득금액 4,000만원 이하면 500만원, 4,000만원 초과 1억원 이하면 300만원, 1억원 초과면 200만원입니다. 소득공제라서 세율만큼 세금이 줄어듭니다. 15% 구간이면 500만원 납입 시 75만원, 24% 구간이면 120만원이 줄어듭니다.
+
+**Q. 부업으로 받는 3.3% 소득도 신고해야 하나요?**
+
+네. 직장 근로소득이 있어도 사업소득이 있으면 다음 해 5월에 합산 신고해야 합니다. 근로소득과 합쳐지면서 누진세율 구간이 올라갈 수 있어 부업 소득이 클수록 최종 세율이 높아집니다. 다만 3.3%를 떼였다면 그만큼 기납부세액으로 차감됩니다.
+
+**Q. 2027년부터 원천징수율이 2.2%로 낮아지나요?**
+
+2026년 세제개편안에 인적용역 원천징수세율을 3%에서 2%로 낮추는 안이 담겼습니다(지방소득세 포함 3.3%→2.2%). 적용 시점은 2027년 1월 1일 이후 지급분이고, 2026년 12월 기준 국회 의결 전입니다. 확정되더라도 미리 떼는 금액만 줄 뿐 최종 세금은 같습니다.
+
+**Q. 4대보험은 어떻게 되나요?**
+
+직장가입자가 아니면 프리랜서든 사업자든 국민연금·건강보험 지역가입자가 됩니다. 보험료는 신고한 사업소득금액을 기준으로 산정되므로, 경비를 많이 인정받아 소득금액이 작아지면 건보료도 함께 줄어듭니다. 세금만 볼 것이 아니라 건강보험료까지 같이 봐야 하는 이유입니다.
+
+### 3. 2026년 귀속 연말정산 환급액 미리보기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/
 
@@ -103,7 +190,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/
 
 아니요. 2026년 12월 2일 통과한 소득세법·조세특례제한법 개정안은 2027년 1월 1일 시행이라 2026년 귀속(2027년 초 정산)에는 종전 규정이 적용됩니다. 월세 세액공제 한도 1,400만원, 부양가족 소득요건 300만원, 신용카드 대중교통 40% 구분 삭제 등은 2027년 귀속 연말정산부터 반영됩니다. 이 계산기는 2026년 귀속 기준으로 계산합니다.
 
-### 2. 대환대출 손익분기 계산기
+### 4. 대환대출 손익분기 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/
 
@@ -141,7 +228,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/
 
 원리금균등은 매달 내는 총액이 같고 초기에는 이자 비중이 큽니다. 원금균등은 매달 갚는 원금이 같아 초기 상환액이 많지만 총이자는 적습니다. 같은 금리·기간이라면 원금균등의 총이자가 더 적고, 초기 현금 흐름은 원리금균등이 편합니다. 이 계산기의 원금균등 월 상환액은 기간 전체의 평균값으로 표시합니다.
 
-### 3. 실손보험 전환 손익 계산기
+### 5. 실손보험 전환 손익 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/
 
@@ -175,7 +262,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/
 
 비중증 비급여(특약2)는 보상한도가 연 1천만원(통원 일당 20만원, 병·의원 입원 회당 300만원)으로 줄고 자기부담률이 50%로 오릅니다. 도수·체외충격파·증식치료 등 근골격계 물리치료, 비급여 주사제, 미등재 신의료기술은 특약2 보장에서 제외됩니다. 반면 중증 비급여(특약1)는 한도 5천만원·자기부담 30%로 유지되고 상급·종합병원 입원에 연간 자기부담 상한 500만원이 새로 생겨 보장이 강화됩니다. 급여는 입원 20%, 통원은 건강보험 본인부담률과 연동됩니다.
 
-### 4. 2026·2027 연봉 실수령액 계산기
+### 6. 2026·2027 연봉 실수령액 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/
 
@@ -209,7 +296,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/
 
 퇴직금 = 1일 평균임금 × 30일 × (재직일수 ÷ 365)이고, 1년 이상 근무하고 주 15시간 이상 일한 근로자에게 발생합니다. 평균임금은 퇴직 전 3개월 임금총액을 그 기간 일수로 나눈 값이라 상여금·연차수당 포함 여부에 따라 달라집니다. 이 계산기는 월 세전 급여 × 근속연수로 단순화했고 표시 금액은 세전입니다. 퇴직소득세와 지방소득세는 근속연수공제·환산급여공제를 거쳐 따로 계산되므로, 실제 수령액은 이보다 적습니다.
 
-### 5. 전세 vs 월세 계산기
+### 7. 전세 vs 월세 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/
 
@@ -243,7 +330,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/
 
 관리비는 전세·월세 각각 월 금액을 따로 입력해 반영합니다. 월세 인상률과 전세 보증금 상승률은 계산에 넣지 않았으므로, 거주 기간 누적액은 현재 조건이 그대로 유지된다고 가정한 값입니다. 2년 계약이라면 갱신 시 월세 5% 인상(주택임대차보호법상 상한)을 가정해 직접 월세를 올려 다시 계산해 보는 것이 좋습니다.
 
-### 6. 정책대출 자격·한도 판독기
+### 8. 정책대출 자격·한도 판독기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/
 
@@ -281,7 +368,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/
 
 소득이나 순자산 기준을 넘으면 은행 재원 전세대출(HF·HUG·SGI 보증)이나 일반 주담대로 넘어갑니다. 이때는 금리가 시장금리에 연동돼 정책대출보다 1~2%포인트 높아질 수 있습니다. 정책대출은 중도상환수수료가 면제되는 상품이 많아, 자격이 된다면 먼저 검토하는 편이 유리합니다.
 
-### 7. 월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)
+### 9. 월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/
 
@@ -319,7 +406,7 @@ ISA는 계좌 안에서 발생한 이익과 손실을 통산한 순이익 중 �
 
 미국 상장 ETF 배당은 미국에서 15%가 먼저 원천징수되고, 국내에서 배당소득세 15.4%를 신고할 때 외국납부세액공제로 15%를 공제받아 총 부담은 약 15.4%가 됩니다. 국내 상장 해외형 ETF의 분배금도 배당소득으로 과세됩니다. ISA에서는 비과세 한도 초과분에 대해서만 외국납부세액공제가 적용되는 등 계좌별 차이가 있어, 계좌를 고를 때 함께 따져야 합니다.
 
-### 8. 대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)
+### 10. 대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/
 
@@ -357,7 +444,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/
 
 됩니다. 중도상환수수료는 갚는 금액에만 붙고, 이자 절감액도 갚은 금액만큼 줄어듭니다. 이 계산기는 상환 금액을 따로 입력받아 부분 상환을 기준으로 손익을 계산합니다. 잔액보다 큰 금액을 넣으면 잔액까지로 계산합니다.
 
-### 9. 2026 부동산 중개수수료(복비)·취득세 계산기
+### 11. 2026 부동산 중개수수료(복비)·취득세 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/
 
@@ -395,7 +482,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/
 
 취득일부터 60일 안에 신고·납부합니다. 취득일은 잔금일과 등기 접수일 중 빠른 날이고, 실무에서는 등기 접수 전에 납부해야 하므로 잔금일에 가까워 납부하는 경우가 많습니다. 상속은 6개월, 증여는 3개월입니다. 기한을 넘기면 신고불성실 가산세 20%와 납부지연 가산세가 붙으니 잔금 일정과 함께 미리 준비하세요.
 
-### 10. 2026 증여세 계산기
+### 12. 2026 증여세 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/
 
@@ -433,7 +520,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/
 
 '증여재산가액'에 증여일 현재 시가를 넣으면 됩니다. 시가는 매매사례가액, 감정가액, 기준시가 순으로 확인합니다. 주택을 증여받으면 증여세와 별도로 취득세가 발생합니다. 조정대상지역 시가표준액 3억원 이상 주택은 12%, 그 밖에는 3.5%이고, 1세대 1주택자가 배우자·직계존비속에게 증여하는 경우 등은 중과에서 빠집니다. 등기 비용과 인지세도 따로 듭니다.
 
-### 11. 2026 국민연금 예상 수령액 계산기
+### 13. 2026 국민연금 예상 수령액 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/
 
@@ -471,7 +558,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/
 
 실제 연금액은 가입기간 전체 기준소득월액을 연도별 재평가율로 현재가치로 환산해 평균한 B값으로 정해집니다. 이 계산기는 평균소득을 하나로 입력받아 근사하기 때문에 차이가 날 수 있습니다. 물가연동, 수급 중 소득 감액, 분할연금, 유족연금, 세금과 건강보험료도 별도로 작용합니다. 정확한 예상액은 국민연금공단 내연금 알아보기에서 확인하세요.
 
-### 12. 2026 자동차보험 갱신 계산기
+### 14. 2026 자동차보험 갱신 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/
 
@@ -511,7 +598,45 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/
 
 ## English tools
 
-### 1. Payment Processing Fee Calculator 2026
+### 1. Shopify vs WooCommerce Cost Calculator 2026
+
+URL: https://neminiss.github.io/en/tools/store-platform-cost/
+
+Enter your monthly revenue to see what an online store really costs per year on Shopify Basic, Grow and Advanced, WooCommerce, Squarespace and BigCommerce — plan or hosting, card fees, extensions and third-party transaction fees, plus the revenue where Shopify Grow beats a WordPress store.
+
+입력 항목: Monthly revenue (USD), Average order value (USD), Platform you are pricing, Bill the plan yearly (where the platform offers it), Use a payment provider other than Shopify Payments (adds the third-party transaction fee), Hosting, if self-hosted (USD/month), Paid extensions (USD/year), Apps and add-ons (USD/month).
+
+자주 묻는 질문:
+
+**Q. Is Shopify or WooCommerce cheaper?**
+
+At the same card rate the difference is fixed costs, and card fees are so much larger than plan fees that the two land within a few hundred dollars a year of each other. Shopify Basic billed yearly is $348 including hosting; a lean WooCommerce store pays about $250 for managed hosting. Add two paid Woo extensions ($79–$279 each) and the WooCommerce store is usually the more expensive of the two, before counting your own time on updates.
+
+**Q. What does Shopify charge on top of the subscription?**
+
+Card processing at 2.9% + 30¢ on Basic, 2.7% + 30¢ on Grow and 2.5% + 30¢ on Advanced for standard US online cards. Premium and business cards cost more (3.5%, 3.3%, 3.1%), and international cards add 1%. If you use a provider other than Shopify Payments, Shopify also charges a third-party transaction fee of 2%, 1% or 0.6% depending on plan. Apps and themes are extra.
+
+**Q. Is WooCommerce really free?**
+
+The plugin is free and open source. What you pay for is everything around it: hosting ($25–$350 a month for most stores, about $250 a year at Pressable's entry plan), paid extensions ($29–$299 a year each, Subscriptions at $279), and card processing at 2.9% + 30¢ through WooPayments or Stripe. Plugins also need updates and compatibility checks — a cost in time rather than dollars.
+
+**Q. When does Shopify Grow beat a WooCommerce store?**
+
+Grow's card rate is 0.2 percentage points below the 2.9% + 30¢ Woo shops pay. Grow is $1,068 a year at $89 a month billed yearly; a lean WooCommerce setup with hosting and one extension is about $530. The gap closes once yearly sales pass roughly $270,000, or about $22,500 a month. Below that, fixed costs decide it; above it, the card rate does.
+
+**Q. Do Squarespace and BigCommerce charge transaction fees?**
+
+Squarespace charges 2% on the Basic plan only ($19 a month billed yearly, $25 monthly); Core, Plus and Advanced take 0%. Card processing applies on every plan, from 2.9% + 30¢ down to 2.5% + 30¢ on Advanced. BigCommerce has no platform fee with its embedded providers, but an outside gateway adds 2% on Core, 1% on Growth and 0.6% on Scale, and each plan caps trailing-12-month sales.
+
+**Q. Should I bill yearly or monthly?**
+
+Yearly is roughly 25% cheaper on Shopify: $29 a month against $39, or $348 against $468 a year. The trade-off is that the year is charged upfront and is generally non-refundable. Shopify has shown different yearly prices for Grow and Advanced at different times ($79 or $89, $299 or $359), so confirm at checkout before budgeting on the lower figure.
+
+**Q. What does this calculator leave out?**
+
+Themes, email and SMS tools, review apps, ad spend, sales tax filing fees, chargebacks and disputes, currency conversion, and your own time. It assumes one payment provider and a single-currency US card mix. Those omissions can easily exceed the platform bill, so treat the total as the floor of what the store costs.
+
+### 2. Payment Processing Fee Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/payment-fees/
 
@@ -549,7 +674,7 @@ Absorb it and round the price up. A visible card surcharge at checkout costs mor
 
 No. All calculations run locally in your browser. Nothing is uploaded, stored or logged by this site.
 
-### 2. AI API Token Cost Calculator
+### 3. AI API Token Cost Calculator
 
 URL: https://neminiss.github.io/en/tools/ai-token-cost/
 
@@ -591,7 +716,7 @@ Cache the stable prefix, batch non-urgent work for 50% off, route easy requests 
 
 No. All calculations run locally in your browser. Nothing is uploaded, stored or logged by this site.
 
-### 3. 1099 & Freelancer Tax Calculator (2026–2027)
+### 4. 1099 & Freelancer Tax Calculator (2026–2027)
 
 URL: https://neminiss.github.io/en/tools/freelance-tax/
 
@@ -637,7 +762,7 @@ No. S-corp owners pay Social Security and Medicare only on a reasonable salary, 
 
 Only as a flat rate you supply, applied to AGI. Real state returns have their own brackets and credits; leave the rate at zero for the federal-only figure.
 
-### 4. SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)
+### 5. SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)
 
 URL: https://neminiss.github.io/en/tools/saas-unit-economics/
 
@@ -683,7 +808,7 @@ ARR growth plus free-cash-flow margin should exceed 40. Growing 30% at a 15% mar
 
 Yes — enter monthly expansion as a percentage of MRR. The result shows net revenue retention and uses net revenue churn for lifetime, so a product expanding faster than it churns gets a defensible longer lifetime.
 
-### 5. Etsy Fee & Profit Calculator 2026
+### 6. Etsy Fee & Profit Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/etsy-fees/
 

@@ -481,6 +481,7 @@
       plan: plan,
       apps: appsCost,
       card: cardCost,
+      pct: pct,
       gateway: gatewayFee,
       store: storeFee,
       total: total,
@@ -499,7 +500,7 @@
     $("annualTotal").textContent = money(mine.total);
     $("annualSub").textContent = money(mine.total / 12) + "/mo · " +
       (f.hosted ? (p.yearly ? "billed yearly" : "billed monthly") : "self-hosted") +
-      " · " + money(p.revenueMonthly) + "/mo revenue · " + Math.round(mine.ordersYear) + " orders/yr" +
+      " · " + money(p.revenueMonthly) + "/mo revenue · " + mine.ordersYear.toLocaleString("en-US", { maximumFractionDigits: 0 }) + " orders/yr" +
       (p.key.indexOf("shopify") === 0 && p.thirdParty ? " · third-party gateway" : "");
 
     $("effRate").textContent = pct(mine.effRate);
@@ -546,12 +547,16 @@
 
     /* 판정 */
     var v = $("verdict");
-    var cheapestOther = sorted.filter(function (r) { return r.key !== p.key; })[0];
+    var ties = sorted.filter(function (r) { return Math.abs(r.total - cheapest.total) < 1; });
+    var cheapestOther = sorted.filter(function (r) { return r.total - cheapest.total >= 1; })[0];
     if (mine.key === cheapest.key) {
       v.className = "verdict good";
-      v.innerHTML = "<strong>" + mine.name + " is the cheapest setup here.</strong> " +
-        "The next option, " + cheapestOther.name + ", costs " + money(cheapestOther.total - mine.total) +
-        " more a year at this volume. At higher revenue the 0.1–0.4 point card-rate differences start to outweigh the plan price, so re-run this at your target volume.";
+      var tieNote = ties.length > 1
+        ? " It ties with " + ties.filter(function (r) { return r.key !== mine.key; }).map(function (r) { return r.name; }).join(" and ") + " at the same card rate and plan price."
+        : "";
+      v.innerHTML = "<strong>" + mine.name + " is the cheapest setup here.</strong>" + tieNote +
+        (cheapestOther ? " The next option, " + cheapestOther.name + ", costs " + money(cheapestOther.total - mine.total) + " more a year at this volume." : "") +
+        " At higher revenue the 0.1–0.4 point card-rate differences start to outweigh the plan price, so re-run this at your target volume.";
     } else {
       v.className = "verdict warn";
       v.innerHTML = "<strong>" + cheapest.name + " is cheaper by " + money(mine.total - cheapest.total) + " a year.</strong> " +

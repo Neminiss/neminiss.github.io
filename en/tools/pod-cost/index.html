@@ -210,7 +210,7 @@
             <div class="field">
               <label for="shipCost">Shipping you pay the provider (USD)</label>
               <div class="input-wrap"><input id="shipCost" type="number" min="0" max="500" step="0.01" value="4.95" inputmode="decimal"></div>
-              <p class="hint">First-item rate. Printful adds $2.20 for each extra shirt in the same order.</p>
+              <p class="hint">First-item rate. Printful adds $2.20 per extra shirt, and a $0.40 US holiday surcharge per order to Jan 17, 2027 — add it here if you ship to the US now.</p>
             </div>
           </div>
 
@@ -587,7 +587,9 @@
       v.className = "verdict good";
       v.innerHTML = "<strong>" + money(mine.beforeAds) + " before ad spend, " + pct(mine.margin) + " margin.</strong> " +
         "At your " + p.orders + " orders a month that is " + money(mine.monthly, 0) + " a month. " +
-        (need ? "To hold a " + pct(p.targetMargin, 0) + " margin you need to charge " + money(need) + " (+" + money(need - p.price) + ")." : "");
+        (need ? (need > p.price
+          ? "To hold a " + pct(p.targetMargin, 0) + " margin you would need to charge " + money(need) + ", " + money(need - p.price) + " more."
+          : "You already clear the " + pct(p.targetMargin, 0) + " target — " + money(p.price - need) + " of room before it drops below.") : "");
     }
 
     /* 채널 비교 */
@@ -612,10 +614,9 @@
 
     /* 번들 표 */
     var extra = PROVIDERS[p.providerKey] ? PROVIDERS[p.providerKey].extra : 2.20;
-    var surcharge = PROVIDERS[p.providerKey] ? PROVIDERS[p.providerKey].surcharge : 0;
     var bbody = "";
     [1, 2, 3, 5].forEach(function (n) {
-      var shipTotal = p.shipCost + extra * (n - 1) + surcharge;
+      var shipTotal = p.shipCost + extra * (n - 1);
       var perShirt = shipTotal / n;
       var revenue = (p.price + p.shipCharge) * n;
       var feeRate = (CHANNELS[p.platform].pct + CHANNELS[p.platform].processingPct) * revenue;
@@ -629,8 +630,8 @@
         '<td class="num">' + money(profit) + "</td></tr>";
     });
     $("bundleBody").innerHTML = bbody;
-    $("bundleCaption").textContent = "Shipping per shirt at " + p.shipCost + " first item and " + money(extra, 2) +
-      " each extra, " + (surcharge > 0 ? "including the " + money(surcharge, 2) + " per-order surcharge" : "no surcharge applied") + ".";
+    $("bundleCaption").textContent = "Provider shipping per shirt at " + money(p.shipCost) + " for the first item and " +
+      money(extra, 2) + " for each extra one in the same order.";
   }
 
   window.POD_TOOL = {

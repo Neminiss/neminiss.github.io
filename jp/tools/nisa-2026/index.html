@@ -412,7 +412,13 @@
     if (!isFinite(n)) return "—";
     var abs = Math.abs(n);
     if (abs >= 100000000) return (n / 100000000).toFixed(2) + "億円";
-    if (abs >= 10000) return Math.round(n / 10000).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "万円";
+    if (abs >= 10000) {
+      var man = n / 10000;
+      var s = Math.abs(man) >= 100 || Math.abs(man - Math.round(man)) < 1e-9
+        ? Math.round(man).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",")
+        : man.toFixed(1);
+      return s + "万円";
+    }
     return yen(n);
   }
   function num(v) { v = parseFloat(v); return isFinite(v) ? v : 0; }
@@ -627,7 +633,7 @@
       var months = monthsToFill(total);
       var isSel = Math.abs(total - (p.monthlyTsumitate + p.monthlySeichou)) < 1;
       pbody += "<tr" + (isSel ? ' class="is-selected"' : "") + "><td>" + yen(total) + (isSel ? "（今の入力）" : "") + "</td>" +
-        '<td class="num">' + yenShort(t) + " / " + yenShort(g) + "</td>" +
+        '<td class="num">' + yen(t) + " / " + yen(g) + "</td>" +
         '<td class="num">' + yen(annual) + "</td>" +
         '<td class="num">' + pct(annual / (RULES.annualTsumitate + RULES.annualGrowth), 1) + "</td>" +
         '<td class="num">' + (months / 12).toFixed(1) + "年（" + Math.floor(months / 12) + "年" + (months % 12) + "か月）</td></tr>";

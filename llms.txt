@@ -5,7 +5,8 @@
 ## 사이트 지도
 - [루트 허브](https://neminiss.github.io/): 한국어 계산기와 English tools로 가는 목록.
 - [절세ETF허브 — 한국어 계산기 대문](https://neminiss.github.io/jeolse-etf-hub/): 계산기 20종 + 허브 안 계산기 3종.
-- [English tools 대문](https://neminiss.github.io/en/): 글로벌 툴 9종.
+- [English tools 대문](https://neminiss.github.io/en/): 글로벌 툴 10종.
+- [日本語 マネー節税ハブ 대문](https://neminiss.github.io/jp/): 일본어 계산기 2종(新NISA·ふるさと納税).
 
 ## 허브 페이지 안 계산기 3종 (한국어)
 
@@ -38,6 +39,7 @@
 
 ## English tools
 
+- [Capital Gains Tax Calculator 2026–2027](https://neminiss.github.io/en/tools/capital-gains-tax/): US long-term and short-term capital gains tax for 2026 and 2027 — the 0%, 15% and 20% brackets stacked on ordinary income, the 3.8% net investment income tax, state tax, and what the same gain would cost if sold short-term instead.
 - [Paycheck Calculator 2026–2027](https://neminiss.github.io/en/tools/paycheck-net/): US take-home pay for 2026 and 2027 from salary or hourly pay, filing status, state and 401(k) — federal brackets and standard deduction, FICA with the $184,500 / $192,300 wage base, additional Medicare, the $2,200 / $2,300 Child Tax Credit, net pay per paycheck and employer cost.
 - [Dropshipping Profit Calculator 2026](https://neminiss.github.io/en/tools/dropshipping-profit/): Profit per dropshipping order after supplier cost and shipping, Shopify plan and card fees, returns and cost per acquisition — with break-even ROAS, the price for a target margin and a channel comparison across Shopify, Stripe and PayPal (December 2026 US rates).
 - [Print on Demand Profit Calculator 2026](https://neminiss.github.io/en/tools/pod-cost/): Profit per print-on-demand order after the provider's base cost and shipping, Etsy or Shopify fees, Offsite Ads and ad spend — with December 2026 landed costs for a Bella+Canvas 3001 at Printful, Printify, Gelato and SwiftPOD, and the retail price needed for a target margin.
@@ -48,10 +50,15 @@
 - [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/): LTV:CAC, CAC payback in months, break-even customers and Rule of 40 from MRR, margin, churn and CAC, with 2026 SaaS benchmarks.
 - [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/): What Etsy actually keeps per sale in 2026 (listing, transaction, processing, Offsite Ads), profit per order, and the order volume where your own Shopify store becomes cheaper.
 
+## 日本語ツール (2종)
+
+- [新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円](https://neminiss.github.io/jp/tools/nisa-2026/): 2026年の新NISA（つみたて投資枠 年120万円・成長投資枠 年240万円・年間投資枠 年360万円・生涯非課税保有限度額 1,800万円、うち成長投資枠 1,200万円）で毎月積み立てた場合の評価額と、課税口座との差額（税率20.315%の税金が0円になる節税メリット）、年ごとの推移、枠の残りを計算します。
+- [ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算](https://neminiss.github.io/jp/tools/furusato-tax/): 2026年（令和8年分）の所得税の基礎控除104万円・給与所得控除の最低額74万円を反映し、年収・配偶者控除・扶養控除から、ふるさと納税で自己負担2,000円で済む寄附額の上限（住民税所得割額×20%÷（90%−所得税率×1.021）＋2,000円）と控除の内訳、年収別・家族構成別の早見表を表示します。
+
 ## 사이트 정보
 - [사이트 소개](https://neminiss.github.io/jeolse-etf-hub/about.html): 누가 어떤 기준으로 계산하는지, 데이터 출처와 한계.
 - [개인정보처리방침](https://neminiss.github.io/jeolse-etf-hub/privacy.html): 쿠키·광고(Google AdSense)와 계산값 비전송 원칙.
 - [이용약관](https://neminiss.github.io/jeolse-etf-hub/terms.html): 결과의 성격(참고용 추정값)과 책임 범위.
 - [전체 문서(llms-full.txt)](https://neminiss.github.io/llms-full.txt): 계산기별 입력 항목과 자주 묻는 질문·답 전체.
 
-최종 갱신: 2026-12-20 · 문의: deathyo3@gmail.com
+최종 갱신: 2026-12-21 · 문의: deathyo3@gmail.com

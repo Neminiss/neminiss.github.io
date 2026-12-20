@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円</title>
+<meta name="description" content="毎月の積立額・想定年率・運用期間から、2026年の新NISA（つみたて投資枠 年120万円・成長投資枠 年240万円・生涯1,800万円）の非課税メリットを計算。課税口座20.315%との差額、生涯枠の残り、年ごとの推移を無料で表示します。">
+<meta name="keywords" content="新NISA 計算機, 新NISA シミュレーション, NISA 2026, つみたて投資枠 120万円, 成長投資枠 240万円, 非課税保有限度額 1800万円, NISA 節税 計算, 課税口座 20.315%, 新NISA 積立 シミュレーター, NISA 税金 いくら">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jp/tools/nisa-2026/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="マネー節税ハブ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="新NISA 2026 積立・非課税メリット計算機 — 税金が0円になる金額を計算">
+<meta property="og:description" content="つみたて投資枠 年120万円・成長投資枠 年240万円・生涯1,800万円。毎月の積立額と年率から、課税口座20.315%との差額と生涯枠の残りを計算します。">
+<meta property="og:url" content="https://neminiss.github.io/jp/tools/nisa-2026/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="新NISA 積立・非課税メリット計算機（2026）">
+<meta name="twitter:description" content="毎月いくら積み立てるといくら税金が安くなる？新NISAの非課税メリットをその場で計算。">
+
+<link rel="alternate" hreflang="ja" href="https://neminiss.github.io/jp/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jp/tools/nisa-2026/#app",
+      "name": "新NISA 2026 積立・非課税メリット計算機",
+      "url": "https://neminiss.github.io/jp/tools/nisa-2026/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "InvestmentCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScriptが必要です",
+      "inLanguage": "ja",
+      "isAccessibleForFree": true,
+      "description": "2026年の新NISA（つみたて投資枠 年120万円・成長投資枠 年240万円・年間投資枠360万円・生涯非課税保有限度額1,800万円、うち成長投資枠1,200万円）で毎月積み立てた場合の評価額と、課税口座（税率20.315%）との差額を計算します。",
+      "featureList": [
+        "つみたて投資枠 年120万円・成長投資枠 年240万円・年間投資枠 年360万円の上限を自動で適用",
+        "生涯の非課税保有限度額 1,800万円（うち成長投資枠 1,200万円）の使用額と残りを表示",
+        "課税口座の税率 20.315%（所得税15%・住民税5%・復興特別所得税0.315%）と比較した節税メリット",
+        "毎月積立・月次複利で年ごとの推移を表示",
+        "想定年率2〜7%・10/20/30年の節税メリット比較表",
+        "2027年1月からの0〜17歳向けつみたて投資枠（年60万円・600万円）の情報"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "dateModified": "2026-12-21",
+      "publisher": {
+        "@type": "Organization",
+        "name": "マネー節税ハブ",
+        "url": "https://neminiss.github.io/jp/about.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "計算機一覧",
+          "item": "https://neminiss.github.io/jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "新NISA 積立・非課税メリット計算機",
+          "item": "https://neminiss.github.io/jp/tools/nisa-2026/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jp/tools/nisa-2026/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "新NISAの年間投資枠と生涯の非課税保有限度額はいくらですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "つみたて投資枠が年120万円、成長投資枠が年240万円で、年間投資枠は合計360万円です。生涯で非課税で保有できる金額（非課税保有限度額）は1,800万円で、そのうち成長投資枠は1,200万円までです。枠は簿価（取得額）で管理します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "つみたて投資枠と成長投資枠の違いは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "つみたて投資枠は年120万円（月10万円）まで、金融庁の基準を満たす長期・積立・分散投資向けの投資信託などが対象です。成長投資枠は年240万円（月20万円）までで、上場株式やETF、投資信託など対象が広く、生涯では1,200万円まで。両方あわせて年360万円、生涯1,800万円まで使えます。整理・監理銘柄、信用取引、信託期間20年未満や毎月分配型などの一部の投資信託は対象外です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新NISAなら税金はいくら安くなりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "課税口座では運用益に20.315%（所得税15%＋住民税5%＋復興特別所得税0.315%）がかかります。利益100万円なら203,150円です。新NISAならこの税金が0円になります。上の計算機に毎月の積立額と年率を入れると、自分のプランでの節税メリットが出ます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新NISAで売却した場合、非課税枠は戻りますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "戻ります。ただし、売却した翌年以降に、売却した金額のうち簿価（取得額）の分だけ非課税枠が復活します。年間投資枠（年360万円）への上乗せはありません。また、利益が出た場合は翌年の枠が売却金額全体ではなく簿価の分だけである点に注意してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新NISAの非課税保有期間に期限はありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ありません。新NISAは非課税で保有できる期間が無期限で、制度そのものも恒久化されています（旧つみたてNISAの20年、一般NISAの5年という期限はなくなりました）。口座を開設できる時期の制限もありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2027年1月から変わる点はありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2027年1月1日から、0〜17歳の子どももつみたて投資枠を利用できるようになります（令和8年度税制改正）。枠は年60万円、非課税保有限度額は600万円で、つみたて投資枠のみです。大人の枠（年120万円・240万円、生涯1,800万円）は変わりません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "この計算機はどのような前提で計算していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "毎月の積立額を毎月末に投資し、想定年率を12分の1にした月利で毎月複利運用する前提です。残高の増え方は月利「(1＋年率)^(1/12) − 1」で計算しています。つみたて投資枠は月10万円・年120万円、成長投資枠は月20万円・年240万円、生涯1,800万円（うち成長投資枠1,200万円）の上限を超えた分は課税口座に回します。税金・信託報酬・売買手数料は考慮していません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新NISAの注意点はありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NISAは非課税になるだけで、元本や運用成果は保証されません。市場の下落で元本を割り込むことがあります。使わなかった年間枠は翌年に繰り越されず、枠は売却した翌年まで戻りません。投資信託は信託報酬などのコストがかかるため、商品選びは手数料も含めて確認してください。制度の詳細は金融庁・国税庁の公式情報でご確認ください。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/jp/"><span class="mark" aria-hidden="true">N</span>マネー節税ハブ</a>
+    <nav class="site-nav" aria-label="メイン">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/tools/nisa-2026/" aria-current="page">新NISA</a>
+      <a href="/jp/tools/furusato-tax/">ふるさと納税</a>
+      <a href="/jp/about.html">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="/jp/">計算機一覧</a><span>/</span><span>新NISA 積立・非課税メリット計算機</span>
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">新NISA 2026 · つみたて枠 年120万円 + 成長枠 年240万円</span>
+      <h1>新NISAで、税金がいくら0円になる？</h1>
+      <p class="lead">毎月の積立額（つみたて投資枠・成長投資枠）、想定年率、運用期間を入れてください。年間投資枠 360万円と生涯の非課税保有限額 1,800万円（うち成長投資枠 1,200万円）の範囲で積み立てた評価額と、課税口座で運用した場合にかかる税金 20.315%（所得税15%・住民税5%・復興特別所得税0.315%）との差額を計算します。制度の数字は国税庁 No.1535・金融庁 NISA特設サイトで確認（2026年12月）。</p>
+      <p style="font-size:0.85rem;color:var(--muted)">制度の数字を確認した日 <strong>2026年12月21日</strong> &middot; 日本円 &middot; 計算はすべてブラウザ内で実行</p>
+    </section>
+
+    <aside class="ad-slot" data-ad-slot="top" aria-label="広告">広告</aside>
+
+    <section class="calc" aria-label="新NISA 積立・非課税メリット計算機">
+      <div class="panel">
+        <h2>積立プランを入力</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="monthlyTsumitate">つみたて投資枠 — 毎月の積立額（円）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="monthlyTsumitate" type="number" min="0" max="100000" step="1000" value="50000" inputmode="numeric"></div>
+              <p class="hint">年120万円が上限（月10万円まで）。長期・積立向けの投資信託などが対象です。</p>
+            </div>
+            <div class="field">
+              <label for="monthlySeichou">成長投資枠 — 毎月の積立額（円）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="monthlySeichou" type="number" min="0" max="200000" step="1000" value="50000" inputmode="numeric"></div>
+              <p class="hint">年240万円が上限（月20万円まで）。個別株・ETF・投資信託など。生涯では1,200万円まで。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="rate">想定年率（%）</label>
+              <div class="input-wrap"><input id="rate" type="number" min="0" max="15" step="0.1" value="5" inputmode="decimal"><span class="suffix">%</span></div>
+              <p class="hint">税金・手数料を差し引く前の運用利回り。長期の分散投資の目安として3〜6%がよく使われます。</p>
+            </div>
+            <div class="field">
+              <label for="years">運用期間（年）</label>
+              <div class="input-wrap"><input id="years" type="number" min="1" max="40" step="1" value="20" inputmode="numeric"><span class="suffix">年</span></div>
+              <p class="hint">毎月定額を積み立て、毎月末に投資し、月次複利で運用する前提です。</p>
+            </div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">初期値に戻す</button>
+          </div>
+        </form>
+        <div class="note" style="margin-bottom:0">
+          <p><strong>制度の枠（2026年）</strong>：つみたて投資枠 年120万円、成長投資枠 年240万円、年間投資枠 合計 360万円。生涯の非課税保有限度額 1,800万円（うち成長投資枠 1,200万円）。売却すると翌年、簿価（取得額）の分だけ枠が復活します（年間投資枠への上乗せはなし）。</p>
+        </div>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label" id="headlineLabel">節税メリット（NISAなしとの差）</p>
+          <p class="value" id="saving">&mdash;</p>
+          <p class="sub" id="savingSub">&mdash;</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">NISA口座の評価額</p><p class="v" id="nisaValue">&mdash;</p><p class="n">運用益 <span id="nisaGain">&mdash;</span></p></div>
+          <div class="kpi"><p class="k">積立元本（合計）</p><p class="v" id="principal">&mdash;</p><p class="n">つみたて＋成長＋枠超過</p></div>
+          <div class="kpi"><p class="k">課税口座なら払う税金</p><p class="v" id="taxableTax">&mdash;</p><p class="n">20.315%</p></div>
+          <div class="kpi"><p class="k">生涯非課税枠の残り</p><p class="v" id="lifetimeLeft">&mdash;</p><p class="n" id="lifetimeNote"></p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </section>
+
+    <h2>年ごとの推移</h2>
+    <p>毎月の積立額・年率・期間は上の入力のまま、年末時点の評価額と非課税枠の使用額を並べます。</p>
+    <div class="table-wrap">
+      <table id="yearTable">
+        <caption id="yearCaption">年末時点の元本・NISA評価額・非課税枠。</caption>
+        <thead>
+          <tr><th scope="col">年</th><th scope="col" class="num">累計元本</th><th scope="col" class="num">NISA口座の評価額</th><th scope="col" class="num">NISA運用益</th><th scope="col" class="num">非課税枠の使用額</th><th scope="col" class="num">枠の残り</th><th scope="col" class="num">NISAなしの評価額（税引後）</th><th scope="col" class="num">節税メリット</th></tr>
+        </thead>
+        <tbody id="yearBody"></tbody>
+      </table>
+      <p class="note"><span>読み方：</span>NISA口座で1,800万円の生涯枠を使い切った後は、同じ月額の積立を続けるものとして、枠を超えた分は課税口座に回したものとして計算しています。NISAなしの列は、全額を最初から課税口座で運用した場合の税引後評価額です。</p>
+    </div>
+
+    <h2>年率・期間別の節税メリット</h2>
+    <p>毎月の積立額は上の入力のまま、想定年率と運用期間だけを変えた場合の節税メリット（＝課税口座との差額）です。</p>
+    <div class="table-wrap">
+      <table id="rateTable">
+        <caption id="rateCaption">想定年率と期間ごとの節税メリット。</caption>
+        <thead>
+          <tr><th scope="col">想定年率</th><th scope="col" class="num">10年</th><th scope="col" class="num">20年</th><th scope="col" class="num">30年</th></tr>
+        </thead>
+        <tbody id="rateBody"></tbody>
+      </table>
+    </div>
+
+    <h2>毎月の積立額と、生涯1,800万円に届くまで</h2>
+    <p>毎月の合計額を折半してつみたて投資枠と成長投資枠で積み立てた場合に、年間360万円・生涯1,800万円（うち成長投資枠1,200万円）の枠をどれだけの期間で使い切るかの目安です（運用成果は含みません）。</p>
+    <div class="table-wrap">
+      <table id="planTable">
+        <caption>毎月の積立額ごとの年間投資額と枠到達年数。</caption>
+        <thead>
+          <tr><th scope="col">毎月の積立合計</th><th scope="col" class="num">つみたて／成長（月）</th><th scope="col" class="num">年間投資額</th><th scope="col" class="num">年間360万円枠の消化率</th><th scope="col" class="num">生涯1,800万円に届くまで</th></tr>
+        </thead>
+        <tbody id="planBody"></tbody>
+      </table>
+    </div>
+
+    <h2>2026年の新NISA 制度の数字</h2>
+    <p>国税庁タックスアンサー No.1535「NISA制度」、金融庁「NISA特設サイト」、令和8年度税制改正（2026年12月確認）。</p>
+    <div class="table-wrap">
+      <table>
+        <caption>新NISAの主な枠と数字（2026年）</caption>
+        <thead><tr><th scope="col">項目</th><th scope="col" class="num">金額・内容</th><th scope="col">備考</th></tr></thead>
+        <tbody>
+          <tr><td>つみたて投資枠（非課税で投資できる年間上限）</td><td class="num">年 120万円</td><td>月10万円。長期・積立・分散投資向けの投資信託など</td></tr>
+          <tr><td>成長投資枠（非課税で投資できる年間上限）</td><td class="num">年 240万円</td><td>月20万円。個別株・ETF・投資信託など（整理・監理銘柄、信用取引等は対象外）</td></tr>
+          <tr><td>年間投資枠（合計）</td><td class="num">年 360万円</td><td>つみたて枠＋成長枠</td></tr>
+          <tr><td>非課税保有限度額（生涯の枠）</td><td class="num">1,800万円</td><td>簿価（取得額）で管理</td></tr>
+          <tr><td>うち成長投資枠</td><td class="num">1,200万円</td><td>成長投資枠だけを使う場合の生涯上限</td></tr>
+          <tr><td>非課税保有期間</td><td class="num">無期限</td><td>制度そのものも恒久化</td></tr>
+          <tr><td>売却した場合</td><td class="num">翌年、簿価の分だけ枠が復活</td><td>年間投資枠への上乗せはなし</td></tr>
+          <tr><td>課税口座の税率（比較用）</td><td class="num">20.315%</td><td>所得税15%＋住民税5%＋復興特別所得税0.315%</td></tr>
+          <tr><td>2027年1月からの変更</td><td class="num">0〜17歳もつみたて投資枠</td><td>年60万円・非課税保有限度額600万円・つみたて投資枠のみ</td></tr>
+        </tbody>
+      </table>
+      <p class="note"><span>この計算機で扱わないこと：</span>投資信託の信託報酬や売買手数料、銘柄ごとの価格変動、リバランス、NISA口座内での売却益の再利用（翌年枠の復活）、外国株の配当に対する外国税、2027年からの年少者向けつみたて投資枠、iDeCoとの併用です。</p>
+    </div>
+
+    <div class="prose">
+      <h2>結果の読み方</h2>
+      <h3>1. 課税口座との違いは「運用益への税金」だけ</h3>
+      <p>普通の課税口座では、売却して利益が出ると 20.315% が引かれます。たとえば利益100万円なら20万3,150円。新NISAの口座ならこの税金が0円です。この計算機の「節税メリット」は、NISA口座で出た運用益に課税されていた場合の税額と同じで、同じ月額をNISAなしで運用した場合の評価額との差に一致します。</p>
+      <div class="formula">
+        運用益 = 評価額 − 元本
+        節税メリット = 運用益 &times; 20.315%
+        課税口座の税引後評価額 = 元本 + 運用益 &times; (1 − 20.315%)
+      </div>
+      <h3>2. 年間投資枠 360万円と生涯枠 1,800万円</h3>
+      <p>つみたて投資枠は年120万円（月10万円）、成長投資枠は年240万円（月20万円）、合計で年360万円まで非課税で投資できます。生涯では非課税保有限度額1,800万円が上限で、そのうち成長投資枠は1,200万円まで。入力した月額がこの枠を超える場合、計算機は枠の上限で頭打ちにし、超えた分は課税口座に回したものとして扱います。</p>
+      <h3>3. 枠を使い切った後は課税口座へ</h3>
+      <p>たとえば毎月10万円（年120万円）なら、1,800万円の生涯枠は15年で使い切ります。16年目以降に同じペースで積み立てると、その分は課税口座での運用になります。計算機は毎月末に積み立て、月次複利で運用する前提で、使った枠・残りの枠・成長投資枠の使用額を管理しています。</p>
+      <h3>4. 2027年1月からは0〜17歳もつみたて投資枠を使える</h3>
+      <p>令和8年度税制改正で、2027年1月1日から0〜17歳の子どももつみたて投資枠を利用できるようになります。枠は年60万円、非課税保有限度額は600万円で、成長投資枠は使えません。この計算機では年少者の枠を扱っていません。</p>
+      <h3>5. 結果はあくまで仮定の数字</h3>
+      <p>実際の運用成果は毎年変わり、元本を割り込むこともあります。年率を固定したシミュレーションは「同じ利回りが続いた場合に税金がいくら違うか」を見るためのもので、将来の評価額を約束するものではありません。また、NISAの枠は使わなかった年があっても翌年に繰り越されません。</p>
+    </div>
+
+    <h2>新NISAのよくある質問</h2>
+    <div class="faq">
+      <details>
+        <summary>新NISAの年間投資枠と生涯の非課税保有限度額はいくらですか？</summary>
+        <p>つみたて投資枠が年120万円、成長投資枠が年240万円で、年間投資枠は合計360万円です。生涯で非課税で保有できる金額（非課税保有限度額）は1,800万円で、そのうち成長投資枠は1,200万円までです。枠は簿価（取得額）で管理します。</p>
+      </details>
+      <details>
+        <summary>つみたて投資枠と成長投資枠の違いは何ですか？</summary>
+        <p>つみたて投資枠は年120万円（月10万円）まで、金融庁の基準を満たす長期・積立・分散投資向けの投資信託などが対象です。成長投資枠は年240万円（月20万円）までで、上場株式やETF、投資信託など対象が広く、生涯では1,200万円まで。両方あわせて年360万円、生涯1,800万円まで使えます。整理・監理銘柄、信用取引、信託期間20年未満や毎月分配型などの一部の投資信託は対象外です。</p>
+      </details>
+      <details>
+        <summary>新NISAなら税金はいくら安くなりますか？</summary>
+        <p>課税口座では運用益に20.315%（所得税15%＋住民税5%＋復興特別所得税0.315%）がかかります。利益100万円なら203,150円です。新NISAならこの税金が0円になります。上の計算機に毎月の積立額と年率を入れると、自分のプランでの節税メリットが出ます。</p>
+      </details>
+      <details>
+        <summary>新NISAで売却した場合、非課税枠は戻りますか？</summary>
+        <p>戻ります。ただし、売却した翌年以降に、売却した金額のうち簿価（取得額）の分だけ非課税枠が復活します。年間投資枠（年360万円）への上乗せはありません。また、利益が出た場合は翌年の枠が売却金額全体ではなく簿価の分だけである点に注意してください。</p>
+      </details>
+      <details>
+        <summary>新NISAの非課税保有期間に期限はありますか？</summary>
+        <p>ありません。新NISAは非課税で保有できる期間が無期限で、制度そのものも恒久化されています（旧つみたてNISAの20年、一般NISAの5年という期限はなくなりました）。口座を開設できる時期の制限もありません。</p>
+      </details>
+      <details>
+        <summary>2027年1月から変わる点はありますか？</summary>
+        <p>2027年1月1日から、0〜17歳の子どももつみたて投資枠を利用できるようになります（令和8年度税制改正）。枠は年60万円、非課税保有限度額は600万円で、つみたて投資枠のみです。大人の枠（年120万円・240万円、生涯1,800万円）は変わりません。</p>
+      </details>
+      <details>
+        <summary>この計算機はどのような前提で計算していますか？</summary>
+        <p>毎月の積立額を毎月末に投資し、想定年率を12分の1にした月利で毎月複利運用する前提です。残高の増え方は月利「(1＋年率)^(1/12) − 1」で計算しています。つみたて投資枠は月10万円・年120万円、成長投資枠は月20万円・年240万円、生涯1,800万円（うち成長投資枠1,200万円）の上限を超えた分は課税口座に回します。税金・信託報酬・売買手数料は考慮していません。</p>
+      </details>
+      <details>
+        <summary>新NISAの注意点はありますか？</summary>
+        <p>NISAは非課税になるだけで、元本や運用成果は保証されません。市場の下落で元本を割り込むことがあります。使わなかった年間枠は翌年に繰り越されず、枠は売却した翌年まで戻りません。投資信託は信託報酬などのコストがかかるため、商品選びは手数料も含めて確認してください。制度の詳細は金融庁・国税庁の公式情報でご確認ください。</p>
+      </details>
+    </div>
+
+    <aside class="ad-slot" data-ad-slot="bottom" aria-label="広告">広告</aside>
+
+    <section class="card" aria-labelledby="related">
+      <h3 id="related" style="margin-top:0">あわせて使う</h3>
+      <p><a href="/jp/tools/furusato-tax/">ふるさと納税 控除上限額シミュレーター（2026）</a> — 年収と家族構成から、自己負担2,000円で収まる寄附の上限を計算。</p>
+      <p><a href="https://www.youtube.com/shorts/COqqWYz0a7Q" rel="noopener">ショート動画：新NISA 2026（利益100万円の税金20万3,150円が0円に）</a> — 40秒で制度をまとめました。</p>
+      <p><a href="/jp/">計算機一覧へ</a> · <a href="/jp/about.html">このサイトについて</a></p>
+    </section>
+  </div>
+</main>
+
+<noscript><p style="max-width:1100px;margin:18px auto;padding:12px 18px;border:1px solid #d7dce5;border-radius:10px;font-size:0.9rem">この計算機を使うにはJavaScriptが必要です。ブラウザでJavaScriptを有効にすると、入力に合わせて自動で計算します。</p></noscript>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="サイト情報">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/about.html">このサイトについて</a>
+      <a href="/jp/privacy.html">プライバシーポリシー</a>
+      <a href="/jp/terms.html">利用規約</a>
+      <a href="mailto:deathyo3@gmail.com">お問い合わせ</a>
+      <a href="https://neminiss.github.io/en/" hreflang="en" lang="en">English</a>
+      <a href="https://neminiss.github.io/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <p class="disclaimer">制度の数字は国税庁タックスアンサー No.1535「NISA制度」、金融庁「NISA特設サイト」、令和8年度税制改正を2026年12月に確認したものです。計算結果は毎月定額・一定年率を仮定した目安であり、将来の運用成果を保証しません。投資判断はご自身で、または専門家にご相談ください。</p>
+    <p>&copy; 2026 マネー節税ハブ. 計算はブラウザ内で実行されます。</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var RULES = {
+    annualTsumitate: 1200000,
+    annualGrowth: 2400000,
+    lifetime: 18000000,
+    growthLifetime: 12000000,
+    monthlyTsumitateCap: 100000,
+    monthlyGrowthCap: 200000,
+    taxRate: 0.20315
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function yen(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var neg = n < 0;
+    var s = Math.round(Math.abs(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-" : "") + "¥" + s;
+  }
+  function yenShort(n) {
+    if (!isFinite(n)) return "—";
+    var abs = Math.abs(n);
+    if (abs >= 100000000) return (n / 100000000).toFixed(2) + "億円";
+    if (abs >= 10000) return Math.round(n / 10000).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "万円";
+    return yen(n);
+  }
+  function num(v) { v = parseFloat(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function pct(v, d) { return (v * 100).toFixed(d === undefined ? 1 : d) + "%"; }
+
+  function readParams() {
+    return {
+      monthlyTsumitate: clamp(Math.max(0, num($("monthlyTsumitate").value)), 0, RULES.monthlyTsumitateCap),
+      monthlySeichou: clamp(Math.max(0, num($("monthlySeichou").value)), 0, RULES.monthlyGrowthCap),
+      rate: clamp(num($("rate").value), 0, 15) / 100,
+      years: clamp(Math.round(num($("years").value)), 1, 40)
+    };
+  }
+
+  /* 毎月末に積立、月次複利。NISA枠を使い切った分は課税口座へ。 */
+  function simulate(p) {
+    var rm = Math.pow(1 + p.rate, 1 / 12) - 1;
+    var tMonthly = p.monthlyTsumitate;
+    var gMonthly = p.monthlySeichou;
+    var nisaBal = 0, nisaPrincipal = 0;
+    var overBal = 0, overPrincipal = 0;
+    var taxBal = 0, taxPrincipal = 0;
+    var usedTotal = 0, usedGrowth = 0;
+    var months = p.years * 12;
+    var snapshots = [];
+
+    for (var m = 1; m <= months; m++) {
+      var t = Math.min(tMonthly, Math.max(0, RULES.lifetime - usedTotal));
+      var g = Math.min(gMonthly, Math.max(0, RULES.growthLifetime - usedGrowth), Math.max(0, RULES.lifetime - usedTotal - t));
+      var nisaContrib = t + g;
+      usedTotal += nisaContrib;
+      usedGrowth += g;
+      var totalContrib = tMonthly + gMonthly;
+      var overflow = totalContrib - nisaContrib;
+
+      nisaBal = nisaBal * (1 + rm) + nisaContrib;
+      nisaPrincipal += nisaContrib;
+      overBal = overBal * (1 + rm) + overflow;
+      overPrincipal += overflow;
+      taxBal = taxBal * (1 + rm) + totalContrib;
+      taxPrincipal += totalContrib;
+
+      if (m % 12 === 0) {
+        snapshots.push({
+          year: m / 12,
+          principal: nisaPrincipal + overPrincipal,
+          nisaBal: nisaBal,
+          nisaPrincipal: nisaPrincipal,
+          nisaGain: nisaBal - nisaPrincipal,
+          overBal: overBal,
+          overPrincipal: overPrincipal,
+          taxBal: taxBal,
+          taxPrincipal: taxPrincipal,
+          usedTotal: usedTotal,
+          usedGrowth: usedGrowth
+        });
+      }
+    }
+
+    var nisaGain = Math.max(0, nisaBal - nisaPrincipal);
+    var overGain = Math.max(0, overBal - overPrincipal);
+    var taxableGain = Math.max(0, taxBal - taxPrincipal);
+    var taxOnOver = overGain * RULES.taxRate;
+    var taxOnTaxable = taxableGain * RULES.taxRate;
+    var nisaAfterTax = nisaBal + overBal - taxOnOver;
+    var taxableAfterTax = taxBal - taxOnTaxable;
+    var savings = nisaAfterTax - taxableAfterTax; /* = nisaGain * taxRate */
+    var totalPrincipal = nisaPrincipal + overPrincipal;
+
+    return {
+      year: p.years,
+      rate: p.rate,
+      monthlyTotal: tMonthly + gMonthly,
+      annualPlan: (tMonthly + gMonthly) * 12,
+      principal: totalPrincipal,
+      nisaPrincipal: nisaPrincipal,
+      overPrincipal: overPrincipal,
+      nisaBal: nisaBal,
+      nisaGain: nisaGain,
+      overBal: overBal,
+      overGain: overGain,
+      nisaAfterTax: nisaAfterTax,
+      taxBal: taxBal,
+      taxableGain: taxableGain,
+      taxOnTaxable: taxOnTaxable,
+      taxOnOver: taxOnOver,
+      taxableAfterTax: taxableAfterTax,
+      savings: savings,
+      usedTotal: usedTotal,
+      usedGrowth: usedGrowth,
+      lifetimeLeft: Math.max(0, RULES.lifetime - usedTotal),
+      growthLeft: Math.max(0, RULES.growthLifetime - usedGrowth),
+      snapshots: snapshots
+    };
+  }
+
+  /* 毎月の積立合計を折半したとき、生涯1,800万円に届くまでの月数 */
+  function monthsToFill(monthlyTotal) {
+    var half = monthlyTotal / 2;
+    var t = Math.min(half, RULES.monthlyTsumitateCap);
+    var g = Math.min(half, RULES.monthlyGrowthCap);
+    var used = 0, usedG = 0, m = 0;
+    while (used < RULES.lifetime && m < 1200) {
+      var tt = Math.min(t, RULES.lifetime - used);
+      var gg = Math.min(g, RULES.growthLifetime - usedG, RULES.lifetime - used - tt);
+      used += tt + gg;
+      usedG += gg;
+      m++;
+    }
+    return m;
+  }
+
+  function render() {
+    var p = readParams();
+    var r = simulate(p);
+
+    $("headlineLabel").textContent = "節税メリット（" + p.years + "年後・NISAなしとの差）";
+    $("saving").textContent = yen(r.savings);
+    $("savingSub").textContent = "毎月" + yenShort(p.monthlyTsumitate + p.monthlySeichou) +
+      "（つみたて" + yenShort(p.monthlyTsumitate) + "＋成長" + yenShort(p.monthlySeichou) + "）・年率" +
+      (p.rate * 100).toFixed(1) + "%・" + p.years + "年" +
+      (r.annualPlan > RULES.annualTsumitate + RULES.annualGrowth ? " ※年間投資枠360万円を超える月額は枠内で頭打ち" : "");
+
+    $("nisaValue").textContent = yen(r.nisaBal);
+    $("nisaGain").textContent = yen(r.nisaGain);
+    $("principal").textContent = yen(r.principal);
+    $("taxableTax").textContent = yen(r.taxOnTaxable);
+    $("lifetimeLeft").textContent = yen(r.lifetimeLeft);
+    $("lifetimeNote").textContent = "使用 " + yenShort(r.usedTotal) + " / 1,800万円";
+
+    var rows = [
+      ["積立元本（合計）", r.principal, false],
+      ["　うちNISA口座の元本", r.nisaPrincipal, false],
+      ["　うち枠超過分（課税口座）", r.overPrincipal, false],
+      ["NISA口座の評価額", r.nisaBal, false],
+      ["NISA口座の運用益", r.nisaGain, false],
+      ["節税メリット（運用益×20.315%が0円に）", r.savings, false],
+      ["NISAを使わない場合の評価額（税引前）", r.taxBal, false],
+      ["NISAを使わない場合の税金（20.315%）", -r.taxOnTaxable, false],
+      ["NISAを使わない場合の評価額（税引後）", r.taxableAfterTax, false],
+      ["NISAを使う場合の評価額（税引後）", r.nisaAfterTax, false]
+    ];
+    var html = "";
+    rows.forEach(function (row) {
+      if (Math.abs(row[1]) < 0.5 && row[0].indexOf("枠超過") >= 0) return;
+      var val = row[1] < 0 ? "-" + yen(Math.abs(row[1])) : yen(row[1]);
+      html += '<div class="brow"><span class="k">' + row[0] + '</span><span class="v">' + val + "</span></div>";
+    });
+    html += '<div class="brow total"><span class="k">節税メリット（NISAなしとの差額）</span><span class="v">' + yen(r.savings) + "</span></div>";
+    $("breakdown").innerHTML = html;
+
+    var v = $("verdict");
+    v.className = "verdict good";
+    var bits = [];
+    if (r.principal > 0) {
+      bits.push("<strong>" + p.years + "年後、元本" + yenShort(r.principal) + "がNISA口座で" + yenShort(r.nisaBal) + "に。</strong> ");
+      bits.push("運用益" + yenShort(r.nisaGain) + "にかかるはずの税金" + yenShort(r.savings) + "（20.315%）が0円になります。");
+      bits.push("NISAを使わず全額を課税口座で運用すると、税金" + yenShort(r.taxOnTaxable) + "を引いて" + yenShort(r.taxableAfterTax) + "。差は" + yenShort(r.savings) + "です。");
+      if (r.overPrincipal > 0) {
+        bits.push("生涯の非課税枠1,800万円は使い切ったため、残り" + yenShort(r.overPrincipal) + "の元本は課税口座に回る前提で計算しています（その税金 " + yenShort(r.taxOnOver) + "）。");
+      } else {
+        bits.push("生涯非課税枠1,800万円の残りは" + yenShort(r.lifetimeLeft) + "。成長投資枠の残りは" + yenShort(r.growthLeft) + "です。");
+      }
+    } else {
+      bits.push("毎月の積立額を入れてください。");
+    }
+    v.innerHTML = bits.join("");
+
+    /* 年ごとの推移 */
+    var marks = [1, 3, 5, 10, 15, 20, 25, 30, 40];
+    var ybody = "";
+    r.snapshots.forEach(function (s) {
+      var isFinal = s.year === p.years;
+      if (!isFinal && marks.indexOf(s.year) < 0) return;
+      var taxAfter = s.taxBal - Math.max(0, s.taxBal - s.taxPrincipal) * RULES.taxRate;
+      var gainHere = Math.max(0, s.nisaBal - s.nisaPrincipal);
+      ybody += "<tr" + (isFinal ? ' class="is-selected"' : "") + "><td>" + s.year + "年" + (isFinal ? "（最終）" : "") + "</td>" +
+        '<td class="num">' + yen(s.principal) + "</td>" +
+        '<td class="num">' + yen(s.nisaBal) + "</td>" +
+        '<td class="num">' + yen(gainHere) + "</td>" +
+        '<td class="num">' + yen(s.usedTotal) + "</td>" +
+        '<td class="num">' + yen(Math.max(0, RULES.lifetime - s.usedTotal)) + "</td>" +
+        '<td class="num">' + yen(taxAfter) + "</td>" +
+        '<td class="num">' + yen(gainHere * RULES.taxRate) + "</td></tr>";
+    });
+    $("yearBody").innerHTML = ybody;
+    $("yearCaption").textContent = "毎月" + yenShort(p.monthlyTsumitate + p.monthlySeichou) + "・年率" + (p.rate * 100).toFixed(1) + "%・" + p.years + "年 — 年末時点の評価額";
+
+    /* 年率×期間 */
+    var rbody = "";
+    [0.02, 0.03, 0.04, 0.05, 0.06, 0.07].forEach(function (rate) {
+      var row = "<tr><td>" + (rate * 100).toFixed(0) + "%</td>";
+      [10, 20, 30].forEach(function (yr) {
+        var rr = simulate({ monthlyTsumitate: p.monthlyTsumitate, monthlySeichou: p.monthlySeichou, rate: rate, years: yr });
+        var isSel = Math.abs(rate - p.rate) < 0.001 && yr === p.years;
+        row += '<td class="num"' + (isSel ? ' style="font-weight:800;color:var(--brand)"' : "") + ">" + yenShort(rr.savings) + "</td>";
+      });
+      row += "</tr>";
+      rbody += row;
+    });
+    $("rateBody").innerHTML = rbody;
+    $("rateCaption").textContent = "毎月" + yenShort(p.monthlyTsumitate + p.monthlySeichou) + "を積み立てた場合の節税メリット（NISAなしとの差）";
+
+    /* 積立額と枠到達年数 */
+    var pbody = "";
+    [30000, 50000, 100000, 200000, 300000].forEach(function (total) {
+      var half = total / 2;
+      var t = Math.min(half, RULES.monthlyTsumitateCap);
+      var g = Math.min(half, RULES.monthlyGrowthCap);
+      var annual = (t + g) * 12;
+      var months = monthsToFill(total);
+      var isSel = Math.abs(total - (p.monthlyTsumitate + p.monthlySeichou)) < 1;
+      pbody += "<tr" + (isSel ? ' class="is-selected"' : "") + "><td>" + yen(total) + (isSel ? "（今の入力）" : "") + "</td>" +
+        '<td class="num">' + yenShort(t) + " / " + yenShort(g) + "</td>" +
+        '<td class="num">' + yen(annual) + "</td>" +
+        '<td class="num">' + pct(annual / (RULES.annualTsumitate + RULES.annualGrowth), 1) + "</td>" +
+        '<td class="num">' + (months / 12).toFixed(1) + "年（" + Math.floor(months / 12) + "年" + (months % 12) + "か月）</td></tr>";
+    });
+    $("planBody").innerHTML = pbody;
+  }
+
+  window.NISA_TOOL = {
+    RULES: RULES,
+    simulate: simulate,
+    monthsToFill: monthsToFill,
+    readParams: readParams,
+    render: render
+  };
+
+  var form = $("calcForm");
+  if (form) {
+    form.addEventListener("input", render);
+    form.addEventListener("change", render);
+  }
+  var resetBtn = $("resetBtn");
+  if (resetBtn) resetBtn.addEventListener("click", function () { setTimeout(render, 0); });
+
+  render();
+})();
+</script>
+</body>
+</html>

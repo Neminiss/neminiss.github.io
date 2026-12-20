@@ -2,11 +2,11 @@
 
 > 2026·2027년 한국 세법·금융 기준으로 실업급여(구직급여) 수령액·소정급여일수, 12월 주택용 전기요금 누진제·슈퍼유저 요금, 퇴직금·퇴직소득세, 전세보증금 반환 지연이자·소송비용, 자동차세 2기분·연납, 상속세 공제와 세율, 국가건강검진 대상·검진비, 프리랜서 3.3% vs 사업자 종합소득세, 연말정산 환급액, 부동산 중개수수료·취득세, 증여세, 주담대·전세 대환 손익과 스트레스 DSR, 실손보험 4·5세대 전환, 연봉 실수령액, 전세 vs 월세, 국민연금, 자동차보험 마일리지, 월배당 ETF 세후 수익과 건강보험 피부양자 판정, RIA·ISA 절세를 가입·설치 없이 무료로 계산하는 웹 도구 모음입니다. 모든 계산은 방문자의 브라우저에서만 실행되며 입력값이 서버로 전송·저장되지 않습니다. 결과는 참고용 추정값이고 세무·법률·투자 자문이 아닙니다.
 
-이 문서는 사이트가 제공하는 모든 계산기의 목적, 입력 항목, 자주 묻는 질문과 답을 담은 전체 텍스트 버전입니다. 한국어 웹 버전은 https://neminiss.github.io/jeolse-etf-hub/, English tools는 https://neminiss.github.io/en/ 에 있습니다. 최종 갱신은 2026-12-20입니다.
+이 문서는 사이트가 제공하는 모든 계산기의 목적, 입력 항목, 자주 묻는 질문과 답을 담은 전체 텍스트 버전입니다. 한국어 웹 버전은 https://neminiss.github.io/jeolse-etf-hub/, English tools는 https://neminiss.github.io/en/, 日本語ツールは https://neminiss.github.io/jp/ 에 있습니다. 최종 갱신은 2026-12-21입니다.
 
 ## 이 사이트에 대해
 
-- 운영: 절세ETF허브(개인 운영, 문의 deathyo3@gmail.com). 언어: 한국어 계산기 20종 + 허브 안 계산기 3종, English 9종.
+- 운영: 절세ETF허브(개인 운영, 문의 deathyo3@gmail.com). 언어: 한국어 계산기 20종 + 허브 안 계산기 3종, English 10종, 日本語 2종.
 - 비용: 전부 무료, 회원가입 없음. 계산은 100% 브라우저에서 실행되고 입력값은 서버로 보내지 않습니다.
 - 광고·제휴: Google AdSense. 링크프라이스(올크레딧·NICE지키미·한국정보인증), Shopify(Impact), ElevenLabs·Baremetrics 제휴 링크가 있는 페이지에는 대가성 문구를 표시합니다.
 - 갱신: 한국어·영문 계산기가 매일 추가되며, 이 문서와 llms.txt는 배포 때 함께 다시 생성됩니다.
@@ -37,15 +37,18 @@
 21. [2026 증여세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/)
 22. [2026 국민연금 예상 수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/)
 23. [2026 자동차보험 갱신 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/)
-24. [Paycheck Calculator 2026–2027](https://neminiss.github.io/en/tools/paycheck-net/)
-25. [Dropshipping Profit Calculator 2026](https://neminiss.github.io/en/tools/dropshipping-profit/)
-26. [Print on Demand Profit Calculator 2026](https://neminiss.github.io/en/tools/pod-cost/)
-27. [Shopify vs WooCommerce Cost Calculator 2026](https://neminiss.github.io/en/tools/store-platform-cost/)
-28. [Payment Processing Fee Calculator 2026](https://neminiss.github.io/en/tools/payment-fees/)
-29. [AI API Token Cost Calculator](https://neminiss.github.io/en/tools/ai-token-cost/)
-30. [1099 & Freelancer Tax Calculator (2026–2027)](https://neminiss.github.io/en/tools/freelance-tax/)
-31. [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/)
-32. [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/)
+24. [Capital Gains Tax Calculator 2026–2027](https://neminiss.github.io/en/tools/capital-gains-tax/)
+25. [Paycheck Calculator 2026–2027](https://neminiss.github.io/en/tools/paycheck-net/)
+26. [Dropshipping Profit Calculator 2026](https://neminiss.github.io/en/tools/dropshipping-profit/)
+27. [Print on Demand Profit Calculator 2026](https://neminiss.github.io/en/tools/pod-cost/)
+28. [Shopify vs WooCommerce Cost Calculator 2026](https://neminiss.github.io/en/tools/store-platform-cost/)
+29. [Payment Processing Fee Calculator 2026](https://neminiss.github.io/en/tools/payment-fees/)
+30. [AI API Token Cost Calculator](https://neminiss.github.io/en/tools/ai-token-cost/)
+31. [1099 & Freelancer Tax Calculator (2026–2027)](https://neminiss.github.io/en/tools/freelance-tax/)
+32. [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/)
+33. [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/)
+34. [新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円](https://neminiss.github.io/jp/tools/nisa-2026/)
+35. [ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算](https://neminiss.github.io/jp/tools/furusato-tax/)
 
 ## 허브 페이지 안 계산기 3종 (한국어)
 
@@ -135,7 +138,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/electricity-bill/
 
 **Q. 2026년 12월(4분기) 전기요금은 얼마인가요?**
 
-2026년 4분기(10~12월)는 동결되었습니다. 한국전력이 2026년 9월 21일 공지한 연료비조정단가는 산식상 필요조정단가가 7.3원/kWh이었지만 상한 ±5원이 적용되어 직전 분기와 같은 +5.0원/kWh입니다. 기후환경요금 9.0원/kWh와 기본요금·전력량요금(2023년 5월 16일 인상 이후 유지)도 변동이 없습니다. 2027년 1~3월분 연료비조정단가는 2026년 12월 중 새로 고시되므로 이 계산기의 연료비조정단가 칸에 고지서 단가를 넣어 다시 계산하세요.
+2026년 4분기(10~12월)는 동결되었습니다. 한국전력이 2026년 9월 21일 공지한 연료비조정단가는 산식상 필요조정단가가 7.3원/kWh이었지만 상한 ±5원이 적용되어 직전 분기와 같은 +5.0원/kWh입니다. 기후환경요금 9.0원/kWh와 기본요금·전력량요금(2023년 5월 16일 인상 이후 유지)도 변동이 없습니다. 2027년 1~3월분 연료비조정단가는 2026년 12월 21일 전후로 고시될 예정이며(현행 +5.0원 유지 전망), 발표 후 이 계산기의 연료비조정단가 칸에 고지서 단가를 넣어 다시 계산하세요.
 
 **Q. 겨울에 1,000kWh를 넘으면 요금이 왜 갑자기 오르나요?**
 
@@ -159,7 +162,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/electricity-bill/
 
 **Q. 연료비조정단가는 무엇이고 왜 분기마다 바뀌나요?**
 
-연료비조정단가는 유연탄·LNG·유류 같은 수입 연료 가격의 변동을 석 달마다 전기요금에 반영하는 단가입니다. 최근 3개월 연료비로 산정한 필요조정단가가 ±5원/kWh를 넘으면 상하한(±5원)이 적용되고, 직전 분기와 차이가 1원 미만이면 직전 단가를 유지합니다. 2022년 3분기부터 2026년 4분기까지 18개 분기 연속 +5.0원/kWh입니다. 부가세와 전력기금을 붙이기 전 금액에 사용량 × 단가로 더해집니다.
+연료비조정단가는 유연탄·LNG·유류 같은 수입 연료 가격의 변동을 석 달마다 전기요금에 반영하는 단가입니다. 최근 3개월 연료비로 산정한 필요조정단가가 ±5원/kWh를 넘으면 상하한(±5원)이 적용되고, 직전 분기와 차이가 1원 미만이면 직전 단가를 유지합니다. 2022년 3분기부터 2026년 4분기까지 18개 분기 연속 +5.0원/kWh이고, 2026년 12월 현재 상하한을 ±10원으로 넓히는 개편 논의가 진행 중입니다. 부가세와 전력기금을 붙이기 전 금액에 사용량 × 단가로 더해집니다.
 
 ### 3. 2026 퇴직금 계산기
 
@@ -859,7 +862,49 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/
 
 ## English tools
 
-### 1. Paycheck Calculator 2026–2027
+### 1. Capital Gains Tax Calculator 2026–2027
+
+URL: https://neminiss.github.io/en/tools/capital-gains-tax/
+
+See what your long-term capital gains cost in 2026 or 2027: the 0%, 15% and 20% brackets stacked on your ordinary income, the 3.8% net investment income tax, state tax, and what a short-term sale would cost instead. Free, no sign-up.
+
+입력 항목: Tax year, Filing status, Ordinary income — wages, interest, IRA withdrawals (USD), Long-term capital gain — held more than 1 year (USD), Short-term capital gain — held 1 year or less (USD), Capital gain distributions & qualified dividends, State income tax on the gain, State effective rate on gains (%).
+
+자주 묻는 질문:
+
+**Q. How is tax on a long-term capital gain calculated?**
+
+Add the gain to your ordinary taxable income (wages and other income minus the standard or itemized deduction). The ordinary income fills the 10%–37% brackets first; the long-term gain then stacks on top and fills the 0% band up to $49,450 single / $98,900 joint (2026), the 15% band up to $545,500 single / $613,700 joint, and 20% above that. Add 3.8% net investment income tax when modified AGI exceeds $200,000 single / $250,000 joint / $125,000 separate, then state tax. A $20,000 long-term gain on $60,000 of ordinary income for a single filer in 2026 is taxed entirely at 15% — $3,000 — because taxable income of $63,900 already exceeds the $49,450 0% ceiling.
+
+**Q. What are the 2026 and 2027 long-term capital gains thresholds?**
+
+For 2026 (Rev. Proc. 2025-32), the 0% band runs to $49,450 single, $98,900 married filing jointly, $66,200 head of household and $49,450 married filing separately; the 15% band runs to $545,500, $613,700, $579,600 and $306,850 respectively, with 20% above. For 2027 (Rev. Proc. 2026-35) the 0% ceilings are $51,050 single, $102,100 joint, $68,350 head of household and $51,050 separate; the 15% ceilings are $563,200, $633,600, $598,400 and $316,800. These are taxable income thresholds including the gain.
+
+**Q. How much is the 0% capital gains tax bracket worth?**
+
+Whatever room is left in the 0% band after your ordinary taxable income. A single filer in 2026 with $30,000 of wages has taxable income of $13,900 after the $16,100 standard deduction, leaving $35,550 of room under the $49,450 0% ceiling — so up to $35,550 of long-term gains can be taken federally tax-free. Married filing jointly in 2026 has $98,900 of room before any ordinary taxable income. Selling then repurchasing to reset basis (tax gain harvesting) is a legitimate way to use this room, provided wash-sale rules do not apply — they do not to gains.
+
+**Q. What is the difference between short-term and long-term capital gains?**
+
+Hold an asset for more than one year and the gain is long-term, taxed at 0%, 15% or 20% plus the 3.8% NIIT where applicable. Hold it for one year or less and the gain is short-term, added to your ordinary income and taxed at 10%–37% — 22% or 24% for most middle- and upper-income households. Short-term gains also raise your AGI and can push more of your other investment income over the 3.8% threshold, and they take up room in the 0% long-term band.
+
+**Q. What is the 3.8% net investment income tax and when does it apply?**
+
+It is a surtax under IRC § 1411 on the lesser of your net investment income (capital gains, dividends, interest, rents, royalties) or your modified AGI over $200,000 single or head of household, $250,000 married filing jointly, $125,000 married filing separately. The thresholds are not indexed. The tax applies to the gain on top of the regular capital gains rate — a 15% long-term gain can become 18.8% and a 20% gain can become 23.8%. The calculator applies 3.8% to your entered gains only, not to other investment income.
+
+**Q. Do states tax capital gains?**
+
+Most states tax capital gains as ordinary income at their regular rates. Nine states put no tax on wages or capital gains: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming — though Washington levies a 7% excise tax on long-term gains above roughly $270,000. Flat-rate states are easy to model (the presets above follow 2026 published rates); graduated states such as California, New York or New Jersey apply their own brackets and credits, so enter your effective rate. A few states give preferential treatment to long-term gains.
+
+**Q. How can I reduce or avoid capital gains tax?**
+
+Common, legitimate ways: keep taxable income under the 0% ceiling and harvest gains at 0%; hold assets more than one year to qualify for 0–20% rates; use capital losses to offset gains (up to $3,000 of ordinary income a year, with unlimited carryforward); spread a large sale across two tax years; donate appreciated shares to charity instead of selling; and hold long-term positions in Roth or pre-tax retirement accounts where they grow tax-free or tax-deferred. This calculator shows the bill on a plain taxable account with the standard deduction — it does not model losses, credits or charitable gifts.
+
+**Q. What is not included in this calculator?**
+
+It assumes the standard deduction and no other income or deductions beyond what you enter. It does not model itemized deductions, the qualified business income deduction, credits, the 0.9% additional Medicare tax on wages, AMT, collectibles taxed at 28%, unrecaptured § 1250 gain taxed at 25%, real-estate depreciation recapture, capital-loss carryovers, trusts and estates, state-specific rules (including Washington’s excise tax and Massachusetts surtax), or NIIT on dividends, interest and other investment income. For a filing that matters, check IRS Publication 550, Schedule D and a tax professional.
+
+### 2. Paycheck Calculator 2026–2027
 
 URL: https://neminiss.github.io/en/tools/paycheck-net/
 
@@ -901,7 +946,7 @@ Employers withhold using the federal percentage-method tables in IRS Publication
 
 The One Big Beautiful Bill Act (Public Law 119-21) kept the current seven federal rates and raised the standard deduction to $16,100 single / $32,200 joint for 2026. It made the $2,200 Child Tax Credit and the $500 other-dependent credit permanent (indexed after 2025). New for 2025–2028: a deduction of up to $25,000 for qualified tips, up to $12,500 ($25,000 joint) for the overtime premium, and a $6,000 deduction for taxpayers 65 or older — the tips and overtime deductions phase out over $150,000 modified AGI ($300,000 joint) and the senior deduction over $75,000 ($150,000 joint). None of these are included in this calculator's automatic figures.
 
-### 2. Dropshipping Profit Calculator 2026
+### 3. Dropshipping Profit Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/dropshipping-profit/
 
@@ -939,7 +984,7 @@ Not in the arithmetic. Both are supplier cost plus supplier shipping. What chang
 
 Sales tax registration and filing, refunds of the processing fee on some payments, chargeback fees as a separate line, subscriptions for apps and tools beyond the fixed monthly figure you enter, the cost of creative production and samples, currency conversion, and your own time. It also assumes every returned order costs the full product and shipping with no revenue. Treat the result as the contribution on an average order, not your annual net profit.
 
-### 3. Print on Demand Profit Calculator 2026
+### 4. Print on Demand Profit Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/pod-cost/
 
@@ -977,7 +1022,7 @@ Etsy brings buyers and charges about 11% all-in; Shopify charges $39 a month plu
 
 Design time, mockups and photography, samples, refunds and reprints, chargebacks, larger sizes and extra print placements, sales tax filing, and tool subscriptions. Printful also charges $5.95 for a back print and $2.49 for a sleeve print. Treat the result as the margin on a clean order, not your net profit for the year.
 
-### 4. Shopify vs WooCommerce Cost Calculator 2026
+### 5. Shopify vs WooCommerce Cost Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/store-platform-cost/
 
@@ -1015,7 +1060,7 @@ Yearly is roughly 25% cheaper on Shopify: $29 a month against $39, or $348 again
 
 Themes, email and SMS tools, review apps, ad spend, sales tax filing fees, chargebacks and disputes, currency conversion, and your own time. It assumes one payment provider and a single-currency US card mix. Those omissions can easily exceed the platform bill, so treat the total as the floor of what the store costs.
 
-### 5. Payment Processing Fee Calculator 2026
+### 6. Payment Processing Fee Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/payment-fees/
 
@@ -1053,7 +1098,7 @@ Absorb it and round the price up. A visible card surcharge at checkout costs mor
 
 No. All calculations run locally in your browser. Nothing is uploaded, stored or logged by this site.
 
-### 6. AI API Token Cost Calculator
+### 7. AI API Token Cost Calculator
 
 URL: https://neminiss.github.io/en/tools/ai-token-cost/
 
@@ -1095,7 +1140,7 @@ Cache the stable prefix, batch non-urgent work for 50% off, route easy requests 
 
 No. All calculations run locally in your browser. Nothing is uploaded, stored or logged by this site.
 
-### 7. 1099 & Freelancer Tax Calculator (2026–2027)
+### 8. 1099 & Freelancer Tax Calculator (2026–2027)
 
 URL: https://neminiss.github.io/en/tools/freelance-tax/
 
@@ -1141,7 +1186,7 @@ No. S-corp owners pay Social Security and Medicare only on a reasonable salary, 
 
 Only as a flat rate you supply, applied to AGI. Real state returns have their own brackets and credits; leave the rate at zero for the federal-only figure.
 
-### 8. SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)
+### 9. SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)
 
 URL: https://neminiss.github.io/en/tools/saas-unit-economics/
 
@@ -1187,7 +1232,7 @@ ARR growth plus free-cash-flow margin should exceed 40. Growing 30% at a 15% mar
 
 Yes — enter monthly expansion as a percentage of MRR. The result shows net revenue retention and uses net revenue churn for lifetime, so a product expanding faster than it churns gets a defensible longer lifetime.
 
-### 9. Etsy Fee & Profit Calculator 2026
+### 10. Etsy Fee & Profit Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/etsy-fees/
 
@@ -1225,10 +1270,96 @@ No — mandatory fees and Offsite Ads only. Etsy Ads is a click budget you set, 
 
 No. Everything runs locally in your browser. Nothing is uploaded, stored or logged by this site.
 
+## 日本語ツール (2종)
+
+### 1. 新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円
+
+URL: https://neminiss.github.io/jp/tools/nisa-2026/
+
+毎月の積立額・想定年率・運用期間から、2026年の新NISA（つみたて投資枠 年120万円・成長投資枠 年240万円・生涯1,800万円）の非課税メリットを計算。課税口座20.315%との差額、生涯枠の残り、年ごとの推移を無料で表示します。
+
+입력 항목: つみたて投資枠 — 毎月の積立額（円）, 成長投資枠 — 毎月の積立額（円）, 想定年率（%）, 運用期間（年）.
+
+자주 묻는 질문:
+
+**Q. 新NISAの年間投資枠と生涯の非課税保有限度額はいくらですか？**
+
+つみたて投資枠が年120万円、成長投資枠が年240万円で、年間投資枠は合計360万円です。生涯で非課税で保有できる金額（非課税保有限度額）は1,800万円で、そのうち成長投資枠は1,200万円までです。枠は簿価（取得額）で管理します。
+
+**Q. つみたて投資枠と成長投資枠の違いは何ですか？**
+
+つみたて投資枠は年120万円（月10万円）まで、金融庁の基準を満たす長期・積立・分散投資向けの投資信託などが対象です。成長投資枠は年240万円（月20万円）までで、上場株式やETF、投資信託など対象が広く、生涯では1,200万円まで。両方あわせて年360万円、生涯1,800万円まで使えます。整理・監理銘柄、信用取引、信託期間20年未満や毎月分配型などの一部の投資信託は対象外です。
+
+**Q. 新NISAなら税金はいくら安くなりますか？**
+
+課税口座では運用益に20.315%（所得税15%＋住民税5%＋復興特別所得税0.315%）がかかります。利益100万円なら203,150円です。新NISAならこの税金が0円になります。上の計算機に毎月の積立額と年率を入れると、自分のプランでの節税メリットが出ます。
+
+**Q. 新NISAで売却した場合、非課税枠は戻りますか？**
+
+戻ります。ただし、売却した翌年以降に、売却した金額のうち簿価（取得額）の分だけ非課税枠が復活します。年間投資枠（年360万円）への上乗せはありません。また、利益が出た場合は翌年の枠が売却金額全体ではなく簿価の分だけである点に注意してください。
+
+**Q. 新NISAの非課税保有期間に期限はありますか？**
+
+ありません。新NISAは非課税で保有できる期間が無期限で、制度そのものも恒久化されています（旧つみたてNISAの20年、一般NISAの5年という期限はなくなりました）。口座を開設できる時期の制限もありません。
+
+**Q. 2027年1月から変わる点はありますか？**
+
+2027年1月1日から、0〜17歳の子どももつみたて投資枠を利用できるようになります（令和8年度税制改正）。枠は年60万円、非課税保有限度額は600万円で、つみたて投資枠のみです。大人の枠（年120万円・240万円、生涯1,800万円）は変わりません。
+
+**Q. この計算機はどのような前提で計算していますか？**
+
+毎月の積立額を毎月末に投資し、想定年率を12分の1にした月利で毎月複利運用する前提です。残高の増え方は月利「(1＋年率)^(1/12) − 1」で計算しています。つみたて投資枠は月10万円・年120万円、成長投資枠は月20万円・年240万円、生涯1,800万円（うち成長投資枠1,200万円）の上限を超えた分は課税口座に回します。税金・信託報酬・売買手数料は考慮していません。
+
+**Q. 新NISAの注意点はありますか？**
+
+NISAは非課税になるだけで、元本や運用成果は保証されません。市場の下落で元本を割り込むことがあります。使わなかった年間枠は翌年に繰り越されず、枠は売却した翌年まで戻りません。投資信託は信託報酬などのコストがかかるため、商品選びは手数料も含めて確認してください。制度の詳細は金融庁・国税庁の公式情報でご確認ください。
+
+### 2. ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算
+
+URL: https://neminiss.github.io/jp/tools/furusato-tax/
+
+年収と家族構成（配偶者控除・扶養控除）を入れて、2026年（令和8年分）のふるさと納税で自己負担2,000円で済む寄附額の上限を計算。所得税の基礎控除104万円・給与所得控除の最低額74万円を反映し、控除の内訳と年収別早見表も表示します。
+
+입력 항목: 給与収入（年収・源泉徴収票の支払金額）, 配偶者控除, 一般扶養親族（16〜18歳・23〜69歳）の人数, 特定扶養親族（19〜22歳・大学生など）の人数, その他の所得控除（iDeCo・生命保険料など・年額）, 寄附予定額（任意・円）.
+
+자주 묻는 질문:
+
+**Q. ふるさと納税の控除上限額はどうやって計算しますか？**
+
+控除上限額 ＝ 住民税所得割額 × 20% ÷（90% − 所得税の税率 × 1.021）＋ 2,000円 で求めます。住民税所得割額は「住民税の課税所得 × 10% − 調整控除」、所得税の税率は住民税の課税所得から人的控除差調整額を引いた額で判定します。住民税の特例分が住民税所得割額の20%を超えない寄附額が、自己負担2,000円で済む上限です。
+
+**Q. 年収500万円・独身の場合、控除上限額はいくらですか？**
+
+2026年（令和8年分）の税制では約57,000円です。給与所得356万円、社会保険料75万円（年収の15%で概算）、住民税の基礎控除43万円とすると、住民税の課税所得は238万円、所得割額は23万5,500円（調整控除2,500円）。所得税の基礎控除104万円により所得税の課税所得は177万円で税率5%なので、上限は57,480円（1,000円未満切り捨てで57,000円）になります。総務省の以前の目安表の約6万1,000円は、基礎控除の引き上げ前（所得税率10%）の値です。
+
+**Q. 控除上限額を超えて寄附するとどうなりますか？**
+
+上限を超えた分は、住民税の特例分（住民税所得割額の20%）が頭打ちになるため控除されません。超えた額のうち「90% − 所得税の税率 × 1.021」に当たる部分（税率5%なら約84.9%）が2,000円に上乗せで自己負担になります。上限はあくまで目安なので、数千円の余裕を残して寄附するのが安全です。
+
+**Q. ワンストップ特例制度とは何ですか？**
+
+寄附先の自治体が5自治体以内で、医療費控除などで確定申告をしない会社員は、寄附ごとに申請書を出せば確定申告なしで控除を受けられる制度です。申請書は寄附した翌年の1月10日必着です。6自治体以上に寄附した場合、確定申告をする場合、住宅ローン控除の1年目などはワンストップ特例を使えないので、確定申告で控除を申告します。
+
+**Q. 2026年10月からの地場産品基準・返礼品のルールはどう変わりましたか？**
+
+2026年10月1日から、返礼品の地場産品基準が厳しくなり、区域内で価値の過半を生み出していることの証明と公表が必要になりました。返礼品の調達費用は寄附額の30%以内（3割ルール）のままです。また、自治体に残る財源（寄附金活用可能額）は令和8年指定から52.5%以上となり、令和11年までに60%へ段階的に引き上げられます。
+
+**Q. 控除上限額は何によって変わりますか？**
+
+年収、配偶者控除・扶養控除の人数、社会保険料、生命保険料控除・iDeCoの掛金・医療費控除などの所得控除、副業や不動産・年金などの収入、お住まいの自治体の税率によって変わります。所得控除が増えると住民税所得割額が下がり、上限額も下がります。この計算機は給与収入のみ・社会保険料は年収の15%・その他の控除は入力した額という前提です。
+
+**Q. 共働きや年金収入の人はどう計算しますか？**
+
+ふるさと納税は寄附する人ごとに控除されるため、共働き世帯はそれぞれの年収で別々に計算します。この計算機は給与収入のみを前提にしているので、年金収入や事業所得がある人は税務署・自治体のシミュレーションや税理士にご確認ください。共働きで配偶者控除を受けていなければ「受けない」を選びます。
+
+**Q. 2026年の税制改正で上限額はどう変わりましたか？**
+
+令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下で104万円（従来の58万円から増額）、給与所得控除の最低額が74万円（従来の65万円）に上がりました。住民税の基礎控除は43万円のままです。所得税の税率が10%から5%に下がる年収帯（年収500万円など）では、控除上限額が以前の目安より数千円低くなります。一方、住民税の調整控除に使う基礎控除の人的控除差は法令上5万円のままです。
+
 ## 사이트 정보
 
-- 사이트 소개: https://neminiss.github.io/jeolse-etf-hub/about.html · https://neminiss.github.io/en/about.html
-- 개인정보처리방침: https://neminiss.github.io/jeolse-etf-hub/privacy.html · https://neminiss.github.io/en/privacy.html
-- 이용약관: https://neminiss.github.io/jeolse-etf-hub/terms.html · https://neminiss.github.io/en/terms.html
+- 사이트 소개: https://neminiss.github.io/jeolse-etf-hub/about.html · https://neminiss.github.io/en/about.html · https://neminiss.github.io/jp/about.html
+- 개인정보처리방침: https://neminiss.github.io/jeolse-etf-hub/privacy.html · https://neminiss.github.io/en/privacy.html · https://neminiss.github.io/jp/privacy.html
+- 이용약관: https://neminiss.github.io/jeolse-etf-hub/terms.html · https://neminiss.github.io/en/terms.html · https://neminiss.github.io/jp/terms.html
 - sitemap: https://neminiss.github.io/jeolse-etf-hub/sitemap.xml · https://neminiss.github.io/sitemap.xml
-- 최종 갱신: 2026-12-20
+- 최종 갱신: 2026-12-21

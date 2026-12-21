@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iDeCo 2026 掛金上限・節税シミュレーター｜月6.2万円・年22万円の節税</title>
+<meta name="description" content="2026年12月1日の改正で、会社員（企業年金なし）のiDeCo掛金上限は月2.3万円から6.2万円に上がりました。加入区分・掛金・年収を入れると、掛金の所得控除で年間いくら節税できるか、手取り負担、30年運用で課税口座との差がいくらになるかを計算します。">
+<meta name="keywords" content="iDeCo 2026, iDeCo 掛金 上限, iDeCo 節税 計算, iDeCo シミュレーター, iDeCo 6万2千円, イデコ 2026 改正, iDeCo 拠出限度額, 小規模企業共済等掛金控除, iDeCo 70歳, 第5号加入者, iDeCo 節税額 年収, iDeCo デメリット">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jp/tools/ideco-2026/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="マネー節税ハブ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="iDeCo 2026 掛金上限・節税シミュレーター — 月6.2万円の掛金で年いくら節税？">
+<meta property="og:description" content="2026年12月1日改正の拠出限度額（会社員・企業年金なし 月6.2万円、自営業 月7.5万円）と、掛金の所得控除による節税額・運用益非課税メリットを計算します。">
+<meta property="og:url" content="https://neminiss.github.io/jp/tools/ideco-2026/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="iDeCo 2026 掛金上限・節税シミュレーター">
+<meta name="twitter:description" content="2026年12月改正のiDeCo掛金上限と、年収別の節税額（年22万円の目安）をその場で計算。登録不要。">
+
+<link rel="alternate" hreflang="ko" href="https://neminiss.github.io/">
+<link rel="alternate" hreflang="en" href="https://neminiss.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://neminiss.github.io/jp/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jp/tools/ideco-2026/#app",
+      "name": "iDeCo 2026 掛金上限・節税シミュレーター",
+      "url": "https://neminiss.github.io/jp/tools/ideco-2026/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "TaxCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScriptが必要です",
+      "inLanguage": "ja",
+      "isAccessibleForFree": true,
+      "description": "2026年12月1日施行のiDeCo改正（会社員・企業年金なしの掛金上限 月2.3万円→6.2万円、自営業 月6.8万円→7.5万円、加入可能年齢70歳未満）を反映し、加入区分・掛金・年収から、所得控除による年間節税額と30年運用の非課税メリットを計算します。",
+      "featureList": [
+        "2026年12月1日改正後の加入区分別拠出限度額（第1号 月7.5万円、第2号 月6.2万円、第3号 月2.3万円、第4号 月7.5万円、第5号 月6.2万円）",
+        "企業年金ありの会社員・公務員は、月6.2万円から企業年金等の掛金相当額を差し引いた額がiDeCoの上限",
+        "掛金の全額所得控除による節税額（所得税は税率×1.021、住民税は10%）を、控除前後の税額から計算",
+        "手取り負担（年間掛金 − 節税額）と実質節税率",
+        "毎月積立の複利運用で、課税口座（税率20.315%）との差額＝運用益非課税メリットを計算",
+        "加入区分別の改正前後比較表、掛金別・年収別の節税額早見表",
+        "掛金変更手続き（e-iDeCo 2026年12月1日〜24日、金融機関での変更）と受給時の課税ルール"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "dateModified": "2026-12-22",
+      "publisher": {
+        "@type": "Organization",
+        "name": "マネー節税ハブ",
+        "url": "https://neminiss.github.io/jp/about.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "計算機一覧",
+          "item": "https://neminiss.github.io/jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "iDeCo 2026 掛金上限・節税シミュレーター",
+          "item": "https://neminiss.github.io/jp/tools/ideco-2026/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jp/tools/ideco-2026/#faq",
+      "mainEntity": [
+          {
+                    "@type": "Question",
+                    "name": "2026年12月のiDeCo改正で何が変わりましたか？",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "2026年12月1日、掛金の拠出限度額と加入可能年齢が引き上げられました。企業年金のない会社員は月2万3,000円→6万2,000円、自営業など第1号被保険者と国民年金任意加入（第4号）は月6万8,000円→7万5,000円、企業年金のある会社員・公務員は企業年金等と合計で月5万5,000円→6万2,000円になりました。専業主婦（夫）の第3号は月2万3,000円のままです。加入できる年齢も60歳から70歳未満に広がり、60歳以上70歳未満の「第5号加入者」（上限月6万2,000円）が新設されました。2026年12月分の掛金から新しい上限が適用されます。"
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "私の掛金上限はいくらですか？",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "加入区分で決まります。会社員・公務員など第2号で企業年金がなければ月6万2,000円、企業年金がある場合は月6万2,000円から企業型DCの事業主掛金や確定給付企業年金の掛金相当額を差し引いた額、公務員は8,000円を差し引いて月5万4,000円です。自営業・フリーランスなど第1号と任意加入の第4号は、国民年金基金・付加保険料と合算して月7万5,000円、専業主婦（夫）の第3号は月2万3,000円、60歳以上70歳未満の第5号は月6万2,000円です。上の計算機で区分を選ぶと上限と節税額が変わります。"
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "iDeCoの節税額はどうやって計算しますか？",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "掛金は全額「小規模企業共済等掛金控除」になり、所得税と住民税の両方の課税所得から引かれます。目安は「年間掛金 ×（所得税率 × 1.021 ＋ 住民税10%）」です。所得税率20%なら掛金の30.42%が戻り、月6万2,000円（年74万4,000円）なら約22万6,000円。所得税率10%なら20.21%で約15万円、5%なら15.1%で約11万2,000円です。正確には、控除前後の税額を比べて計算します（この計算機はそうしています）。所得が少なく課税所得がない年は節税効果がありません。"
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "掛金を増やすにはどうすればいいですか？",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "上限が上がっても掛金は自動では変わりません。加入している金融機関で掛金変更の手続きが必要です。2026年12月分の掛金から新しい上限を適用する手続きは、e-iDeCo（オンライン手続きサービス）では2026年12月1日〜24日に受け付けています（金融機関によって利用可否や反映時期が異なります）。変更した月以降の掛金が新しい金額になり、その分だけその年の所得控除が増えます。"
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "60歳まで引き出せないのですか？受け取り方と税金は？",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "iDeCoは原則60歳まで引き出せません（加入者資格を失った場合などの例外あり）。2026年12月改正で加入できる年齢が70歳未満に広がり、60歳以降も掛金を拠出し続けられるようになりました。受け取りは、一時金なら「退職所得」として退職所得控除（加入年数×40万円、20年を超える部分は年70万円）を引いた残りの2分の1に課税、年金なら「雑所得」として公的年金等控除を引いた額に課税されます。運用中の利益は非課税です。"
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "iDeCoのデメリット・注意点はありますか？",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "①原則60歳まで引き出せないため、急な出費に対応できません。②元本割れのリスクがあります（選んだ運用商品次第）。③加入時・運営管理の手数料が金融機関ごとにかかります。④受給時に課税される場合があります。⑤所得控除は年単位で、年末に駆け込みで拠出することはできません（毎月の積立）。⑥専業主婦（夫）の第3号は本人の所得がないため所得税・住民税の節税効果はありません。掛金を拠出するには一定額以上の掛金が必要で、口座維持のためだけの拠出はできません。"
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "2026年の税制改正は節税額に影響しますか？",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下で104万円（従来の58万円から増額）、給与所得控除の最低額が74万円（従来の65万円）になりました。課税所得が下がり、所得税の税率が1段階下がる年収帯（例：年収500万円は税率10%→5%、年収660万〜680万円あたりは20%に上がる境目が少し上がる）では、掛金1円あたりの節税率が下がります。この計算機は2026年分の基礎控除・給与所得控除を反映して計算しています。"
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "誰がiDeCoに加入できますか？企業型DCだけの人も入れますか？",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "20歳以上65歳未満の国民年金被保険者（第1号・第2号・第3号）が加入できます。2026年12月からは、60歳以上70歳未満で一定の要件を満たす人（第5号加入者）も加入・継続拠出が可能になりました。企業型DCに加入している人は、事業主掛金のみの場合はiDeCoに加入できず、マッチング拠出として拠出できます（企業型DCとiDeCoの合計が月6万2,000円の枠内）。国民年金保険料の未納がある場合などは加入できないことがあります。"
+                    }
+          }
+]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/jp/"><span class="mark" aria-hidden="true">N</span>マネー節税ハブ</a>
+    <nav class="site-nav" aria-label="メイン">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/tools/nisa-2026/">新NISA</a>
+      <a href="/jp/tools/furusato-tax/">ふるさと納税</a>
+      <a href="/jp/tools/ideco-2026/" aria-current="page">iDeCo</a>
+      <a href="/jp/about.html">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="/jp/">計算機一覧</a><span>/</span><span>iDeCo 2026 掛金上限・節税シミュレーター</span>
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">iDeCo 2026 · 2026年12月1日改正（令和7年政令第442号）</span>
+      <h1>掛金上限が月6万2千円に。<br>あなたの節税は年いくら？</h1>
+      <p class="lead">2026年12月1日からiDeCoの拠出限度額が引き上げられ、企業年金のない会社員は月2万3,000円から<strong>月6万2,000円</strong>、自営業など第1号被保険者は月6万8,000円から<strong>月7万5,000円</strong>になりました。加入区分と掛金、年収を入れると、掛金が全額「小規模企業共済等掛金控除」になることで<strong>年間いくら節税できるか</strong>、手取りからの実質負担、30年運用したときの<strong>運用益非課税メリット</strong>を計算します。2026年12月分の掛金から新しい上限が適用されます。</p>
+      <p style="font-size:0.85rem;color:var(--muted)">制度の数字を確認した日 <strong>2026年12月22日</strong> &middot; 日本円 &middot; 計算はすべてブラウザ内で実行</p>
+    </section>
+
+    <aside class="ad-slot" data-ad-slot="top" aria-label="広告">広告</aside>
+
+    <section class="calc" aria-label="iDeCo 2026 掛金上限・節税シミュレーター">
+      <div class="panel">
+        <h2>加入区分と掛金を入力</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="category">加入区分</label>
+              <select id="category">
+                <option value="2none" selected>会社員・公務員など（第2号）— 企業年金なし（上限 月6万2,000円）</option>
+                <option value="2pension">会社員・公務員など（第2号）— 企業年金あり（上限 月6万2,000円 − 他制度掛金相当額）</option>
+                <option value="1">自営業・フリーランス・学生など（第1号）（上限 月7万5,000円）</option>
+                <option value="3">専業主婦（夫）など（第3号）（上限 月2万3,000円）</option>
+                <option value="4">国民年金任意加入（第4号）（上限 月7万5,000円）</option>
+                <option value="5">60歳以上70歳未満（第5号・2026年12月新設）（上限 月6万2,000円）</option>
+              </select>
+              <p class="hint">第1号・第4号の上限は国民年金基金・付加保険料との合算です。</p>
+            </div>
+            <div class="field" id="otherPensionField" style="display:none">
+              <label for="otherPension">企業年金等の掛金相当額（月額）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="otherPension" type="number" min="0" max="62000" step="1000" value="20000" inputmode="numeric"></div>
+              <p class="hint">企業型DCなら事業主掛金、確定給付企業年金は規程の掛金相当額、公務員は8,000円です。iDeCoの上限は 62,000円 − この額。</p>
+            </div>
+            <div class="field">
+              <label for="contribution">毎月の掛金</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="contribution" type="number" min="0" max="75000" step="1000" value="62000" inputmode="numeric"></div>
+              <p class="hint">上限を超えた分は計算に使われません（控除の対象は掛金の全額）。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field" id="salaryField">
+              <label for="salary">年収（給与収入・源泉徴収票の支払金額）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="salary" type="number" min="0" max="100000000" step="100000" value="9000000" inputmode="numeric"></div>
+              <p class="hint">給与所得控除・社会保険料（年収の15%で概算）・基礎控除を引いて課税所得と所得税率を出します。</p>
+            </div>
+            <div class="field" id="taxableField" style="display:none">
+              <label for="taxable">課税所得（所得税の課税所得・年額）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="taxable" type="number" min="0" max="100000000" step="100000" value="3000000" inputmode="numeric"></div>
+              <p class="hint">確定申告書の「課税される所得金額」。自営業なら売上−経費−各種控除のあとの額です。所得がない第3号は0にしてください。</p>
+            </div>
+            <div class="field">
+              <label for="growth">運用の想定年率</label>
+              <div class="input-wrap"><input id="growth" type="number" min="0" max="10" step="0.5" value="3.0" inputmode="decimal"><span class="suffix">%</span></div>
+              <p class="hint">掛金を毎月積み立てたときの複利運用。元本割れの可能性があるため、低めの想定が無難です。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="years">運用期間</label>
+              <div class="input-wrap"><input id="years" type="number" min="1" max="40" step="1" value="30" inputmode="numeric"><span class="suffix">年</span></div>
+              <p class="hint">60歳までの加入期間を目安に。2026年12月からは最長70歳まで拠出できます。</p>
+            </div>
+            <div class="field">
+              <label for="otherDeduction">その他の所得控除（生命保険料など・年額・任意）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="otherDeduction" type="number" min="0" max="20000000" step="10000" value="0" inputmode="numeric"></div>
+              <p class="hint">課税所得を下げる控除があれば入れてください（所得税・住民税の両方から差し引く概算）。</p>
+            </div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">初期値に戻す</button>
+          </div>
+        </form>
+        <div class="note" style="margin-bottom:0">
+          <p><strong>計算の前提</strong>：掛金は全額が小規模企業共済等掛金控除の対象で、所得税は課税所得に応じた税率（復興特別所得税2.1%を含む）、住民税は所得割10%で計算しています。給与収入のみ・社会保険料は年収の15%で概算・その他の控除は入力額のみ。運用は毎月積立・年率一定の複利で、手数料・元本割れ・受給時の課税は含みません。</p>
+        </div>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label" id="headlineLabel">年間の節税額（所得税＋住民税の軽減）</p>
+          <p class="value" id="taxSaving">&mdash;</p>
+          <p class="sub" id="taxSavingSub">&mdash;</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">掛金上限（月）</p><p class="v" id="cap">&mdash;</p><p class="n" id="capNote"></p></div>
+          <div class="kpi"><p class="k">年間掛金</p><p class="v" id="annual">&mdash;</p><p class="n" id="annualNote"></p></div>
+          <div class="kpi"><p class="k">手取りからの実質負担</p><p class="v" id="netCost">&mdash;</p><p class="n" id="netNote"></p></div>
+          <div class="kpi"><p class="k">運用益非課税メリット</p><p class="v" id="gainTax">—</p><p class="n" id="gainNote"></p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </section>
+
+    <h2>節税額の内訳</h2>
+    <p>掛金は「小規模企業共済等掛金控除」として、所得税の課税所得と住民税の課税所得の両方から全額引かれます。所得税は課税所得が下がることで税率の区分も下がることがあります。</p>
+    <div class="table-wrap">
+      <table id="breakdownTable">
+        <caption id="breakdownCaption">掛金の所得控除による節税額の内訳。</caption>
+        <thead>
+          <tr><th scope="col">項目</th><th scope="col" class="num">金額</th></tr>
+        </thead>
+        <tbody id="breakdownBody"></tbody>
+      </table>
+      <p class="note"><span>読み方：</span>所得税の軽減額＝（控除前の所得税 − 控除後の所得税）×1.021（復興特別所得税）。住民税の軽減額＝下がった課税所得×10%。年収900万円・会社員（企業年金なし）・掛金月6万2,000円なら、年間74万4,000円の掛金で所得税が約15万2,000円、住民税が約7万4,000円、合計<strong>約22万6,000円</strong>の節税になります。</p>
+    </div>
+
+    <h2>掛金別の年間節税額</h2>
+    <p>いま入力している課税所得のまま、毎月の掛金だけを変えた場合の年間節税額です。掛金を増やすほど節税額が比例して増えます。</p>
+    <div class="table-wrap">
+      <table id="contributionTable">
+        <caption id="contributionCaption">掛金別の年間節税額と手取り負担。</caption>
+        <thead>
+          <tr><th scope="col">毎月の掛金</th><th scope="col" class="num">年間掛金</th><th scope="col" class="num">年間節税額</th><th scope="col" class="num">実質負担（年）</th><th scope="col" class="num">実質節税率</th></tr>
+        </thead>
+        <tbody id="contributionBody"></tbody>
+      </table>
+    </div>
+
+    <h2>年収別の節税額（会社員・企業年金なし・上限月6.2万円）</h2>
+    <p>2026年12月改正後の上限いっぱい、月6万2,000円（年74万4,000円）を拠出した場合の目安です。給与収入のみ、社会保険料は年収の15%、その他の控除なしで計算しています。</p>
+    <div class="table-wrap">
+      <table id="incomeTable">
+        <caption id="incomeCaption">年収別の節税額（2026年分の税制・2026年12月改正後）。</caption>
+        <thead>
+          <tr><th scope="col">年収</th><th scope="col" class="num">給与所得</th><th scope="col" class="num">課税所得</th><th scope="col" class="num">所得税率</th><th scope="col" class="num">年間節税額</th><th scope="col" class="num">実質負担（年）</th></tr>
+        </thead>
+        <tbody id="incomeBody"></tbody>
+      </table>
+    </div>
+
+    <h2>2026年12月1日 iDeCo改正 — 加入区分別の拠出限度額</h2>
+    <p>厚生労働省「2025年の制度改正」、国民年金基金令等の一部を改正する政令（令和7年政令第442号、2026年12月1日施行）、政府広報オンライン（2026年12月7日）による。</p>
+    <div class="table-wrap">
+      <table>
+        <caption>iDeCo・企業型DC・国民年金基金の拠出限度額（2026年12月1日施行）</caption>
+        <thead><tr><th scope="col">加入区分</th><th scope="col" class="num">改正前（月額）</th><th scope="col" class="num">改正後（月額）</th></tr></thead>
+        <tbody>
+          <tr><td>第1号（自営業者・フリーランス・学生など）</td><td class="num">6万8,000円</td><td class="num"><strong>7万5,000円</strong>（国民年金基金・付加保険料と合算）</td></tr>
+          <tr class="is-selected"><td>第2号（会社員など）— 企業年金なし</td><td class="num">2万3,000円</td><td class="num"><strong>6万2,000円</strong></td></tr>
+          <tr><td>第2号（会社員など）— 企業年金あり</td><td class="num">企業年金と合計 5万5,000円</td><td class="num"><strong>企業年金と合計 6万2,000円</strong>（企業型DCの拠出限度額も5万5,000円→6万2,000円）</td></tr>
+          <tr><td>第2号（公務員）</td><td class="num">企業年金と合計 5万5,000円</td><td class="num">6万2,000円 − 8,000円（共済組合の掛金相当額）＝<strong>5万4,000円</strong></td></tr>
+          <tr><td>第3号（専業主婦・夫など）</td><td class="num">2万3,000円</td><td class="num">2万3,000円（据え置き）</td></tr>
+          <tr><td>第4号（国民年金任意加入）</td><td class="num">6万8,000円</td><td class="num"><strong>7万5,000円</strong></td></tr>
+          <tr><td>第5号（60歳以上70歳未満・新設）</td><td class="num">—</td><td class="num"><strong>6万2,000円</strong></td></tr>
+        </tbody>
+      </table>
+      <p class="note"><span>ご注意：</span>限度額が上がっても掛金は自動では増えません。掛金を増やすには加入している金融機関で変更手続きが必要です。2026年12月分からの変更は、e-iDeCoでは2026年12月1日〜24日に手続きできます（金融機関によって利用可否・反映時期が異なります）。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption>iDeCo 2026年12月改正のポイント</caption>
+        <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+        <tbody>
+          <tr><td>拠出限度額の引き上げ</td><td>第2号の上限を企業年金の有無にかかわらず「企業年金等と合計して月6万2,000円」に一本化。第1号・第4号は国民年金基金等と合算して月7万5,000円。2026年12月分の掛金から適用</td></tr>
+          <tr><td>加入可能年齢の引き上げ</td><td>60歳から<strong>70歳未満</strong>に拡大（第5号加入者を新設）。iDeCo加入者・運用指図者・企業年金からの資産移換者が対象で、老齢基礎年金やiDeCoの老齢給付金を受給していないことなどが要件。施行日から3年間の経過措置あり</td></tr>
+          <tr><td>掛金の所得控除</td><td>掛金の全額を「小規模企業共済等掛金控除」として所得控除（所得税・住民税の両方）</td></tr>
+          <tr><td>運用益の非課税</td><td>運用期間中の利息・分配金・売却益には課税されない（課税口座なら20.315%）</td></tr>
+          <tr><td>受給時の課税</td><td>60歳以降に受け取り。一時金は「退職所得」として退職所得控除（加入年数×40万円、20年超は超えた分×70万円）、年金は「雑所得」として公的年金等控除の対象</td></tr>
+          <tr><td>途中引き出し</td><td>原則60歳まで引き出し不可。通算加入者等期間に応じた受給開始年齢の特例（54〜60歳）や、加入者資格を失った場合等の例外がある</td></tr>
+          <tr><td>手数料</td><td>加入時・運営管理の手数料は金融機関ごとに異なる（運営管理手数料が無料の商品もある）。口座維持のためだけの掛金拠出はできない</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose">
+      <h2>結果の読み方</h2>
+      <h3>1. 掛金は全額が所得控除 — 節税率は「所得税率×1.021＋住民税10%」</h3>
+      <p>iDeCoの掛金は「小規模企業共済等掛金控除」として、所得税の課税所得と住民税の課税所得の両方から全額差し引かれます。所得税率が20%の人なら、掛金1万円あたり <strong>20%×1.021＋10%＝30.42%</strong>（約3,042円）が戻る計算です。年収900万円・会社員（企業年金なし）で月6万2,000円（年74万4,000円）を拠出すると、所得税が約15万2,000円、住民税が約7万4,000円、合計<strong>約22万6,000円</strong>の節税になります。</p>
+      <div class="formula">
+        年間節税額 = 年間掛金 ×（所得税率 × 1.021 ＋ 住民税 10%）
+        例：74万4,000円 ×（20% × 1.021 ＋ 10%）= 約226,000円（控除前後の税額で計算すると 226,324円）
+        実質負担 = 年収から天引きされる掛金 − 節税額（＝約51万8,000円）
+      </div>
+      <h3>2. 2026年12月改正で、会社員の掛金上限は2.7倍に</h3>
+      <p>企業年金のない会社員は、上限が月2万3,000円から<strong>月6万2,000円</strong>へ大幅に上がりました。改正前の上限2万3,000円では年27万6,000円の掛金しか積めず、所得税率20%でも節税は約8万4,000円にとどまっていました。改正後は同じ税率で約22万6,000円。企業年金がある会社員や公務員も、企業年金等の掛金相当額を差し引いた範囲で、これまでより多く拠出できます（公務員は月5万4,000円）。</p>
+      <h3>3. 運用益非課税のメリットは節税とは別に効く</h3>
+      <p>iDeCoは運用中に生じた利益に課税されません。課税口座（税率20.315%）で同じ運用をした場合と比べた差が「運用益非課税メリット」です。月6万2,000円を30年間・年3%で運用すると、掛金の元本は2,232万円、運用成果を合わせた資産は約3,613万円、運用益は約1,381万円で、課税口座なら約280万円の税金がかかる部分が0円になります（年率5%なら運用益は約2,928万円、非課税メリットは約595万円）。</p>
+      <h3>4. 手取りからの負担は掛金の6〜7割</h3>
+      <p>節税額を引くと、掛金の実質負担は所得税率に応じて7割前後です。年収900万円・月6万2,000円なら、年間74万4,000円のうち約22万6,000円が税金の軽減で戻り、手取りからの実質負担は約51万8,000円。毎月に直すと約4万3,000円です。ただし、掛金は60歳まで引き出せないという制約があります。生活費の予備費や、ほかの投資（新NISAなど）との優先順位を決めてから増額を検討してください。</p>
+      <h3>5. 掛金を増やす手続きと注意点</h3>
+      <p>2026年12月分から新しい上限を適用するには、加入している金融機関での変更手続きが必要です。e-iDeCo（オンライン手続きサービス）を使える金融機関では2026年12月1日〜24日に手続きできます。拠出限度額を超えた掛金は控除されず、また所得控除は年単位なので、途中で増額してもその年の控除額は増えた月からしか増えません。受給時には一時金なら退職所得控除、年金なら公的年金等控除が使えますが、課税対象になる場合もあります。</p>
+      <p class="source-note">出典：厚生労働省「2025年の制度改正」（iDeCoの加入可能年齢・拠出限度額の引き上げ、2026年12月1日施行）、国民年金基金令等の一部を改正する政令（令和7年政令第442号、2025年12月24日公布・2026年12月1日施行）、政府広報オンライン「iDeCoが大きく変わる！2026年12月制度改正のポイント」（2026年12月7日）、国税庁タックスアンサー No.1135（小規模企業共済等掛金控除）、令和8年度税制改正（所得税の基礎控除104万円・給与所得控除の最低額74万円）。数字は2026年12月22日確認時点です。</p>
+    </div>
+
+    <h2>iDeCo 2026 のよくある質問</h2>
+    <div class="faq">
+      <details>
+        <summary>2026年12月のiDeCo改正で何が変わりましたか？</summary>
+        <p>2026年12月1日、掛金の拠出限度額と加入可能年齢が引き上げられました。企業年金のない会社員は月2万3,000円→6万2,000円、自営業など第1号被保険者と国民年金任意加入（第4号）は月6万8,000円→7万5,000円、企業年金のある会社員・公務員は企業年金等と合計で月5万5,000円→6万2,000円になりました。専業主婦（夫）の第3号は月2万3,000円のままです。加入できる年齢も60歳から70歳未満に広がり、60歳以上70歳未満の「第5号加入者」（上限月6万2,000円）が新設されました。2026年12月分の掛金から新しい上限が適用されます。</p>
+      </details>
+      <details>
+        <summary>私の掛金上限はいくらですか？</summary>
+        <p>加入区分で決まります。会社員・公務員など第2号で企業年金がなければ月6万2,000円、企業年金がある場合は月6万2,000円から企業型DCの事業主掛金や確定給付企業年金の掛金相当額を差し引いた額、公務員は8,000円を差し引いて月5万4,000円です。自営業・フリーランスなど第1号と任意加入の第4号は、国民年金基金・付加保険料と合算して月7万5,000円、専業主婦（夫）の第3号は月2万3,000円、60歳以上70歳未満の第5号は月6万2,000円です。上の計算機で区分を選ぶと上限と節税額が変わります。</p>
+      </details>
+      <details>
+        <summary>iDeCoの節税額はどうやって計算しますか？</summary>
+        <p>掛金は全額「小規模企業共済等掛金控除」になり、所得税と住民税の両方の課税所得から引かれます。目安は「年間掛金 ×（所得税率 × 1.021 ＋ 住民税10%）」です。所得税率20%なら掛金の30.42%が戻り、月6万2,000円（年74万4,000円）なら約22万6,000円。所得税率10%なら20.21%で約15万円、5%なら15.1%で約11万2,000円です。正確には、控除前後の税額を比べて計算します（この計算機はそうしています）。所得が少なく課税所得がない年は節税効果がありません。</p>
+      </details>
+      <details>
+        <summary>掛金を増やすにはどうすればいいですか？</summary>
+        <p>上限が上がっても掛金は自動では変わりません。加入している金融機関で掛金変更の手続きが必要です。2026年12月分の掛金から新しい上限を適用する手続きは、e-iDeCo（オンライン手続きサービス）では2026年12月1日〜24日に受け付けています（金融機関によって利用可否や反映時期が異なります）。変更した月以降の掛金が新しい金額になり、その分だけその年の所得控除が増えます。</p>
+      </details>
+      <details>
+        <summary>60歳まで引き出せないのですか？受け取り方と税金は？</summary>
+        <p>iDeCoは原則60歳まで引き出せません（加入者資格を失った場合などの例外あり）。2026年12月改正で加入できる年齢が70歳未満に広がり、60歳以降も掛金を拠出し続けられるようになりました。受け取りは、一時金なら「退職所得」として退職所得控除（加入年数×40万円、20年を超える部分は年70万円）を引いた残りの2分の1に課税、年金なら「雑所得」として公的年金等控除を引いた額に課税されます。運用中の利益は非課税です。</p>
+      </details>
+      <details>
+        <summary>iDeCoのデメリット・注意点はありますか？</summary>
+        <p>①原則60歳まで引き出せないため、急な出費に対応できません。②元本割れのリスクがあります（選んだ運用商品次第）。③加入時・運営管理の手数料が金融機関ごとにかかります。④受給時に課税される場合があります。⑤所得控除は年単位で、年末に駆け込みで拠出することはできません（毎月の積立）。⑥専業主婦（夫）の第3号は本人の所得がないため所得税・住民税の節税効果はありません。掛金を拠出するには一定額以上の掛金が必要で、口座維持のためだけの拠出はできません。</p>
+      </details>
+      <details>
+        <summary>2026年の税制改正は節税額に影響しますか？</summary>
+        <p>令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下で104万円（従来の58万円から増額）、給与所得控除の最低額が74万円（従来の65万円）になりました。課税所得が下がり、所得税の税率が1段階下がる年収帯（例：年収500万円は税率10%→5%、年収660万〜680万円あたりは20%に上がる境目が少し上がる）では、掛金1円あたりの節税率が下がります。この計算機は2026年分の基礎控除・給与所得控除を反映して計算しています。</p>
+      </details>
+      <details>
+        <summary>誰がiDeCoに加入できますか？企業型DCだけの人も入れますか？</summary>
+        <p>20歳以上65歳未満の国民年金被保険者（第1号・第2号・第3号）が加入できます。2026年12月からは、60歳以上70歳未満で一定の要件を満たす人（第5号加入者）も加入・継続拠出が可能になりました。企業型DCに加入している人は、事業主掛金のみの場合はiDeCoに加入できず、マッチング拠出として拠出できます（企業型DCとiDeCoの合計が月6万2,000円の枠内）。国民年金保険料の未納がある場合などは加入できないことがあります。</p>
+      </details>
+    </div>
+
+    <aside class="ad-slot" data-ad-slot="bottom" aria-label="広告">広告</aside>
+
+    <section class="card" aria-labelledby="related">
+      <h3 id="related" style="margin-top:0">あわせて使う</h3>
+      <p><a href="/jp/tools/nisa-2026/">新NISA 積立・非課税メリット計算機（2026）</a> — 年360万円・生涯1,800万円の非課税枠で税金がいくら0円になるか計算。</p>
+      <p><a href="/jp/tools/furusato-tax/">ふるさと納税 控除上限額シミュレーター</a> — iDeCoの掛金は「その他の所得控除」に入れると控除上限額も変わります。</p>
+      <p><a href="https://www.youtube.com/shorts/zU8zfAeIieA" rel="noopener">ショート動画：iDeCo 2026（掛金上限が月6万2千円に・年22万円の節税）</a> — 30秒で制度をまとめました。</p>
+      <p><a href="/jp/">計算機一覧へ</a> · <a href="/jp/about.html">このサイトについて</a></p>
+    </section>
+  </div>
+</main>
+
+<noscript><p style="max-width:1100px;margin:18px auto;padding:12px 18px;border:1px solid #d7dce5;border-radius:10px;font-size:0.9rem">この計算機を使うにはJavaScriptが必要です。ブラウザでJavaScriptを有効にすると、入力に合わせて自動で計算します。</p></noscript>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="サイト情報">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/about.html">このサイトについて</a>
+      <a href="/jp/privacy.html">プライバシーポリシー</a>
+      <a href="/jp/terms.html">利用規約</a>
+      <a href="mailto:deathyo3@gmail.com">お問い合わせ</a>
+      <a href="https://neminiss.github.io/en/" hreflang="en" lang="en">English</a>
+      <a href="https://neminiss.github.io/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <p class="disclaimer">数字は、厚生労働省「2025年の制度改正」、国民年金基金令等の一部を改正する政令（令和7年政令第442号、2026年12月1日施行）、政府広報オンライン（2026年12月7日）、国税庁タックスアンサー、令和8年度税制改正（2026年12月確認）をもとにした目安です。将来の運用成果や税額を保証するものではなく、個別の投資・税務アドバイスではありません。加入・掛金変更の前に、加入している金融機関や税務署・税理士にご確認ください。</p>
+    <p>&copy; 2026 マネー節税ハブ. 計算はブラウザ内で実行されます。</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var RULES = {
+    /* 2026年12月1日施行後の拠出限度額（月額） */
+    limit1: 75000,
+    limit2: 62000,
+    limit3: 23000,
+    limit4: 75000,
+    limit5: 62000,
+    civilServantDeduction: 8000,
+    salaryDeductionMin: 740000,   /* 令和8年分 給与所得控除の最低額 */
+    socialRate: 0.15,             /* 社会保険料の概算 */
+    residentRate: 0.10,
+    fukko: 1.021,                 /* 復興特別所得税 2.1% */
+    taxableGains: 0.20315         /* 課税口座の税率（所得税15%＋住民税5%＋復興特別所得税0.315%） */
+  };
+
+  var INCOME_TAX_BRACKETS = [
+    [1950000, 0.05, 0],
+    [3300000, 0.10, 97500],
+    [6950000, 0.20, 427500],
+    [9000000, 0.23, 636000],
+    [18000000, 0.33, 1536000],
+    [40000000, 0.40, 2796000],
+    [Infinity, 0.45, 4796000]
+  ];
+
+  var CATEGORIES = {
+    "2none": { label: "会社員・公務員など（第2号）企業年金なし", cap: 62000, mode: "salary", note: "2026年12月改正で月6万2,000円に" },
+    "2pension": { label: "会社員・公務員など（第2号）企業年金あり", cap: 62000, mode: "salary", note: "月6万2,000円 − 他制度掛金相当額" },
+    "1": { label: "自営業・フリーランス・学生など（第1号）", cap: 75000, mode: "taxable", note: "国民年金基金・付加保険料と合算で月7万5,000円" },
+    "3": { label: "専業主婦（夫）など（第3号）", cap: 23000, mode: "taxable", note: "月2万3,000円（据え置き）" },
+    "4": { label: "国民年金任意加入（第4号）", cap: 75000, mode: "taxable", note: "国民年金基金等と合算で月7万5,000円" },
+    "5": { label: "60歳以上70歳未満（第5号）", cap: 62000, mode: "salary", note: "2026年12月新設・月6万2,000円" }
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function yen(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var neg = n < 0;
+    var s = Math.round(Math.abs(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-" : "") + "¥" + s;
+  }
+  function yenShort(n) {
+    if (!isFinite(n)) return "—";
+    var abs = Math.abs(n);
+    if (abs >= 100000000) return (n / 100000000).toFixed(2) + "億円";
+    if (abs >= 10000) return Math.round(n / 10000).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "万円";
+    return yen(n);
+  }
+  function num(v) { v = parseFloat(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function floor1000(v) { return Math.floor(v / 1000) * 1000; }
+  function pct(rate, d) { return (rate * 100).toFixed(d === undefined ? 1 : d) + "%"; }
+
+  /* 給与所得（令和8年分）。給与所得控除の最低額は74万円 */
+  function salaryIncome(salary) {
+    if (!(salary > 0)) return 0;
+    if (salary < 741000) return 0;
+    if (salary < 2200000) return Math.max(0, salary - 740000);
+    if (salary <= 3600000) return salary - (salary * 0.30 + 80000);
+    if (salary <= 6600000) return salary - (salary * 0.20 + 440000);
+    if (salary <= 8500000) return salary - (salary * 0.10 + 1100000);
+    return salary - 1950000;
+  }
+
+  /* 所得税の基礎控除（令和8年分） */
+  function incomeBaseDeduction(totalIncome) {
+    if (totalIncome <= 4890000) return 1040000;
+    if (totalIncome <= 6550000) return 670000;
+    if (totalIncome <= 23500000) return 620000;
+    if (totalIncome <= 24000000) return 480000;
+    if (totalIncome <= 24500000) return 320000;
+    if (totalIncome <= 25000000) return 160000;
+    return 0;
+  }
+
+  function bracketFor(taxable) {
+    for (var i = 0; i < INCOME_TAX_BRACKETS.length; i++) {
+      if (taxable <= INCOME_TAX_BRACKETS[i][0]) return INCOME_TAX_BRACKETS[i];
+    }
+    return INCOME_TAX_BRACKETS[INCOME_TAX_BRACKETS.length - 1];
+  }
+  function taxRate(taxable) { return taxable > 0 ? bracketFor(taxable)[1] : 0; }
+  function bracketTax(taxable) {
+    if (taxable <= 0) return 0;
+    var b = bracketFor(taxable);
+    return Math.max(0, Math.floor(taxable * b[1] - b[2] + 1e-4));
+  }
+
+  function capFor(category, otherPension) {
+    var c = CATEGORIES[category] || CATEGORIES["2none"];
+    if (category === "2pension") return Math.max(0, RULES.limit2 - clamp(otherPension, 0, RULES.limit2));
+    return c.cap;
+  }
+
+  function readParams() {
+    var category = CATEGORIES[$("category").value] ? $("category").value : "2none";
+    return {
+      category: category,
+      otherPension: Math.max(0, num($("otherPension").value)),
+      contribution: Math.max(0, num($("contribution").value)),
+      salary: Math.max(0, num($("salary").value)),
+      taxable: Math.max(0, num($("taxable").value)),
+      growth: clamp(num($("growth").value), 0, 10),
+      years: clamp(Math.round(num($("years").value)), 1, 40),
+      otherDeduction: Math.max(0, num($("otherDeduction").value))
+    };
+  }
+
+  /* 節税額：控除前後の所得税・住民税を比べて計算 */
+  function savingFor(taxableBase, annual) {
+    var before = Math.max(0, floor1000(taxableBase));
+    var after = Math.max(0, floor1000(taxableBase - annual));
+    var incomeBefore = bracketTax(before);
+    var incomeAfter = bracketTax(after);
+    var incomeSaving = Math.floor((incomeBefore - incomeAfter) * RULES.fukko + 1e-4);
+    var residentSaving = Math.floor((before - after) * RULES.residentRate + 1e-4);
+    var saving = incomeSaving + residentSaving;
+    return {
+      taxableBefore: before,
+      taxableAfter: after,
+      rateBefore: taxRate(before),
+      rateAfter: taxRate(after),
+      incomeBefore: incomeBefore,
+      incomeAfter: incomeAfter,
+      incomeSaving: incomeSaving,
+      residentSaving: residentSaving,
+      saving: saving,
+      effective: annual > 0 ? saving / annual : 0
+    };
+  }
+
+  /* 毎月積立の複利運用 */
+  function futureValue(monthly, annualRatePct, years) {
+    var n = Math.round(years * 12);
+    var r = annualRatePct / 100 / 12;
+    var principal = monthly * n;
+    if (monthly <= 0 || n <= 0) return { principal: 0, value: 0, gain: 0, gainTax: 0 };
+    var value;
+    if (r <= 0) value = monthly * n;
+    else value = monthly * ((Math.pow(1 + r, n) - 1) / r);
+    var gain = Math.max(0, value - principal);
+    return { principal: principal, value: value, gain: gain, gainTax: gain * RULES.taxableGains };
+  }
+
+  function compute(p) {
+    var cat = CATEGORIES[p.category];
+    var cap = capFor(p.category, p.otherPension);
+    var monthly = Math.min(p.contribution, cap);
+    var over = p.contribution > cap + 0.5;
+    var annual = monthly * 12;
+
+    var taxableBase;
+    if (cat.mode === "salary") {
+      var si = salaryIncome(p.salary);
+      var social = p.salary * RULES.socialRate;
+      var baseDed = incomeBaseDeduction(si);
+      taxableBase = Math.max(0, si - social - baseDed - p.otherDeduction);
+      var sal = { salaryIncome: si, social: social, baseDed: baseDed };
+    } else {
+      taxableBase = Math.max(0, p.taxable - p.otherDeduction);
+    }
+    var sv = savingFor(taxableBase, annual);
+    var fv = futureValue(monthly, p.growth, p.years);
+    var netCost = annual - sv.saving;
+
+    return {
+      category: p.category,
+      catLabel: cat.label,
+      catNote: cat.note,
+      isSalary: cat.mode === "salary",
+      cap: cap,
+      monthly: monthly,
+      requested: p.contribution,
+      over: over,
+      annual: annual,
+      salaryIncome: cat.mode === "salary" ? sal.salaryIncome : null,
+      social: cat.mode === "salary" ? sal.social : null,
+      baseDed: cat.mode === "salary" ? sal.baseDed : null,
+      taxableBase: taxableBase,
+      sv: sv,
+      saving: sv.saving,
+      effective: sv.effective,
+      netCost: netCost,
+      netMonthly: netCost / 12,
+      growth: p.growth,
+      years: p.years,
+      otherDeduction: p.otherDeduction,
+      fv: fv
+    };
+  }
+
+  function render() {
+    var p = readParams();
+    var r = compute(p);
+
+    $("headlineLabel").textContent = "年間の節税額（所得税＋住民税の軽減）";
+    $("taxSaving").textContent = yen(r.saving);
+    $("taxSavingSub").textContent = "月" + yen(r.monthly) + "（年" + yen(r.annual) + "）を拠出・課税所得 " + yenShort(r.taxableBase) +
+      "（所得税率 " + pct(r.sv.rateBefore, 0) + (r.sv.rateAfter !== r.sv.rateBefore ? "→控除後 " + pct(r.sv.rateAfter, 0) : "") + "・住民税10%）";
+
+    $("cap").textContent = yen(r.cap);
+    $("capNote").textContent = r.catNote;
+    $("annual").textContent = yen(r.annual);
+    $("annualNote").textContent = r.monthly > 0 ? "月" + yen(r.monthly) + " × 12か月" : "掛金を入れてください";
+    $("netCost").textContent = yen(r.netCost);
+    $("netNote").textContent = "実質節税率 " + pct(r.effective, 1) + "・月あたり " + yen(r.netMonthly);
+    $("gainTax").textContent = yen(r.fv.gainTax);
+    $("gainNote").textContent = r.years + "年・年" + r.growth.toFixed(1) + "%運用 → 運用益 " + yenShort(r.fv.gain) + " が非課税（課税口座20.315%との差）";
+
+    var rows = [];
+    rows.push(["加入区分", r.catLabel]);
+    if (r.isSalary) {
+      rows.push(["給与収入", yen(p.salary)]);
+      rows.push(["給与所得（給与所得控除後）", yen(r.salaryIncome)]);
+      rows.push(["社会保険料（年収の15%で概算）", "-" + yen(r.social)]);
+      rows.push(["基礎控除（令和8年分）", "-" + yen(r.baseDed)]);
+    } else {
+      rows.push(["課税所得（入力）", yen(p.taxable)]);
+    }
+    if (r.otherDeduction > 0) rows.push(["その他の所得控除", "-" + yen(r.otherDeduction)]);
+    rows.push(["掛金控除前の課税所得", yen(r.sv.taxableBefore)]);
+    rows.push(["掛金控除前の所得税率", pct(r.sv.rateBefore, 0)]);
+    rows.push(["掛金控除前の所得税（年額）", yen(r.sv.incomeBefore)]);
+    rows.push(["掛金控除後の課税所得", yen(r.sv.taxableAfter)]);
+    rows.push(["掛金控除後の所得税（年額）", yen(r.sv.incomeAfter)]);
+    rows.push(["所得税の軽減額（×1.021）", "-" + yen(r.sv.incomeSaving)]);
+    rows.push(["住民税の軽減額（課税所得の減少 × 10%）", "-" + yen(r.sv.residentSaving)]);
+    var html = "";
+    rows.forEach(function (row, i) {
+      if (i === 0 && row[0] === "加入区分") {
+        html += '<div class="brow"><span class="k">' + row[0] + '</span><span class="v">' + row[1] + "</span></div>";
+        return;
+      }
+      html += '<div class="brow"><span class="k">' + row[0] + '</span><span class="v">' + row[1] + "</span></div>";
+    });
+    html += '<div class="brow total"><span class="k">年間節税額（所得税＋住民税）</span><span class="v">' + yen(r.saving) + "</span></div>";
+    html += '<div class="brow"><span class="k">手取りからの実質負担（年）</span><span class="v">' + yen(r.netCost) + "</span></div>";
+    $("breakdown").innerHTML = html;
+
+    var v = $("verdict");
+    var vcls = "good";
+    var bits = [];
+    if (r.saving > 0) {
+      bits.push("<strong>月" + yen(r.monthly) + "の掛金で、年" + yen(r.saving) + "の節税（所得税 " + yen(r.sv.incomeSaving) + "＋住民税 " + yen(r.sv.residentSaving) + "）。</strong> ");
+      bits.push("年間掛金 " + yen(r.annual) + " のうち実質負担は " + yen(r.netCost) + "（" + pct(1 - r.effective, 0) + "）。");
+      bits.push("この掛金を" + r.years + "年・年" + r.growth.toFixed(1) + "%で運用すると、資産は約 " + yenShort(r.fv.value) + "（元本 " + yenShort(r.fv.principal) + "、運用益 " + yenShort(r.fv.gain) + "）で、運用益の非課税メリットは約 " + yenShort(r.fv.gainTax) + " です。");
+      if (r.over) {
+        vcls = "warn";
+        bits.push(" 入力した掛金 " + yen(r.requested) + " は上限 " + yen(r.cap) + " を超えています。上限までの " + yen(r.monthly) + " で計算しました。");
+      }
+      if (r.category === "3") {
+        vcls = "warn";
+        bits.push(" 第3号（専業主婦・夫など）は本人の所得がないため、所得税・住民税の節税効果はありません。運用益非課税のメリットだけが受けられます。");
+      }
+    } else {
+      bits.push("<strong>課税所得がないため、掛金の所得控除による節税額は0円です。</strong> ");
+      if (r.category === "3") bits.push("第3号（専業主婦・夫など）は本人の所得がないので節税効果はなく、運用益非課税のメリットのみが対象です。");
+      else bits.push("年収（課税所得）を入れると節税額が計算されます。");
+      if (r.monthly > 0) bits.push(" この掛金を" + r.years + "年・年" + r.growth.toFixed(1) + "%で運用した場合の運用益は約 " + yenShort(r.fv.gain) + "、非課税メリットは約 " + yenShort(r.fv.gainTax) + " です。");
+      vcls = "warn";
+    }
+    v.className = "verdict " + vcls;
+    v.innerHTML = bits.join("");
+
+    /* 掛金別の節税額（現在の課税所得のまま） */
+    var amounts = [5000, 10000, 20000, 30000, 40000, 50000, 62000, 68000, 75000];
+    if (r.cap > 0 && amounts.indexOf(r.cap) < 0) amounts.push(r.cap);
+    amounts.sort(function (a, b) { return a - b; });
+    var cbody = "";
+    amounts.forEach(function (m) {
+      var q = savingFor(r.taxableBase, m * 12);
+      var isSel = Math.abs(m - r.monthly) < 0.5;
+      var overCap = m > r.cap + 0.5;
+      cbody += "<tr" + (isSel ? ' class="is-selected"' : "") + "><td>" + yen(m) + (isSel ? "（今の入力）" : "") + (overCap ? " ※上限超" : "") + '</td>' +
+        '<td class="num">' + yen(m * 12) + "</td>" +
+        '<td class="num">' + yen(q.saving) + "</td>" +
+        '<td class="num">' + yen(m * 12 - q.saving) + "</td>" +
+        '<td class="num">' + pct(q.effective, 1) + "</td></tr>";
+    });
+    $("contributionBody").innerHTML = cbody;
+    $("contributionCaption").textContent = "掛金別の年間節税額 — 課税所得 " + yenShort(r.taxableBase) + "（所得税率 " + pct(r.sv.rateBefore, 0) + "）、現在の区分の上限 " + yen(r.cap) + "。※上限超は参考値";
+
+    /* 年収別（会社員・企業年金なし・上限月6.2万円） */
+    var ibody = "";
+    [3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 12000000, 15000000].forEach(function (sal) {
+      var si = salaryIncome(sal);
+      var social = sal * RULES.socialRate;
+      var bd = incomeBaseDeduction(si);
+      var tb = Math.max(0, si - social - bd);
+      var sv = savingFor(tb, 62000 * 12);
+      var isSel = r.isSalary && Math.abs(sal - p.salary) < 1;
+      ibody += "<tr" + (isSel ? ' class="is-selected"' : "") + "><td>" + yen(sal) + (isSel ? "（今の入力）" : "") + "</td>" +
+        '<td class="num">' + yen(si) + "</td>" +
+        '<td class="num">' + yenShort(tb) + "</td>" +
+        '<td class="num">' + pct(taxRate(tb), 0) + "</td>" +
+        '<td class="num"><strong>' + yen(sv.saving) + "</strong></td>" +
+        '<td class="num">' + yen(744000 - sv.saving) + "</td></tr>";
+    });
+    $("incomeBody").innerHTML = ibody;
+    $("incomeCaption").textContent = "年収別の節税額（会社員・企業年金なし・月6万2,000円＝年74万4,000円・社会保険料15%概算・その他の控除なし）";
+  }
+
+  window.IDECO_TOOL = {
+    RULES: RULES,
+    INCOME_TAX_BRACKETS: INCOME_TAX_BRACKETS,
+    CATEGORIES: CATEGORIES,
+    salaryIncome: salaryIncome,
+    incomeBaseDeduction: incomeBaseDeduction,
+    taxRate: taxRate,
+    bracketTax: bracketTax,
+    capFor: capFor,
+    savingFor: savingFor,
+    futureValue: futureValue,
+    compute: compute,
+    readParams: readParams,
+    render: render
+  };
+
+  var taxableTouched = false;
+
+  function syncFields() {
+    var cat = $("category").value;
+    var c = CATEGORIES[cat] || CATEGORIES["2none"];
+    $("otherPensionField").style.display = cat === "2pension" ? "" : "none";
+    if (c.mode === "salary") {
+      $("salaryField").style.display = "";
+      $("taxableField").style.display = "none";
+    } else {
+      $("salaryField").style.display = "none";
+      $("taxableField").style.display = "";
+    }
+    if (cat === "3" && !taxableTouched && $("taxable").value === "3000000") {
+      $("taxable").value = "0";
+    }
+  }
+
+  var form = $("calcForm");
+  if (form) {
+    form.addEventListener("input", render);
+    form.addEventListener("change", function () { syncFields(); render(); });
+  }
+  var taxableEl = $("taxable");
+  if (taxableEl) taxableEl.addEventListener("input", function () { taxableTouched = true; });
+  var resetBtn = $("resetBtn");
+  if (resetBtn) resetBtn.addEventListener("click", function () { setTimeout(function () { syncFields(); render(); }, 0); });
+
+  syncFields();
+  render();
+})();
+</script>
+</body>
+</html>

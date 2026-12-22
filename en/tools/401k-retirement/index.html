@@ -734,8 +734,8 @@
     /* year-by-year table */
     var ybody = "";
     r.yearly.forEach(function (y) {
-      var isMilestone = (y.age === p.retireAge) || (y.age === 50) || (y.age === 60);
-      ybody += "<tr" + (y.age === p.retireAge ? ' class="is-selected"' : "") + "><td>" + y.age + (y.age === 50 ? " (catch-up)" : (y.age === 60 ? " (super catch-up)" : "")) + "</td>" +
+      var ageLabel = y.age + (y.catchUp > 0.5 ? (y.age >= 60 && y.age <= 63 ? " (super catch-up)" : " (catch-up)") : "");
+      ybody += "<tr" + (y.age === p.retireAge ? ' class="is-selected"' : "") + "><td>" + ageLabel + "</td>" +
         '<td class="num">' + money(y.salary, 0) + "</td>" +
         '<td class="num">' + money(y.deferral, 0) + (y.catchUp > 0 ? '<br><span style="font-size:0.78em;color:var(--muted)">incl. ' + money(y.catchUp, 0) + " catch-up</span>" : "") + "</td>" +
         '<td class="num">' + money(y.match, 0) + "</td>" +

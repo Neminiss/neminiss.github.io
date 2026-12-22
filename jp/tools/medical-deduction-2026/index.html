@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>医療費控除 2026 還付金シミュレーター｜10万円の壁・セルフメディケーション比較</title>
+<meta name="description" content="年間の医療費と年収を入れると、2026年（令和8年分）の医療費控除額（医療費−補てん−10万円、最高200万円）と、所得税・住民税で戻る税金の目安を計算します。セルフメディケーション税制（12,000円超・上限88,000円）との得な方を比較し、年収別早見表と対象・対象外の医療費も確認できます。">
+<meta name="keywords" content="医療費控除 2026, 医療費控除 計算, 医療費控除 シミュレーター, 医療費控除 還付金, 医療費控除 10万円, セルフメディケーション税制, 医療費控除 年収別, 医療費控除 対象, 高額療養費 医療費控除, 医療費控除 確定申告, 令和8年分 医療費控除, 医療費控除 上限 200万円">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jp/tools/medical-deduction-2026/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="マネー節税ハブ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="医療費控除 2026 還付金シミュレーター — 10万円の壁とセルフメディケーション比較">
+<meta property="og:description" content="医療費と年収から医療費控除額と戻る税金（所得税＋住民税）を計算し、セルフメディケーション税制と得な方を比較します。">
+<meta property="og:url" content="https://neminiss.github.io/jp/tools/medical-deduction-2026/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="医療費控除 2026 還付金シミュレーター">
+<meta name="twitter:description" content="医療費15万円・年収600万円で税金が約1万円戻る。10万円の壁とセルフメディケーション税制の比較つき。登録不要。">
+
+<link rel="alternate" hreflang="ko" href="https://neminiss.github.io/">
+<link rel="alternate" hreflang="en" href="https://neminiss.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://neminiss.github.io/jp/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jp/tools/medical-deduction-2026/#app",
+      "name": "医療費控除 2026 還付金シミュレーター",
+      "url": "https://neminiss.github.io/jp/tools/medical-deduction-2026/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "TaxCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 対応ブラウザ",
+      "inLanguage": "ja",
+      "isAccessibleForFree": true,
+      "description": "年間の医療費・保険金等の補てん・年収から、2026年（令和8年分）の医療費控除額（支払った医療費−補てん−min(10万円, 総所得金額等の5%)、最高200万円）と、所得税（復興特別所得税2.1%込み）・住民税10%で戻る税金の目安を計算します。セルフメディケーション税制（12,000円を超える部分、上限88,000円）との選択比較と年収別早見表つき。",
+      "featureList": [
+        "医療費控除額 = 支払った医療費 − 保険金などで補てんされる金額 − min(10万円, 総所得金額等の5%)、上限200万円（国税庁 No.1120）",
+        "2026年（令和8年分）の所得税：給与所得控除（最低74万円）・社会保険料（年収の15%で概算）・基礎控除（合計所得489万円以下104万円、655万円以下67万円、2,350万円以下62万円）・所得税率5〜45%",
+        "復興特別所得税2.1%（所得税の軽減額×1.021）と住民税10%（住民税の基礎控除43万円）を合算した還付・軽減額",
+        "セルフメディケーション税制（特定一般用医薬品等購入費の12,000円超、上限88,000円、一定の取組が条件）と選択比較し、得な方を表示",
+        "年収別・医療費別の還付金早見表（年収300万〜1,200万円 × 医療費15万・20万・30万円）",
+        "医療費控除の対象になる医療費・対象外の医療費の一覧、確定申告の手続きと5年遡及",
+        "JP-04 ショート動画「医療費控除 2026」へのリンク"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+      "dateModified": "2026-12-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "マネー節税ハブ",
+        "url": "https://neminiss.github.io/jp/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "計算機一覧", "item": "https://neminiss.github.io/jp/" },
+        { "@type": "ListItem", "position": 2, "name": "医療費控除 2026 還付金シミュレーター", "item": "https://neminiss.github.io/jp/tools/medical-deduction-2026/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jp/tools/medical-deduction-2026/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "医療費控除はいくら戻りますか？計算式を教えてください。",
+          "acceptedAnswer": { "@type": "Answer", "text": "医療費控除額は「実際に支払った医療費 − 保険金などで補てんされる金額 − min(10万円, 総所得金額等の5%)」で、最高200万円です。戻る税金は、この控除額だけ課税所得が下がることで減る所得税（×1.021の復興特別所得税込み）と住民税10%の合計です。年収600万円（給与所得436万円）・医療費15万円・補てん0円なら、足切り10万円を引いた5万円が控除額となり、所得税5,000円×1.021＋住民税5,000円＝約10,105円が戻る計算です。" }
+        },
+        {
+          "@type": "Question",
+          "name": "医療費控除の「10万円の壁」と上限200万円はどう決まりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "足切り額は原則10万円です。ただしその年の総所得金額等が200万円未満の人は、10万円ではなく総所得金額等の5%になります（例：総所得150万円なら7万5,000円）。医療費控除額の上限は200万円で、200万円を超える医療費は控除できません。総所得金額等には給与所得控除後の給与所得のほか、事業所得・雑所得・配当所得などを合計します。" }
+        },
+        {
+          "@type": "Question",
+          "name": "セルフメディケーション税制と医療費控除はどちらが得ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "セルフメディケーション税制は、健康診断・予防接種・定期健康診断などの「一定の取組」を行っている人が、特定一般用医薬品等（スイッチOTC医薬品など）を購入した場合に、購入費の合計から12,000円を引いた額を控除します。上限は88,000円です。通常の医療費控除とは選択適用で、両方同時には使えません。医療費が10万円を超えるなら医療費控除、市販薬の購入が中心で医療費が10万円に届かないならセルフメディケーション税制が有利になることが多いです。上のシミュレーターで両方の還付額を比べられます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "医療費控除の対象になる医療費はどんなものですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "治療や療養に必要な医師の診察・入院・処方薬・歯科治療・出産（分娩費）・通院の電車やバスなどの公共交通機関の運賃・治療目的のマッサージ・保険外診療の一部などは対象です。一方、健康診断・人間ドック（一定の条件を除く）・予防接種・美容整形・差額ベッド代（室料差額）・通院のタクシー代や自家用車のガソリン代・お見舞い品・健康食品やビタミン剤（治療目的でないもの）は対象になりません。" }
+        },
+        {
+          "@type": "Question",
+          "name": "保険金や高額療養費を受け取った場合はどうなりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "生命保険の入院給付金・保険金、健康保険から支給される高額療養費・家族療養費・出産育児一時金などは「保険金などで補てんされる金額」として、支払った医療費から差し引きます。差し引くのはその給付の目的となった医療費の金額までで、引ききれない金額は他の医療費からは差し引けません。高額療養費の支給額は、窓口で支払った医療費の合計から、高額療養費の自己負担限度額を引いた額が目安です（例：医療費100万円・自己負担限度額8万円なら補てん92万円）。" }
+        },
+        {
+          "@type": "Question",
+          "name": "共働きや家族の医療費は合算できますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "自分と生計を一にする配偶者やその他の親族（子供・父母など）のために支払った医療費は、合算して医療費控除の対象にできます。共働きで夫婦それぞれに所得がある場合は、所得の高い方がまとめて申告するのが一般的ですが、どちらが申告しても構いません。同じ医療費を二人の確定申告で二重に控除することはできないので、一度だけ使いましょう。" }
+        },
+        {
+          "@type": "Question",
+          "name": "医療費控除の申告はいつ、どうやってしますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026年（令和8年分）の医療費控除は、2027年2月16日から3月15日の確定申告の期間に申告します（会社員は年末調整では受けられないため確定申告が必要）。医療費控除の明細書を確定申告書に添付し、医療費の領収書は自宅で5年間保管します。還付申告だけなら申告期間を待たずに翌年1月1日からでき、5年遡って申告できます。確定申告で医療費控除を申告すれば、所得税だけでなく翌年度の住民税も軽くなります。" }
+        },
+        {
+          "@type": "Question",
+          "name": "2026年（令和8年分）の税制で押さえるべき点はありますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "令和8年度税制改正で、所得税の基礎控除は合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円）、給与所得控除の最低額は74万円に上がり、この計算機は2026年分の値を反映しています。医療費控除の計算式（10万円・総所得200万円未満は5%、上限200万円）は令和8年分でも変わりません。セルフメディケーション税制は令和9年分から、スイッチOTC医薬品の適用期限がなくなり、それ以外の対象医薬品は令和13年12月31日までとなる予定です。所得が上がって税率が変わる年は、医療費控除の還付額も変わります。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/jp/"><span class="mark" aria-hidden="true">N</span>マネー節税ハブ</a>
+    <nav class="site-nav" aria-label="メイン">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/tools/nisa-2026/">新NISA</a>
+      <a href="/jp/tools/furusato-tax/">ふるさと納税</a>
+      <a href="/jp/tools/ideco-2026/">iDeCo</a>
+      <a href="/jp/tools/medical-deduction-2026/" aria-current="page">医療費控除</a>
+      <a href="/jp/about.html">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="/jp/">計算機一覧</a><span>/</span><span>医療費控除 2026 還付金シミュレーター</span>
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">医療費控除 2026 · 令和8年分 · 国税庁 No.1120 / No.1129 準拠</span>
+      <h1>医療費15万円で、税金がいくら戻る？</h1>
+      <p class="lead">1年間に支払った医療費と年収を入れると、<strong>医療費控除額</strong>（支払った医療費 − 保険金などの補てん − min(10万円, 総所得金額等の5%)、最高200万円）と、所得税（復興特別所得税2.1%込み）・住民税10%で<strong>戻る税金の目安</strong>を計算します。市販薬の購入が中心なら<strong>セルフメディケーション税制</strong>（12,000円超・上限88,000円）とどちらが得かも並べて比べられます。</p>
+      <p style="font-size:0.85rem;color:var(--muted)">制度の数字を確認した日 <strong>2026年12月23日</strong> &middot; 日本円 &middot; 計算はすべてブラウザ内で実行 &middot; <a href="https://youtube.com/shorts/Dk00zhO_ZjQ" rel="noopener">30秒のショート動画で解説（JP-04）</a></p>
+    </section>
+
+    <aside class="ad-slot" data-ad-slot="top" aria-label="広告">広告</aside>
+
+    <section class="calc" aria-label="医療費控除 2026 還付金シミュレーター">
+      <div class="panel">
+        <h2>医療費と年収を入力</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="salary">年収（給与収入・源泉徴収票の支払金額）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="salary" type="number" min="0" max="100000000" step="100000" value="6000000" inputmode="numeric"></div>
+              <p class="hint">給与所得控除（最低74万円）と社会保険料（年収の15%で概算）を引いて課税所得を出します。給与以外の所得は「その他の所得控除」ではなく課税所得の目安として調整してください。</p>
+            </div>
+            <div class="field">
+              <label for="medical">1年間に支払った医療費の合計</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="medical" type="number" min="0" max="100000000" step="10000" value="150000" inputmode="numeric"></div>
+              <p class="hint">家族の分（生計を一にする配偶者・親族）を合算できます。保険診療の自己負担分・処方薬・歯科・分娩など。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="comp">保険金などで補てんされる金額</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="comp" type="number" min="0" max="100000000" step="10000" value="0" inputmode="numeric"></div>
+              <p class="hint">高額療養費・家族療養費・出産育児一時金・生命保険の入院給付金など。目的となった医療費の額まで差し引きます。</p>
+            </div>
+            <div class="field">
+              <label for="other">その他の所得控除（生命保険料など・年額・任意）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="other" type="number" min="0" max="20000000" step="10000" value="0" inputmode="numeric"></div>
+              <p class="hint">課税所得を下げる控除があれば入れてください（所得税・住民税の両方から差し引く概算）。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="otc">セルフメディケーション税制の対象医薬品の購入費（年額）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="otc" type="number" min="0" max="10000000" step="1000" value="0" inputmode="numeric"></div>
+              <p class="hint">スイッチOTC医薬品など、レシートに「セルフメディケーション税制対象」と表示された医薬品の年間購入費。</p>
+            </div>
+            <div class="field">
+              <label for="checkup">健康診断・予防接種などの「一定の取組」をしたか</label>
+              <select id="checkup">
+                <option value="yes" selected>はい（健康診断・定期健診・予防接種・がん検診など）</option>
+                <option value="no">いいえ（セルフメディケーション税制は使えない）</option>
+              </select>
+              <p class="hint">セルフメディケーション税制の要件。申告する本人が1つでも行っていれば対象です。</p>
+            </div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">初期値に戻す</button>
+          </div>
+        </form>
+        <div class="note" style="margin-bottom:0">
+          <p><strong>計算の前提</strong>：給与収入のみ・社会保険料は年収の15%で概算・その他の控除は入力額のみ。所得税は令和8年分の税率（5〜45%の速算）と基礎控除（合計所得489万円以下104万円、655万円以下67万円、2,350万円以下62万円）、給与所得控除の最低額74万円を反映し、復興特別所得税2.1%を掛けています。住民税は所得割10%・基礎控除43万円で計算しています（調整控除・均等割は含みません）。医療費控除額は最高200万円、セルフメディケーション税制は最高88,000円です。</p>
+        </div>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label" id="headlineLabel">戻る税金の目安（所得税＋住民税）</p>
+          <p class="value" id="refund">&mdash;</p>
+          <p class="sub" id="refundSub">&mdash;</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">医療費控除額</p><p class="v" id="deduction">&mdash;</p><p class="n" id="deductionNote"></p></div>
+          <div class="kpi"><p class="k">所得税の軽減（×1.021）</p><p class="v" id="incomeSaving">&mdash;</p><p class="n" id="incomeNote"></p></div>
+          <div class="kpi"><p class="k">住民税の軽減（10%）</p><p class="v" id="residentSaving">&mdash;</p><p class="n" id="residentNote"></p></div>
+          <div class="kpi"><p class="k">セルフメディケーション税制</p><p class="v" id="selfSaving">—</p><p class="n" id="selfNote"></p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </section>
+
+    <h2>医療費控除の計算内訳</h2>
+    <p>「支払った医療費 → 補てんを引く → 10万円（総所得200万円未満は5%）を引く → 最高200万円」の順に計算し、その控除額だけ課税所得が下がることで減る所得税と住民税を足します。</p>
+    <div class="table-wrap">
+      <table id="breakdownTable">
+        <caption id="breakdownCaption">医療費控除額と還付・軽減額の内訳。</caption>
+        <thead>
+          <tr><th scope="col">項目</th><th scope="col" class="num">金額</th></tr>
+        </thead>
+        <tbody id="breakdownBody"></tbody>
+      </table>
+      <p class="note"><span>読み方：</span>年収600万円・医療費15万円・補てん0円なら、足切り10万円を引いた<strong>5万円</strong>が医療費控除額です。所得税は課税所得242万円（税率10%）から237万円に下がって5,000円、これに復興特別所得税を足した5,105円と、住民税10%の5,000円を合わせて<strong>約10,105円</strong>が戻る計算になります（動画「医療費15万円で税金1万円戻る」と同じ水準です）。</p>
+    </div>
+
+    <h2>年収別・医療費別の還付金早見表</h2>
+    <p>給与収入のみ・社会保険料は年収の15%・その他の控除なしで、医療費だけを変えたときの戻る税金の目安（所得税×1.021＋住民税10%）です。医療費が10万円以下の列は0円になります。</p>
+    <div class="table-wrap">
+      <table id="incomeTable">
+        <caption id="incomeCaption">年収別・医療費別の還付金の目安（令和8年分・補てん0円）。</caption>
+        <thead>
+          <tr><th scope="col">年収</th><th scope="col" class="num">給与所得</th><th scope="col" class="num">課税所得</th><th scope="col" class="num">所得税率</th><th scope="col" class="num">医療費15万円</th><th scope="col" class="num">医療費20万円</th><th scope="col" class="num">医療費30万円</th></tr>
+        </thead>
+        <tbody id="incomeBody"></tbody>
+      </table>
+    </div>
+
+    <h2>医療費控除 vs セルフメディケーション税制</h2>
+    <p>どちらも所得控除ですが、<strong>同じ年はどちらか一方しか使えません</strong>（選択適用）。医療費控除は医療費全体、セルフメディケーション税制は対象の市販薬だけを見るので、どちらが得かは金額次第です。</p>
+    <div class="table-wrap">
+      <table>
+        <caption>医療費控除とセルフメディケーション税制の比較</caption>
+        <thead><tr><th scope="col">項目</th><th scope="col">医療費控除</th><th scope="col">セルフメディケーション税制（特例）</th></tr></thead>
+        <tbody>
+          <tr><td>対象</td><td>支払った医療費の合計（診察・入院・処方薬・歯科・分娩など）</td><td>特定一般用医薬品等（スイッチOTC医薬品など）の購入費</td></tr>
+          <tr><td>足切り額</td><td>10万円（総所得金額等が200万円未満ならその5%）</td><td>12,000円</td></tr>
+          <tr><td>控除上限</td><td>200万円</td><td>88,000円</td></tr>
+          <tr><td>条件</td><td>特になし（明細書の添付が必要）</td><td>健康診断・予防接種・定期健診・がん検診などの「一定の取組」を本人が行っていること</td></tr>
+          <tr><td>併用</td><td colspan="2">選択適用 — 同じ年に両方は使えない（修正申告・更正の請求での変更も不可）</td></tr>
+          <tr><td>申告</td><td colspan="2">確定申告書に「医療費控除の明細書」または「セルフメディケーション税制の明細書」を添付。領収書は自宅で5年保存</td></tr>
+        </tbody>
+      </table>
+      <p class="note"><span>実務の目安：</span>医療費が10万円を超えるなら医療費控除、医療費は10万円未満でも対象の市販薬が年間12,000円を超えるならセルフメディケーション税制を検討します。上のシミュレーターに「対象医薬品の購入費」を入れると、どちらの還付が大きいかを自動で表示します。</p>
+    </div>
+
+    <h2>医療費控除の対象になるもの・ならないもの</h2>
+    <p>国税庁 No.1120 と確定申告特集（令和8年分）による代表例です。迷うものは領収書と明細書を残しておき、税務署または税理士に確認してください。</p>
+    <div class="table-wrap">
+      <table>
+        <caption>医療費控除の対象になる医療費・ならない費用</caption>
+        <thead><tr><th scope="col">対象になるもの</th><th scope="col">対象にならないもの</th></tr></thead>
+        <tbody>
+          <tr><td>医師の診察・治療・入院の費用、処方薬、歯科治療（入れ歯・矯正の一部）</td><td>健康診断・人間ドック（一定の条件を除く）、予防接種（インフルエンザなど）</td></tr>
+          <tr><td>出産（分娩費・入院費）、不妊治療・人工授精の一部</td><td>美容整形、容姿を整えるための治療</td></tr>
+          <tr><td>通院の電車・バスなどの公共交通機関の運賃（本人・付添人）</td><td>通院のタクシー代・自家用車のガソリン代・駐車場代</td></tr>
+          <tr><td>治療目的のマッサージ・鍼灸・柔道整復（医師の同意があるもの）</td><td>差額ベッド代（室料差額）、個室料の一部</td></tr>
+          <tr><td>医師の処方に基づく保険外診療・医薬品の一部、寝たきりのおむつ代（条件あり）</td><td>お見舞い品、健康食品・サプリメント、治療目的でないビタミン剤</td></tr>
+          <tr><td>セルフメディケーション税制の対象医薬品（通常の医療費控除としても対象）</td><td>親族以外の人（友人・会社の同僚など）の医療費</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose">
+      <h2>結果の読み方</h2>
+      <h3>1. 医療費控除は「税金が戻る」制度 — 控除額の全額が戻るわけではない</h3>
+      <p>医療費控除は所得控除なので、控除額そのものが戻るのではなく、<strong>控除額 × あなたの税率</strong>だけ所得税と住民税が軽くなります。所得税率10%の人なら、控除額1万円あたり <strong>10%×1.021＋住民税10%＝20.21%</strong>（約2,021円）が戻る計算です。税率が20%なら30.42%、5%なら15.1%です。医療費15万円・年収600万円の例では控除額5万円 × 20.21% ≒ 10,105円になります。</p>
+      <div class="formula">
+        医療費控除額 = 支払った医療費 − 保険金などで補てんされる金額 − min(10万円, 総所得金額等 × 5%)<br>
+        上限 200万円 ／ 総所得金額等が200万円未満なら足切りは総所得の5%<br>
+        戻る税金 = 所得税の軽減額 × 1.021（復興特別所得税）＋ 住民税の軽減額（10%）
+      </div>
+      <h3>2. 足切りは「10万円」か「総所得の5%」の小さい方</h3>
+      <p>足切り額は原則10万円ですが、その年の総所得金額等が200万円未満の人は<strong>総所得金額等の5%</strong>になります。年収300万円（給与所得202万円）なら10万円、年収220万円（給与所得146万円）なら7.3万円が足切りです。給与所得控除は令和8年分から最低74万円に上がっているので、年収が低い人ほど足切りが下がり、医療費控除を使いやすくなっています。</p>
+      <h3>3. セルフメディケーション税制は「市販薬中心」なら有利</h3>
+      <p>医療費が10万円に届かない年でも、スイッチOTC医薬品などの対象医薬品の購入費が年間12,000円を超えれば、超えた部分（上限88,000円）を所得から控除できます。ただし健康診断・予防接種・定期健康診断・がん検診などの「一定の取組」を本人が行っていることが条件で、通常の医療費控除とは選択適用です。対象医薬品かどうかはレシートの表示で確認できます。</p>
+      <h3>4. 補てんは「目的となった医療費」からだけ引く</h3>
+      <p>入院給付金や高額療養費は、その給付の目的となった医療費の額まで差し引きます。入院給付金が入院費を上回っても、超過分を外来の医療費から引く必要はありません。高額療養費の支給額は、窓口で支払った医療費から自己負担限度額を引いた額が目安です。生命保険の入院給付金と高額療養費の両方を受け取った場合は、それぞれの目的の医療費の範囲で差し引きます。</p>
+      <h3>5. 申告は翌年2月16日〜3月15日、住民税にも効く</h3>
+      <p>会社員は年末調整では医療費控除を受けられないため、確定申告（2027年2月16日〜3月15日）が必要です。医療費控除の明細書を添付し、領収書は5年間保管します。確定申告で医療費控除を申告すると、所得税の還付に加えて翌年度の住民税の所得割も軽くなります。還付申告だけなら翌年1月1日から申告でき、5年遡って申告できます。</p>
+      <p class="source-note">出典：国税庁タックスアンサー No.1120「医療費を支払ったとき（医療費控除）」、No.1129「特定一般用医薬品等購入費を支払ったとき（医療費控除の特例：セルフメディケーション税制）」、国税庁「令和8年分 確定申告特集（医療費控除／セルフメディケーション税制）」、令和8年度税制改正（所得税の基礎控除104万円・給与所得控除の最低額74万円）、厚生労働省「セルフメディケーション推進のための医療費控除の特例措置の拡充」（令和9年分以降）。数字は2026年12月23日確認時点です。</p>
+    </div>
+
+    <h2>医療費控除 2026 のよくある質問</h2>
+    <div class="faq">
+      <details>
+        <summary>医療費控除はいくら戻りますか？計算式を教えてください。</summary>
+        <p>医療費控除額は「実際に支払った医療費 − 保険金などで補てんされる金額 − min(10万円, 総所得金額等の5%)」で、最高200万円です。戻る税金は、この控除額だけ課税所得が下がることで減る所得税（×1.021の復興特別所得税込み）と住民税10%の合計です。年収600万円（給与所得436万円）・医療費15万円・補てん0円なら、足切り10万円を引いた5万円が控除額となり、所得税5,000円×1.021＋住民税5,000円＝約10,105円が戻る計算です。</p>
+      </details>
+      <details>
+        <summary>医療費控除の「10万円の壁」と上限200万円はどう決まりますか？</summary>
+        <p>足切り額は原則10万円です。ただしその年の総所得金額等が200万円未満の人は、10万円ではなく総所得金額等の5%になります（例：総所得150万円なら7万5,000円）。医療費控除額の上限は200万円で、200万円を超える医療費は控除できません。総所得金額等には給与所得控除後の給与所得のほか、事業所得・雑所得・配当所得などを合計します。</p>
+      </details>
+      <details>
+        <summary>セルフメディケーション税制と医療費控除はどちらが得ですか？</summary>
+        <p>セルフメディケーション税制は、健康診断・予防接種・定期健康診断などの「一定の取組」を行っている人が、特定一般用医薬品等（スイッチOTC医薬品など）を購入した場合に、購入費の合計から12,000円を引いた額を控除します。上限は88,000円です。通常の医療費控除とは選択適用で、両方同時には使えません。医療費が10万円を超えるなら医療費控除、市販薬の購入が中心で医療費が10万円に届かないならセルフメディケーション税制が有利になることが多いです。上のシミュレーターで両方の還付額を比べられます。</p>
+      </details>
+      <details>
+        <summary>医療費控除の対象になる医療費はどんなものですか？</summary>
+        <p>治療や療養に必要な医師の診察・入院・処方薬・歯科治療・出産（分娩費）・通院の電車やバスなどの公共交通機関の運賃・治療目的のマッサージ・保険外診療の一部などは対象です。一方、健康診断・人間ドック（一定の条件を除く）・予防接種・美容整形・差額ベッド代（室料差額）・通院のタクシー代や自家用車のガソリン代・お見舞い品・健康食品やビタミン剤（治療目的でないもの）は対象になりません。</p>
+      </details>
+      <details>
+        <summary>保険金や高額療養費を受け取った場合はどうなりますか？</summary>
+        <p>生命保険の入院給付金・保険金、健康保険から支給される高額療養費・家族療養費・出産育児一時金などは「保険金などで補てんされる金額」として、支払った医療費から差し引きます。差し引くのはその給付の目的となった医療費の金額までで、引ききれない金額は他の医療費からは差し引けません。高額療養費の支給額は、窓口で支払った医療費の合計から、高額療養費の自己負担限度額を引いた額が目安です（例：医療費100万円・自己負担限度額8万円なら補てん92万円）。</p>
+      </details>
+      <details>
+        <summary>共働きや家族の医療費は合算できますか？</summary>
+        <p>自分と生計を一にする配偶者やその他の親族（子供・父母など）のために支払った医療費は、合算して医療費控除の対象にできます。共働きで夫婦それぞれに所得がある場合は、所得の高い方がまとめて申告するのが一般的ですが、どちらが申告しても構いません。同じ医療費を二人の確定申告で二重に控除することはできないので、一度だけ使いましょう。</p>
+      </details>
+      <details>
+        <summary>医療費控除の申告はいつ、どうやってしますか？</summary>
+        <p>2026年（令和8年分）の医療費控除は、2027年2月16日から3月15日の確定申告の期間に申告します（会社員は年末調整では受けられないため確定申告が必要）。医療費控除の明細書を確定申告書に添付し、医療費の領収書は自宅で5年間保管します。還付申告だけなら申告期間を待たずに翌年1月1日からでき、5年遡って申告できます。確定申告で医療費控除を申告すれば、所得税だけでなく翌年度の住民税も軽くなります。</p>
+      </details>
+      <details>
+        <summary>2026年（令和8年分）の税制で押さえるべき点はありますか？</summary>
+        <p>令和8年度税制改正で、所得税の基礎控除は合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円）、給与所得控除の最低額は74万円に上がり、この計算機は2026年分の値を反映しています。医療費控除の計算式（10万円・総所得200万円未満は5%、上限200万円）は令和8年分でも変わりません。セルフメディケーション税制は令和9年分から、スイッチOTC医薬品の適用期限がなくなり、それ以外の対象医薬品は令和13年12月31日までとなる予定です。所得が上がって税率が変わる年は、医療費控除の還付額も変わります。</p>
+      </details>
+    </div>
+
+    <aside class="ad-slot" data-ad-slot="bottom" aria-label="広告">広告</aside>
+
+    <section class="card" aria-labelledby="related">
+      <h3 id="related" style="margin-top:0">あわせて使う</h3>
+      <p><a href="https://youtube.com/shorts/Dk00zhO_ZjQ" rel="noopener">ショート動画：医療費控除 2026（医療費15万円で税金1万円戻る・10万円の壁とセルフメディケーション税制）</a> — 30秒で制度をまとめました。</p>
+      <p><a href="/jp/tools/furusato-tax/">ふるさと納税 控除上限額シミュレーター</a> — 医療費控除も「その他の所得控除」に入れると控除上限額が変わります。</p>
+      <p><a href="/jp/tools/ideco-2026/">iDeCo 2026 掛金上限・節税シミュレーター</a> — 掛金の所得控除と年間の節税額を計算。</p>
+      <p><a href="/jp/tools/nisa-2026/">新NISA 積立・非課税メリット計算機（2026）</a> — 年360万円・生涯1,800万円の非課税枠で税金がいくら0円になるか計算。</p>
+      <p><a href="/jp/">計算機一覧へ</a> · <a href="/jp/about.html">このサイトについて</a></p>
+    </section>
+  </div>
+</main>
+
+<noscript><p style="max-width:1100px;margin:18px auto;padding:12px 18px;border:1px solid #d7dce5;border-radius:10px;font-size:0.9rem">この計算機を使うにはJavaScriptが必要です。ブラウザでJavaScriptを有効にすると、入力に合わせて自動で計算します。</p></noscript>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="サイト情報">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/about.html">このサイトについて</a>
+      <a href="/jp/privacy.html">プライバシーポリシー</a>
+      <a href="/jp/terms.html">利用規約</a>
+      <a href="mailto:deathyo3@gmail.com">お問い合わせ</a>
+      <a href="https://neminiss.github.io/en/" hreflang="en" lang="en">English</a>
+      <a href="https://neminiss.github.io/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <p class="disclaimer">数字は、国税庁タックスアンサー No.1120・No.1129、国税庁「令和8年分 確定申告特集」、令和8年度税制改正（所得税の基礎控除104万円・給与所得控除の最低額74万円）をもとにした目安です。個別の税務相談ではなく、実際の還付額・控除額は医療費の内容や所得状況によって変わります。申告の前に税務署または税理士にご確認ください。</p>
+    <p>&copy; 2026 マネー節税ハブ. 計算はブラウザ内で実行されます。</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var RULES = {
+    salaryDeductionMin: 740000,     /* 令和8年分 給与所得控除の最低額 */
+    socialRate: 0.15,               /* 社会保険料の概算 */
+    residentRate: 0.10,             /* 住民税所得割 */
+    residentBase: 430000,           /* 住民税の基礎控除 */
+    fukko: 1.021,                   /* 復興特別所得税 2.1% */
+    medicalThreshold: 100000,       /* 原則の足切り額 10万円 */
+    medicalThresholdIncomeRate: 0.05, /* 総所得200万円未満は5% */
+    medicalCap: 2000000,            /* 医療費控除の上限 200万円 */
+    selfMedThreshold: 12000,        /* セルフメディケーション税制の足切り 12,000円 */
+    selfMedCap: 88000               /* セルフメディケーション税制の上限 88,000円 */
+  };
+
+  var INCOME_TAX_BRACKETS = [
+    [1950000, 0.05],
+    [3300000, 0.10],
+    [6950000, 0.20],
+    [9000000, 0.23],
+    [18000000, 0.33],
+    [40000000, 0.40],
+    [Infinity, 0.45]
+  ];
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function yen(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var neg = n < 0;
+    var s = Math.round(Math.abs(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-" : "") + "¥" + s;
+  }
+  function yenShort(n) {
+    if (!isFinite(n)) return "—";
+    var abs = Math.abs(n);
+    if (abs >= 100000000) return (n / 100000000).toFixed(2) + "億円";
+    if (abs >= 10000) return Math.round(n / 10000).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "万円";
+    return yen(n);
+  }
+  function num(v) { v = parseFloat(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function floor1000(v) { return Math.floor(v / 1000) * 1000; }
+  function pct(rate, d) { return (rate * 100).toFixed(d === undefined ? 1 : d) + "%"; }
+
+  /* 給与所得（令和8年分）。給与所得控除の最低額は74万円 */
+  function salaryIncome(salary) {
+    if (!(salary > 0)) return 0;
+    if (salary < 741000) return 0;
+    if (salary < 2200000) return Math.max(0, salary - 740000);
+    if (salary <= 3600000) return salary - (salary * 0.30 + 80000);
+    if (salary <= 6600000) return salary - (salary * 0.20 + 440000);
+    if (salary <= 8500000) return salary - (salary * 0.10 + 1100000);
+    return salary - 1950000;
+  }
+
+  /* 所得税の基礎控除（令和8年分） */
+  function incomeBaseDeduction(totalIncome) {
+    if (totalIncome <= 4890000) return 1040000;
+    if (totalIncome <= 6550000) return 670000;
+    if (totalIncome <= 23500000) return 620000;
+    if (totalIncome <= 24000000) return 480000;
+    if (totalIncome <= 24500000) return 320000;
+    if (totalIncome <= 25000000) return 160000;
+    return 0;
+  }
+
+  function bracketFor(taxable) {
+    for (var i = 0; i < INCOME_TAX_BRACKETS.length; i++) {
+      if (taxable < INCOME_TAX_BRACKETS[i][0]) return INCOME_TAX_BRACKETS[i][1];
+    }
+    return 0.45;
+  }
+  function incomeTax(taxable) {
+    if (!(taxable > 0)) return 0;
+    var tax = 0, lower = 0;
+    for (var i = 0; i < INCOME_TAX_BRACKETS.length; i++) {
+      var cap = INCOME_TAX_BRACKETS[i][0], rate = INCOME_TAX_BRACKETS[i][1];
+      var slice = Math.min(taxable, cap) - lower;
+      if (slice > 0) tax += slice * rate;
+      lower = cap;
+      if (taxable < cap) break;
+    }
+    return Math.floor(tax + 1e-4);
+  }
+
+  function readParams() {
+    return {
+      salary: Math.max(0, num($("salary").value)),
+      medical: Math.max(0, num($("medical").value)),
+      comp: Math.max(0, num($("comp").value)),
+      other: Math.max(0, num($("other").value)),
+      otc: Math.max(0, num($("otc").value)),
+      checkup: $("checkup").value !== "no"
+    };
+  }
+
+  function compute(p) {
+    var salary = p.salary;
+    var income = salaryIncome(salary);
+    var social = salary * RULES.socialRate;
+
+    /* 所得税の課税所得（控除前） */
+    var baseInc = incomeBaseDeduction(income);
+    var taxableBefore = Math.max(0, floor1000(income - social - baseInc - p.other));
+
+    /* 住民税の課税所得（控除前） */
+    var residentBefore = Math.max(0, floor1000(income - social - RULES.residentBase - p.other));
+
+    /* 医療費控除 */
+    var threshold = Math.min(RULES.medicalThreshold, income * RULES.medicalThresholdIncomeRate);
+    var afterComp = Math.max(0, p.medical - p.comp);
+    var rawDeduction = Math.max(0, afterComp - threshold);
+    var deduction = Math.min(RULES.medicalCap, rawDeduction);
+    var capped = rawDeduction > RULES.medicalCap;
+
+    var taxableAfter = Math.max(0, taxableBefore - deduction);
+    var incomeTaxBefore = incomeTax(taxableBefore);
+    var incomeTaxAfter = incomeTax(taxableAfter);
+    var incomeSavingBase = Math.max(0, incomeTaxBefore - incomeTaxAfter);
+    var incomeSaving = Math.floor(incomeSavingBase * RULES.fukko + 1e-4);
+
+    var residentBaseTax = residentBefore * RULES.residentRate;
+    var residentAfter = Math.max(0, residentBefore - deduction);
+    var residentTaxAfter = residentAfter * RULES.residentRate;
+    var residentSaving = Math.floor(residentBaseTax - residentTaxAfter + 1e-4);
+
+    var totalSaving = incomeSaving + residentSaving;
+    var rateNow = bracketFor(taxableBefore);
+
+    /* セルフメディケーション税制 */
+    var selfDeduction = 0, selfSaving = 0, selfIncomeSaving = 0, selfResidentSaving = 0, selfTaxableAfter = taxableBefore;
+    if (p.checkup && p.otc > RULES.selfMedThreshold) {
+      selfDeduction = Math.min(RULES.selfMedCap, p.otc - RULES.selfMedThreshold);
+      selfTaxableAfter = Math.max(0, taxableBefore - selfDeduction);
+      selfIncomeSaving = Math.floor(Math.max(0, incomeTaxBefore - incomeTax(selfTaxableAfter)) * RULES.fukko + 1e-4);
+      var selfResAfter = Math.max(0, residentBefore - selfDeduction);
+      selfResidentSaving = Math.floor(residentBaseTax - selfResAfter * RULES.residentRate + 1e-4);
+      selfSaving = selfIncomeSaving + selfResidentSaving;
+    }
+
+    return {
+      income: income,
+      social: social,
+      baseInc: baseInc,
+      taxableBefore: taxableBefore,
+      taxableAfter: taxableAfter,
+      residentBefore: residentBefore,
+      residentAfter: residentAfter,
+      threshold: threshold,
+      afterComp: afterComp,
+      rawDeduction: rawDeduction,
+      deduction: deduction,
+      capped: capped,
+      incomeTaxBefore: incomeTaxBefore,
+      incomeTaxAfter: incomeTaxAfter,
+      incomeSavingBase: incomeSavingBase,
+      incomeSaving: incomeSaving,
+      residentSaving: residentSaving,
+      totalSaving: totalSaving,
+      rateNow: rateNow,
+      selfDeduction: selfDeduction,
+      selfIncomeSaving: selfIncomeSaving,
+      selfResidentSaving: selfResidentSaving,
+      selfSaving: selfSaving,
+      selfAvailable: p.checkup && p.otc > RULES.selfMedThreshold,
+      selfBetter: selfSaving > totalSaving
+    };
+  }
+
+  function rowof(label, val, cls) {
+    return '<div class="brow' + (cls ? " " + cls : "") + '"><span class="k">' + label + '</span><span class="v">' + val + "</span></div>";
+  }
+
+  function render() {
+    var p = readParams();
+    var r = compute(p);
+
+    $("headlineLabel").textContent = "戻る税金の目安（所得税＋住民税） — 医療費控除";
+    $("refund").textContent = yen(r.totalSaving);
+    $("refundSub").textContent = "医療費控除額 " + yen(r.deduction) + " × （所得税 " + pct(r.rateNow, 0) + "×1.021 ＋ 住民税 10%）の目安" +
+      (r.capped ? " · 上限200万円を適用" : "");
+
+    $("deduction").textContent = yen(r.deduction);
+    $("deductionNote").textContent = "支払った医療費 " + yen(p.medical) + " − 補てん " + yen(p.comp) + " − 足切り " + yen(r.threshold) +
+      (r.deduction <= 0 ? " → 10万円の壁を超えていません" : "");
+
+    $("incomeSaving").textContent = yen(r.incomeSaving);
+    $("incomeNote").textContent = "所得税 " + yen(r.incomeSavingBase) + " × 1.021（税率 " + pct(r.rateNow, 0) + "・課税所得 " + yenShort(r.taxableBefore) + "）";
+
+    $("residentSaving").textContent = yen(r.residentSaving);
+    $("residentNote").textContent = "住民税の課税所得 " + yenShort(r.residentBefore) + " → " + yenShort(r.residentAfter) + " × 10%";
+
+    if (r.selfAvailable) {
+      $("selfSaving").textContent = yen(r.selfSaving);
+      $("selfNote").textContent = "セルフメディケーション税制（控除 " + yen(r.selfDeduction) + "）— " + (r.selfBetter ? "医療費控除より " + yen(r.selfSaving - r.totalSaving) + " 多く戻る" : "医療費控除の方が " + yen(r.totalSaving - r.selfSaving) + " 多い");
+    } else {
+      $("selfSaving").textContent = "—";
+      $("selfNote").textContent = p.checkup ? "対象医薬品の購入費が12,000円を超えると計算します" : "「一定の取組」がないため対象外";
+    }
+
+    /* breakdown bars */
+    var html = "";
+    html += rowof("支払った医療費", yen(p.medical));
+    html += rowof("保険金などで補てんされる金額", "−" + yen(p.comp));
+    html += rowof("足切り額 min(10万円, 総所得 × 5%)", "−" + yen(r.threshold));
+    html += rowof("医療費控除額" + (r.capped ? "（上限200万円）" : ""), yen(r.deduction), "total");
+    html += rowof("所得税の課税所得（控除前）", yen(r.taxableBefore));
+    html += rowof("所得税の課税所得（控除後）", yen(r.taxableAfter));
+    html += rowof("所得税の軽減（×1.021）", yen(r.incomeSaving));
+    html += rowof("住民税の軽減（10%）", yen(r.residentSaving));
+    html += rowof("戻る税金の合計", yen(r.totalSaving), "total");
+    if (r.selfAvailable) {
+      html += rowof("参考：セルフメディケーション税制の控除額", yen(r.selfDeduction));
+      html += rowof("参考：セルフメディケーション税制の軽減", yen(r.selfSaving));
+    }
+    $("breakdown").innerHTML = html;
+
+    /* verdict */
+    var v = $("verdict");
+    var vcls = "good";
+    var vt = [];
+    if (r.deduction > 0) {
+      vt.push("<strong>" + yen(r.totalSaving) + " が戻る目安</strong>です。医療費 " + yen(p.medical) + " から補てん " + yen(r.incomeSaving) + "×1.021と住民税 " + yen(r.residentSaving) + " を合わせた額で、医療費控除額は " + yen(r.deduction) + "（足切り " + yen(r.threshold) + "）です。");
+      vt[0] = "<strong>" + yen(r.totalSaving) + " が戻る目安</strong>です。医療費 " + yen(p.medical) + " から補てん " + yen(p.comp) + " と足切り " + yen(r.threshold) + " を引いた " + yen(r.deduction) + " が医療費控除額で、所得税 " + yen(r.incomeSaving) + "（×1.021込み）と住民税 " + yen(r.residentSaving) + " の合計です。";
+    } else {
+      vcls = "warn";
+      vt.push("<strong>医療費控除は使えない水準です。</strong>支払った医療費 " + yen(p.medical) + " から補てん " + yen(p.comp) + " を引いた額が足切り " + yen(r.threshold) + " を超えていません。医療費がもう少し増えるか、対象の市販薬が12,000円を超えるならセルフメディケーション税制を検討してください。");
+    }
+    if (r.selfAvailable) {
+      if (r.selfBetter) {
+        vcls = "warn";
+        vt.push("セルフメディケーション税制の方が " + yen(r.selfSaving - r.totalSaving) + " 多く戻ります（控除額 " + yen(r.selfDeduction) + "）。同じ年に両方は使えないので、セルフメディケーション税制を選んでください。");
+      } else {
+        vt.push("セルフメディケーション税制なら " + yen(r.selfSaving) + " の軽減にとどまり、医療費控除の方が " + yen(r.totalSaving - r.selfSaving) + " 多くなります。");
+      }
+    }
+    if (!p.checkup && p.otc > RULES.selfMedThreshold) {
+      vt.push("対象医薬品の購入費が " + yen(p.otc) + " ありますが、健康診断・予防接種などの「一定の取組」がないためセルフメディケーション税制は使えません。");
+    }
+    vt.push("確定申告（2027年2月16日〜3月15日）に「医療費控除の明細書」を添付し、領収書は5年保存してください。");
+    v.className = "verdict " + vcls;
+    v.innerHTML = vt.join("");
+
+    /* breakdown table */
+    var bbody = "";
+    function trow(label, val, cls) {
+      return '<tr' + (cls ? ' class="' + cls + '"' : '') + '><th scope="row">' + label + '</th><td class="num">' + val + "</td></tr>";
+    }
+    bbody += trow("① 支払った医療費の合計", yen(p.medical));
+    bbody += trow("② 保険金などで補てんされる金額", "−" + yen(p.comp));
+    bbody += trow("③ 補てん後の医療費（①−②）", yen(r.afterComp));
+    bbody += trow("④ 足切り額 min(10万円, 総所得金額等 " + yen(r.income) + " × 5%)", "−" + yen(r.threshold));
+    bbody += trow("⑤ 医療費控除額（③−④、最高200万円）", "<strong>" + yen(r.deduction) + "</strong>", "is-selected");
+    bbody += trow("⑥ 所得税の課税所得（控除前）", yen(r.taxableBefore));
+    bbody += trow("⑦ 所得税の課税所得（控除後）", yen(r.taxableAfter));
+    bbody += trow("⑧ 適用される所得税率", pct(r.rateNow, 0));
+    bbody += trow("⑨ 所得税の軽減額 × 1.021（復興特別所得税）", yen(r.incomeSaving));
+    bbody += trow("⑩ 住民税の軽減額（課税所得 " + yenShort(r.residentBefore) + " → " + yenShort(r.residentAfter) + " × 10%）", yen(r.residentSaving));
+    bbody += trow("⑪ 戻る税金の合計（⑨＋⑩）", "<strong>" + yen(r.totalSaving) + "</strong>", "is-selected");
+    if (r.selfAvailable) {
+      bbody += trow("参考：セルフメディケーション税制の控除額（対象医薬品 " + yen(p.otc) + " − 12,000円、上限88,000円）", yen(r.selfDeduction));
+      bbody += trow("参考：セルフメディケーション税制の軽減額（所得税×1.021＋住民税10%）", yen(r.selfSaving));
+    }
+    $("breakdownBody").innerHTML = bbody;
+    $("breakdownCaption").textContent = "医療費控除額と還付・軽減額の内訳 — 年収 " + yen(p.salary) + " · 医療費 " + yen(p.medical) + " · 補てん " + yen(p.comp);
+
+    /* income table */
+    var salaries = [3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 10000000, 12000000];
+    var ibody = "";
+    salaries.forEach(function (s) {
+      var base = compute({ salary: s, medical: 0, comp: 0, other: 0, otc: 0, checkup: false });
+      var cols = [150000, 200000, 300000].map(function (m) {
+        var q = compute({ salary: s, medical: m, comp: 0, other: 0, otc: 0, checkup: false });
+        return '<td class="num">' + (q.totalSaving > 0 ? yen(q.totalSaving) : "—") + "</td>";
+      }).join("");
+      var isSel = Math.abs(s - p.salary) < 1;
+      ibody += "<tr" + (isSel ? ' class="is-selected"' : "") + "><td>年収 " + yenShort(s) + (isSel ? "（入力値）" : "") + "</td>" +
+        '<td class="num">' + yenShort(base.income) + "</td>" +
+        '<td class="num">' + yenShort(base.taxableBefore) + "</td>" +
+        '<td class="num">' + pct(base.rateNow, 0) + "</td>" + cols + "</tr>";
+    });
+    $("incomeBody").innerHTML = ibody;
+    $("incomeCaption").textContent = "年収別・医療費別の還付金の目安（令和8年分・給与収入のみ・社会保険料15%・その他の控除なし・補てん0円）";
+  }
+
+  window.MEDICAL = {
+    RULES: RULES,
+    BRACKETS: INCOME_TAX_BRACKETS,
+    salaryIncome: salaryIncome,
+    incomeBaseDeduction: incomeBaseDeduction,
+    incomeTax: incomeTax,
+    compute: compute,
+    readParams: readParams,
+    render: render
+  };
+
+  var form = $("calcForm");
+  if (form) {
+    form.addEventListener("input", render);
+    form.addEventListener("change", render);
+  }
+  var resetBtn = $("resetBtn");
+  if (resetBtn) resetBtn.addEventListener("click", function () { setTimeout(render, 0); });
+
+  render();
+})();
+</script>
+</body>
+</html>

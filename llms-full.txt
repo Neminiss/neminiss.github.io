@@ -1,12 +1,12 @@
 # 절세·금융 계산기 허브 (neminiss.github.io) — 전체 문서 (llms-full)
 
-> 2026·2027년 한국 세법·금융 기준으로 2027년 양도소득세(조정대상지역 다주택 중과 한시 완화·10년 거주 1주택 양도소득 기본공제 2,500만원·2028년 장기거주 소득공제 개편), 실업급여(구직급여) 수령액·소정급여일수, 12월 주택용 전기요금 누진제·슈퍼유저 요금, 퇴직금·퇴직소득세, 전세보증금 반환 지연이자·소송비용, 자동차세 2기분·연납, 상속세 공제와 세율, 국가건강검진 대상·검진비, 프리랜서 3.3% vs 사업자 종합소득세, 연말정산 환급액, 부동산 중개수수료·취득세, 증여세, 주담대·전세 대환 손익과 스트레스 DSR, 실손보험 4·5세대 전환, 연봉 실수령액, 전세 vs 월세, 국민연금, 자동차보험 마일리지, 월배당 ETF 세후 수익과 건강보험 피부양자 판정, RIA·ISA 절세를 가입·설치 없이 무료로 계산하는 웹 도구 모음입니다. 모든 계산은 방문자의 브라우저에서만 실행되며 입력값이 서버로 전송·저장되지 않습니다. 결과는 참고용 추정값이고 세무·법률·투자 자문이 아닙니다.
+> 2026·2027년 한국 세법·금융 기준으로 주택 매수 vs 전세·월세 순자산·손익분기(취득세·중개수수료·주담대 이자·보유세·월세 세액공제·기회비용), 2027년 양도소득세(조정대상지역 다주택 중과 한시 완화·10년 거주 1주택 양도소득 기본공제 2,500만원·2028년 장기거주 소득공제 개편), 실업급여(구직급여) 수령액·소정급여일수, 12월 주택용 전기요금 누진제·슈퍼유저 요금, 퇴직금·퇴직소득세, 전세보증금 반환 지연이자·소송비용, 자동차세 2기분·연납, 상속세 공제와 세율, 국가건강검진 대상·검진비, 프리랜서 3.3% vs 사업자 종합소득세, 연말정산 환급액, 부동산 중개수수료·취득세, 증여세, 주담대·전세 대환 손익과 스트레스 DSR, 실손보험 4·5세대 전환, 연봉 실수령액, 전세 vs 월세, 국민연금, 자동차보험 마일리지, 월배당 ETF 세후 수익과 건강보험 피부양자 판정, RIA·ISA 절세를 가입·설치 없이 무료로 계산하는 웹 도구 모음입니다. 모든 계산은 방문자의 브라우저에서만 실행되며 입력값이 서버로 전송·저장되지 않습니다. 결과는 참고용 추정값이고 세무·법률·투자 자문이 아닙니다.
 
-이 문서는 사이트가 제공하는 모든 계산기의 목적, 입력 항목, 자주 묻는 질문과 답을 담은 전체 텍스트 버전입니다. 한국어 웹 버전은 https://neminiss.github.io/jeolse-etf-hub/, English tools는 https://neminiss.github.io/en/, 日本語ツールは https://neminiss.github.io/jp/ 에 있습니다. 최종 갱신은 2026-12-22입니다.
+이 문서는 사이트가 제공하는 모든 계산기의 목적, 입력 항목, 자주 묻는 질문과 답을 담은 전체 텍스트 버전입니다. 한국어 웹 버전은 https://neminiss.github.io/jeolse-etf-hub/, English tools는 https://neminiss.github.io/en/, 日本語ツールは https://neminiss.github.io/jp/ 에 있습니다. 최종 갱신은 2026-12-23입니다.
 
 ## 이 사이트에 대해
 
-- 운영: 절세ETF허브(개인 운영, 문의 deathyo3@gmail.com). 언어: 한국어 계산기 21종 + 허브 안 계산기 3종, English 11종, 日本語 3종.
+- 운영: 절세ETF허브(개인 운영, 문의 deathyo3@gmail.com). 언어: 한국어 계산기 22종 + 허브 안 계산기 3종, English 12종, 日本語 4종.
 - 비용: 전부 무료, 회원가입 없음. 계산은 100% 브라우저에서 실행되고 입력값은 서버로 보내지 않습니다.
 - 광고·제휴: Google AdSense. 링크프라이스(올크레딧·NICE지키미·한국정보인증), Shopify(Impact), ElevenLabs·Baremetrics 제휴 링크가 있는 페이지에는 대가성 문구를 표시합니다.
 - 갱신: 한국어·영문 계산기가 매일 추가되며, 이 문서와 llms.txt는 배포 때 함께 다시 생성됩니다.
@@ -17,41 +17,44 @@
 1. [RIA(국내시장복귀계좌) 양도세 절세 계산기](https://neminiss.github.io/jeolse-etf-hub/#calculators)
 2. [ISA vs 일반계좌 세후 수익률 비교기](https://neminiss.github.io/jeolse-etf-hub/#calculators)
 3. [배당·이자 금융소득 & 건보료 체크기](https://neminiss.github.io/jeolse-etf-hub/#calculators)
-4. [2027 양도소득세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/)
-5. [2026·2027 실업급여 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/unemployment-benefit/)
-6. [2026 전기요금 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/electricity-bill/)
-7. [2026 퇴직금 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/severance-pay/)
-8. [전세보증금 반환 지연이자·소송비용 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/lease-deposit-return/)
-9. [자동차세 2기분 계산기 2026](https://neminiss.github.io/jeolse-etf-hub/tools/car-tax/)
-10. [상속세 계산기 2026](https://neminiss.github.io/jeolse-etf-hub/tools/inheritance-tax/)
-11. [2026 국가건강검진 대상자 판정·항목·비용 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/health-checkup/)
-12. [프리랜서 3.3% vs 사업자 세금 비교 계산기 2026](https://neminiss.github.io/jeolse-etf-hub/tools/freelancer-tax/)
-13. [2026년 귀속 연말정산 환급액 미리보기](https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/)
-14. [대환대출 손익분기 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/)
-15. [실손보험 전환 손익 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/)
-16. [2026·2027 연봉 실수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/)
-17. [전세 vs 월세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/)
-18. [정책대출 자격·한도 판독기](https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/)
-19. [월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)](https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/)
-20. [대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)](https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/)
-21. [2026 부동산 중개수수료(복비)·취득세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/)
-22. [2026 증여세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/)
-23. [2026 국민연금 예상 수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/)
-24. [2026 자동차보험 갱신 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/)
-25. [Mortgage Payment Calculator 2026–2027](https://neminiss.github.io/en/tools/mortgage-payment/)
-26. [Capital Gains Tax Calculator 2026–2027](https://neminiss.github.io/en/tools/capital-gains-tax/)
-27. [Paycheck Calculator 2026–2027](https://neminiss.github.io/en/tools/paycheck-net/)
-28. [Dropshipping Profit Calculator 2026](https://neminiss.github.io/en/tools/dropshipping-profit/)
-29. [Print on Demand Profit Calculator 2026](https://neminiss.github.io/en/tools/pod-cost/)
-30. [Shopify vs WooCommerce Cost Calculator 2026](https://neminiss.github.io/en/tools/store-platform-cost/)
-31. [Payment Processing Fee Calculator 2026](https://neminiss.github.io/en/tools/payment-fees/)
-32. [AI API Token Cost Calculator](https://neminiss.github.io/en/tools/ai-token-cost/)
-33. [1099 & Freelancer Tax Calculator (2026–2027)](https://neminiss.github.io/en/tools/freelance-tax/)
-34. [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/)
-35. [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/)
-36. [iDeCo 2026 掛金上限・節税シミュレーター｜月6.2万円・年22万円の節税](https://neminiss.github.io/jp/tools/ideco-2026/)
-37. [新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円](https://neminiss.github.io/jp/tools/nisa-2026/)
-38. [ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算](https://neminiss.github.io/jp/tools/furusato-tax/)
+4. [2026·2027 주택 매수 vs 전세·월세 순자산 비교 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/)
+5. [2027 양도소득세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/)
+6. [2026·2027 실업급여 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/unemployment-benefit/)
+7. [2026 전기요금 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/electricity-bill/)
+8. [2026 퇴직금 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/severance-pay/)
+9. [전세보증금 반환 지연이자·소송비용 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/lease-deposit-return/)
+10. [자동차세 2기분 계산기 2026](https://neminiss.github.io/jeolse-etf-hub/tools/car-tax/)
+11. [상속세 계산기 2026](https://neminiss.github.io/jeolse-etf-hub/tools/inheritance-tax/)
+12. [2026 국가건강검진 대상자 판정·항목·비용 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/health-checkup/)
+13. [프리랜서 3.3% vs 사업자 세금 비교 계산기 2026](https://neminiss.github.io/jeolse-etf-hub/tools/freelancer-tax/)
+14. [2026년 귀속 연말정산 환급액 미리보기](https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/)
+15. [대환대출 손익분기 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/)
+16. [실손보험 전환 손익 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/)
+17. [2026·2027 연봉 실수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/)
+18. [전세 vs 월세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/)
+19. [정책대출 자격·한도 판독기](https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/)
+20. [월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)](https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/)
+21. [대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)](https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/)
+22. [2026 부동산 중개수수료(복비)·취득세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/)
+23. [2026 증여세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/)
+24. [2026 국민연금 예상 수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/)
+25. [2026 자동차보험 갱신 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/)
+26. [401(k) Growth & Employer Match Calculator 2026–2027](https://neminiss.github.io/en/tools/401k-retirement/)
+27. [Mortgage Payment Calculator 2026–2027](https://neminiss.github.io/en/tools/mortgage-payment/)
+28. [Capital Gains Tax Calculator 2026–2027](https://neminiss.github.io/en/tools/capital-gains-tax/)
+29. [Paycheck Calculator 2026–2027](https://neminiss.github.io/en/tools/paycheck-net/)
+30. [Dropshipping Profit Calculator 2026](https://neminiss.github.io/en/tools/dropshipping-profit/)
+31. [Print on Demand Profit Calculator 2026](https://neminiss.github.io/en/tools/pod-cost/)
+32. [Shopify vs WooCommerce Cost Calculator 2026](https://neminiss.github.io/en/tools/store-platform-cost/)
+33. [Payment Processing Fee Calculator 2026](https://neminiss.github.io/en/tools/payment-fees/)
+34. [AI API Token Cost Calculator](https://neminiss.github.io/en/tools/ai-token-cost/)
+35. [1099 & Freelancer Tax Calculator (2026–2027)](https://neminiss.github.io/en/tools/freelance-tax/)
+36. [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/)
+37. [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/)
+38. [医療費控除 2026 還付金シミュレーター｜10万円の壁・セルフメディケーション比較](https://neminiss.github.io/jp/tools/medical-deduction-2026/)
+39. [iDeCo 2026 掛金上限・節税シミュレーター｜月6.2万円・年22万円の節税](https://neminiss.github.io/jp/tools/ideco-2026/)
+40. [新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円](https://neminiss.github.io/jp/tools/nisa-2026/)
+41. [ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算](https://neminiss.github.io/jp/tools/furusato-tax/)
 
 ## 허브 페이지 안 계산기 3종 (한국어)
 
@@ -81,9 +84,51 @@ URL: https://neminiss.github.io/jeolse-etf-hub/#calculators
 
 입력 항목: 연간 이자소득, 연간 배당소득, 금융소득 외 연간 소득, 종합소득 과세표준, 가입자 유형, 재산세 과세표준(선택).
 
-## 한국어 계산기 21종
+## 한국어 계산기 22종
 
-### 1. 2027 양도소득세 계산기
+### 1. 2026·2027 주택 매수 vs 전세·월세 순자산 비교 계산기
+
+URL: https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/
+
+매매가·자기자본·금리·집값 상승률을 넣으면 2026년 취득세와 중개수수료, 주담대 원리금, 보유세·관리비, 전세대출 이자, 월세 세액공제까지 반영해 매수·전세·월세의 거주기간별 순자산과 손익분기를 비교합니다.
+
+입력 항목: 매매가 (집값), 자기자본 (보유 현금), 주담대 기간, 매수 후 주택 수 (취득세율), 조정대상지역 주택인가요?, 전용면적 85㎡ 이하 (국민주택), 주담대 금리 — 연, 연 보유세율 (재산세 등), 매수 시 월 관리비·수선비, 전세보증금, 전세대출 비율, 전세대출 금리 — 연, 전세 시 월 관리비, 월세 보증금, 월세 — 월, 월세 시 월 관리비, 월세 세액공제용 총급여 — 연, 집값 상승률 — 연, 기회수익률 (세후) — 연, 거주기간.
+
+자주 묻는 질문:
+
+**Q. 매수와 전세·월세 중 무엇이 유리한지는 어떻게 계산하나요?**
+
+매수·전세·월세를 모두 같은 자기자본(현금)에서 시작해, 거주기간 동안 나가는 모든 현금 유출(취득세·중개수수료·대출 원리금·이자·보유세·관리비·월세)을 기회수익률로 운용했더라면 얻었을 수익까지 반영하고, 기간 말에 매수는 집값 상승분에서 매도비용과 남은 대출을 뺀 순자산, 전세·월세는 보증금 반환을 더한 순자산을 비교합니다. 셋 중 최종 순자산이 가장 큰 쪽이 유리합니다.
+
+**Q. 취득세는 얼마나 드나요? 2026년 세율이 궁금합니다.**
+
+2026년 취득세는 지방세법 제11조 표준세율로 6억원 이하 1%, 6억~9억원 (취득가액×2/3억−3)%, 9억원 초과 3%이고, 여기에 지방교육세(세율의 10%, 8% 이상이면 0.4%)와 85㎡ 초과 주택 농어촌특별세(표준 0.2%, 8%면 0.6%, 12%면 1.0%)가 붙습니다. 조정대상지역 2주택은 8%, 3주택 이상과 4주택 이상은 12%입니다. 7억원 1주택이면 취득세율 1.667%로 취득세 1,167만원·지방교육세 117만원·농특세 140만원 등 약 1,423만원입니다.
+
+**Q. 주담대 금리는 얼마로 넣어야 하나요?**
+
+2026년 12월 17일 기준 5대 은행(KB·신한·하나·우리·NH) 주택담보대출은 6개월 변동형 연 4.45~6.75%, 5년 고정형 연 4.20~6.18%입니다. 11월 신규취급액 코픽스는 3.74%로 2년 11개월 만에 가장 높았고, 한국은행은 11월 26일 기준금리를 3.25%로 올렸습니다. 변동형이 고정형보다 높은 금리 역전이 이어지고 있습니다. 이 계산기는 기본값 5.00%를 쓰며, 본인 견적에 맞게 바꿔 넣으면 됩니다.
+
+**Q. 월세 세액공제는 계산에 어떻게 반영되나요?**
+
+2026년 귀속 기준 무주택 세대주(요건을 충족한 세대원)로서 총급여 8,000만원 이하(종합소득금액 7,000만원 이하) 근로자가 국민주택규모(85㎡) 이하 또는 기준시가 4억원 이하 주택에 월세를 내면 연 1,000만원 한도로 총급여 5,500만원 이하 17%, 5,500만원 초과~8,000만원 이하 15%를 세액공제합니다. 이 계산기는 공제액에 지방소득세 효과 10%를 더해 월 주거비에서 차감합니다. 2027년 1월 1일 이후 내는 월세부터는 한도가 연 1,400만원으로 늘고 청년(15~34세)은 17%가 적용됩니다.
+
+**Q. 집값 상승률과 기회수익률은 어떤 값을 넣어야 하나요?**
+
+기본값은 집값 상승률 연 3.0%, 기회수익률(세후) 연 3.5%입니다. 집값 상승률은 지역별 최근 상승률이나 주택 매매가격지수의 장기 평균을, 기회수익률은 예금·채권·ETF 등으로 운용했을 때 기대하는 세후 수익률을 넣으세요. 아래 민감도 표에서 상승률 0~5%와 수익률 2~5% 조합별 손익분기 연수를 함께 볼 수 있습니다.
+
+**Q. 손익분기 보유기간은 어떻게 나오나요?**
+
+보유 기간 1~30년의 해마다 세 가지 방식의 순자산을 계산해, 매수 순자산이 전세·월세 중 큰 값 이상이 되는 첫 해를 손익분기로 표시합니다. 대출금리가 높고 집값 상승률이 기회수익률보다 낮으면 손익분기는 10년을 넘기거나 30년 안에 오지 않을 수 있고, 상승률이 높으면 5년 안쪽으로 당겨집니다.
+
+**Q. 전세대출 이자와 보증금 기회비용은 어떻게 계산하나요?**
+
+전세는 전세보증금에 전세대출 비율(기본 80%)을 곱한 금액을 대출하고 이자를 월 단위로 냅니다. 전세대출 금리는 2026년 12월 기준 시중은행 전세자금대출이 연 4.64~6.52%(KB 4.71~6.11%, 신한 4.64~5.94%, 하나 4.74~5.54%, 우리 4.92~6.52%, NH 3.85~6.55%)이고, 버팀목 전세대출은 연 2.5~3.5%(청년 2.2~3.3%, 신혼 1.9~3.3%)입니다. 전세·월세 보증금과 매수 자기자본은 모두 기회수익률로 운용했더라면 얻었을 수익을 포기하는 것으로 계산에 반영됩니다.
+
+**Q. 이 계산기에 반영하지 않은 것은 무엇인가요?**
+
+양도소득세(1세대 1주택 12억원 이하 비과세를 가정), 종합부동산세, 전세보증보험료·보증료, DSR·LTV·스트레스 DSR 같은 대출 규제, 인지세·등기비·감정료 등 대출 실행비용, 생애최초 등 취득세 감면, 이사비와 임대차 갱신 조건, 지역별 전세가율 차이, 2027년 월세 세액공제 개편(연 1,400만원 한도·청년 17%)은 반영하지 않았습니다. 실제 계약 전에는 대출 은행·세무서·중개사무소에서 조건을 확인하세요.
+
+### 2. 2027 양도소득세 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/
 
@@ -125,7 +170,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/
 
 이 계산기는 일반적인 주택 양도 1건을 기준으로 합니다. 일시적 2주택·상속주택·동거봉양·지방저가주택 등 주택 수 제외·중과 배제 특례, 조합원입주권·분양권, 환산취득가액과 감가상각비, 공동소유 지분 안분, 비사업용 토지, 국외자산, 고가주택 장기보유특별공제의 특례(상생임대주택 등), 무신고·지연 가산세, 2028년 이후 거주기간 인정 특례(취학·근무 이주, 어린이집 사용 등)는 반영하지 않았습니다. 감면은 선택한 경우에만 계산합니다. 실제 신고 전에는 홈택스 모의계산과 국세청·세무사 확인을 거치세요.
 
-### 2. 2026·2027 실업급여 계산기
+### 3. 2026·2027 실업급여 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/unemployment-benefit/
 
@@ -167,7 +212,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/unemployment-benefit/
 
 구직급여는 소득세법상 비과세 소득이라 세금을 떼지 않고 계산액 전액을 받습니다(소득세법 제12조). 조기재취업수당은 수급기간의 1/2 이상이 남은 상태에서 재취업해 6개월 이상 계속 고용된 경우(또는 자영업을 시작해 6개월 이상 영위) 남은 소정급여일수의 1/2에 해당하는 금액을 일시금으로 받는 제도입니다. 다만 실업급여 수급 중 소득이 있는 근로를 하면 그 날의 구직급여는 지급되지 않습니다.
 
-### 3. 2026 전기요금 계산기
+### 4. 2026 전기요금 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/electricity-bill/
 
@@ -209,7 +254,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/electricity-bill/
 
 연료비조정단가는 유연탄·LNG·유류 같은 수입 연료 가격의 변동을 석 달마다 전기요금에 반영하는 단가입니다. 최근 3개월 연료비로 산정한 필요조정단가가 ±5원/kWh를 넘으면 상하한(±5원)이 적용되고, 직전 분기와 차이가 1원 미만이면 직전 단가를 유지합니다. 2022년 3분기부터 2026년 4분기까지 18개 분기 연속 +5.0원/kWh이고, 2026년 12월 현재 상하한을 ±10원으로 넓히는 개편 논의가 진행 중입니다. 부가세와 전력기금을 붙이기 전 금액에 사용량 × 단가로 더해집니다.
 
-### 4. 2026 퇴직금 계산기
+### 5. 2026 퇴직금 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/severance-pay/
 
@@ -251,7 +296,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/severance-pay/
 
 근속연수와 퇴직금 지급 시점이 세금을 좌우합니다. 근속연수는 1년 미만의 끝수를 1년으로 올려 세므로(소득세법 제48조), 퇴직일이 한 해를 넘기는지에 따라 근속연수공제가 커질 수 있습니다. 또 퇴직급여를 연금계좌로 이체하면 퇴직소득세를 내지 않고 과세가 이연됩니다. 이 계산기는 근속연수를 올림으로 계산하고, IRP 이체 여부에 따른 세금 차이는 참고 문단으로 안내합니다.
 
-### 5. 전세보증금 반환 지연이자·소송비용 계산기
+### 6. 전세보증금 반환 지연이자·소송비용 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/lease-deposit-return/
 
@@ -293,7 +338,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/lease-deposit-return/
 
 소송목적의 값이 3,000만원 이하인 금전 청구는 소액사건으로 처리됩니다(소액사건심판규칙 제1조의2). 송달료를 1인당 15회분이 아니라 10회분만 내고, 변론은 원칙적으로 한 번에 끝내며, 항소 대신 즉시항고를 합니다. 보증금이 3,000만원을 넘으면 일반 민사사건으로 진행됩니다.
 
-### 6. 자동차세 2기분 계산기 2026
+### 7. 자동차세 2기분 계산기 2026
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-tax/
 
@@ -335,7 +380,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-tax/
 
 확정된 개정은 없습니다. 과세기준을 정한 제127조 제1항은 2011년 12월 개정 이후 그대로이고, 2026년 8월 26일 행정안전부의 2026년 지방세제 개편안에도 자동차세 과세기준 변경은 없었습니다. 2027년에도 배기량 기준과 전기차 정액 10만원이 유지됩니다. 다만 장기렌터카를 비영업용 수준으로 과세하는 개정안이 2026년 12월 국회 상임위 소위를 통과해 본회의 심사를 앞두고 있습니다. 일반 자가용 세율을 올리는 개정은 아닙니다.
 
-### 7. 상속세 계산기 2026
+### 8. 상속세 계산기 2026
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/inheritance-tax/
 
@@ -377,7 +422,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/inheritance-tax/
 
 시행일이 정해지지 않았습니다. 상속인별로 받은 몫에 세율을 매기는 유산취득세 전환안은 2025년 5월 국회에 제출돼 2028년 1월 1일 시행을 목표로 했지만 2026년 12월 현재 소관 위원회에 계류 중입니다. 2026년 8월 세제개편안과 12월 2일 통과분에도 들어 있지 않아 지금은 유산세 방식이 그대로 적용됩니다. 지금 상속이 개시되면 현행 공제와 세율로 계산합니다.
 
-### 8. 2026 국가건강검진 대상자 판정·항목·비용 계산기
+### 9. 2026 국가건강검진 대상자 판정·항목·비용 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/health-checkup/
 
@@ -419,7 +464,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/health-checkup/
 
 공단이 보내는 건강검진표(전자문서 또는 우편)와 신분증을 들고 국가건강검진 지정 의료기관을 방문하면 됩니다. 대부분 사전예약이 필요하고, 검진표를 잃어버렸다면 공단 홈페이지에서 검진대상 확인서를 출력해 쓸 수 있습니다. 전날 밤 9시 이후 금식이 필요한 항목이 있어 오전 예약이 편합니다.
 
-### 9. 프리랜서 3.3% vs 사업자 세금 비교 계산기 2026
+### 10. 프리랜서 3.3% vs 사업자 세금 비교 계산기 2026
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/freelancer-tax/
 
@@ -461,7 +506,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/freelancer-tax/
 
 직장가입자가 아니면 프리랜서든 사업자든 국민연금·건강보험 지역가입자가 됩니다. 보험료는 신고한 사업소득금액을 기준으로 산정되므로, 경비를 많이 인정받아 소득금액이 작아지면 건보료도 함께 줄어듭니다. 세금만 볼 것이 아니라 건강보험료까지 같이 봐야 하는 이유입니다.
 
-### 10. 2026년 귀속 연말정산 환급액 미리보기
+### 11. 2026년 귀속 연말정산 환급액 미리보기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/
 
@@ -499,7 +544,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/
 
 아니요. 2026년 12월 2일 통과한 소득세법·조세특례제한법 개정안은 2027년 1월 1일 시행이라 2026년 귀속(2027년 초 정산)에는 종전 규정이 적용됩니다. 월세 세액공제 한도 1,400만원, 부양가족 소득요건 300만원, 신용카드 대중교통 40% 구분 삭제 등은 2027년 귀속 연말정산부터 반영됩니다. 이 계산기는 2026년 귀속 기준으로 계산합니다.
 
-### 11. 대환대출 손익분기 계산기
+### 12. 대환대출 손익분기 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/
 
@@ -537,7 +582,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/
 
 원리금균등은 매달 내는 총액이 같고 초기에는 이자 비중이 큽니다. 원금균등은 매달 갚는 원금이 같아 초기 상환액이 많지만 총이자는 적습니다. 같은 금리·기간이라면 원금균등의 총이자가 더 적고, 초기 현금 흐름은 원리금균등이 편합니다. 이 계산기의 원금균등 월 상환액은 기간 전체의 평균값으로 표시합니다.
 
-### 12. 실손보험 전환 손익 계산기
+### 13. 실손보험 전환 손익 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/
 
@@ -571,7 +616,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/
 
 비중증 비급여(특약2)는 보상한도가 연 1천만원(통원 일당 20만원, 병·의원 입원 회당 300만원)으로 줄고 자기부담률이 50%로 오릅니다. 도수·체외충격파·증식치료 등 근골격계 물리치료, 비급여 주사제, 미등재 신의료기술은 특약2 보장에서 제외됩니다. 반면 중증 비급여(특약1)는 한도 5천만원·자기부담 30%로 유지되고 상급·종합병원 입원에 연간 자기부담 상한 500만원이 새로 생겨 보장이 강화됩니다. 급여는 입원 20%, 통원은 건강보험 본인부담률과 연동됩니다.
 
-### 13. 2026·2027 연봉 실수령액 계산기
+### 14. 2026·2027 연봉 실수령액 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/
 
@@ -605,7 +650,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/
 
 퇴직금 = 1일 평균임금 × 30일 × (재직일수 ÷ 365)이고, 1년 이상 근무하고 주 15시간 이상 일한 근로자에게 발생합니다. 평균임금은 퇴직 전 3개월 임금총액을 그 기간 일수로 나눈 값이라 상여금·연차수당 포함 여부에 따라 달라집니다. 이 계산기는 월 세전 급여 × 근속연수로 단순화했고 표시 금액은 세전입니다. 퇴직소득세와 지방소득세는 근속연수공제·환산급여공제를 거쳐 따로 계산되므로, 실제 수령액은 이보다 적습니다.
 
-### 14. 전세 vs 월세 계산기
+### 15. 전세 vs 월세 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/
 
@@ -639,7 +684,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/
 
 관리비는 전세·월세 각각 월 금액을 따로 입력해 반영합니다. 월세 인상률과 전세 보증금 상승률은 계산에 넣지 않았으므로, 거주 기간 누적액은 현재 조건이 그대로 유지된다고 가정한 값입니다. 2년 계약이라면 갱신 시 월세 5% 인상(주택임대차보호법상 상한)을 가정해 직접 월세를 올려 다시 계산해 보는 것이 좋습니다.
 
-### 15. 정책대출 자격·한도 판독기
+### 16. 정책대출 자격·한도 판독기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/
 
@@ -677,7 +722,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/
 
 소득이나 순자산 기준을 넘으면 은행 재원 전세대출(HF·HUG·SGI 보증)이나 일반 주담대로 넘어갑니다. 이때는 금리가 시장금리에 연동돼 정책대출보다 1~2%포인트 높아질 수 있습니다. 정책대출은 중도상환수수료가 면제되는 상품이 많아, 자격이 된다면 먼저 검토하는 편이 유리합니다.
 
-### 16. 월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)
+### 17. 월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/
 
@@ -715,7 +760,7 @@ ISA는 계좌 안에서 발생한 이익과 손실을 통산한 순이익 중 �
 
 미국 상장 ETF 배당은 미국에서 15%가 먼저 원천징수되고, 국내에서 배당소득세 15.4%를 신고할 때 외국납부세액공제로 15%를 공제받아 총 부담은 약 15.4%가 됩니다. 국내 상장 해외형 ETF의 분배금도 배당소득으로 과세됩니다. ISA에서는 비과세 한도 초과분에 대해서만 외국납부세액공제가 적용되는 등 계좌별 차이가 있어, 계좌를 고를 때 함께 따져야 합니다.
 
-### 17. 대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)
+### 18. 대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/
 
@@ -753,7 +798,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/
 
 됩니다. 중도상환수수료는 갚는 금액에만 붙고, 이자 절감액도 갚은 금액만큼 줄어듭니다. 이 계산기는 상환 금액을 따로 입력받아 부분 상환을 기준으로 손익을 계산합니다. 잔액보다 큰 금액을 넣으면 잔액까지로 계산합니다.
 
-### 18. 2026 부동산 중개수수료(복비)·취득세 계산기
+### 19. 2026 부동산 중개수수료(복비)·취득세 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/
 
@@ -791,7 +836,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/
 
 취득일부터 60일 안에 신고·납부합니다. 취득일은 잔금일과 등기 접수일 중 빠른 날이고, 실무에서는 등기 접수 전에 납부해야 하므로 잔금일에 가까워 납부하는 경우가 많습니다. 상속은 6개월, 증여는 3개월입니다. 기한을 넘기면 신고불성실 가산세 20%와 납부지연 가산세가 붙으니 잔금 일정과 함께 미리 준비하세요.
 
-### 19. 2026 증여세 계산기
+### 20. 2026 증여세 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/
 
@@ -829,7 +874,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/gift-tax/
 
 '증여재산가액'에 증여일 현재 시가를 넣으면 됩니다. 시가는 매매사례가액, 감정가액, 기준시가 순으로 확인합니다. 주택을 증여받으면 증여세와 별도로 취득세가 발생합니다. 조정대상지역 시가표준액 3억원 이상 주택은 12%, 그 밖에는 3.5%이고, 1세대 1주택자가 배우자·직계존비속에게 증여하는 경우 등은 중과에서 빠집니다. 등기 비용과 인지세도 따로 듭니다.
 
-### 20. 2026 국민연금 예상 수령액 계산기
+### 21. 2026 국민연금 예상 수령액 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/
 
@@ -867,7 +912,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/
 
 실제 연금액은 가입기간 전체 기준소득월액을 연도별 재평가율로 현재가치로 환산해 평균한 B값으로 정해집니다. 이 계산기는 평균소득을 하나로 입력받아 근사하기 때문에 차이가 날 수 있습니다. 물가연동, 수급 중 소득 감액, 분할연금, 유족연금, 세금과 건강보험료도 별도로 작용합니다. 정확한 예상액은 국민연금공단 내연금 알아보기에서 확인하세요.
 
-### 21. 2026 자동차보험 갱신 계산기
+### 22. 2026 자동차보험 갱신 계산기
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/
 
@@ -907,11 +952,53 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/
 
 ## English tools
 
-### 1. Mortgage Payment Calculator 2026–2027
+### 1. 401(k) Growth & Employer Match Calculator 2026–2027
+
+URL: https://neminiss.github.io/en/tools/401k-retirement/
+
+Enter salary, age, balance, contribution rate, employer match, return and fees to project your 401(k) at retirement — with the 2026 and 2027 IRS limits ($24,500 / $25,500 deferral, $8,000 / $8,500 catch-up, $11,250 / $11,750 ages 60–63), match, fee drag and Traditional vs Roth.
+
+입력 항목: Your age at the end of this year, Retirement age, Annual salary (gross, USD), Salary growth — annual (%), Current 401(k) balance (USD), Your contribution rate (% of salary), Employer match — % of your deferral, Employer match — up to % of pay, Expected annual return before fees (%), Plan expense ratio — annual (%), IRS limit year to apply, Current tax rate on a dollar of pay — federal + state (%), Tax rate in retirement (%), What is not included.
+
+자주 묻는 질문:
+
+**Q. How much can I contribute to a 401(k) in 2026 and 2027?**
+
+The employee elective deferral limit is $24,500 for 2026 (IRS Notice 2025-67) and $25,500 for 2027 (IRS Notice 2026-66). If you are 50 or older you can add a catch-up of $8,000 in 2026 or $8,500 in 2027, for $32,500 and $34,000 in total employee contributions. If you turn 60, 61, 62 or 63 during the year, the SECURE 2.0 super catch-up raises that to $11,250 in 2026 or $11,750 in 2027 — $35,750 and $37,250 in total. The deferral limit is a personal limit across all 401(k), 403(b) and governmental 457(b) plans you contribute to in the year.
+
+**Q. What is the 401(k) catch-up limit for age 50 and the 60–63 super catch-up?**
+
+At age 50 or older at the end of the year you can defer an extra $8,000 (2026) or $8,500 (2027) beyond the $24,500 / $25,500 elective deferral limit. Under SECURE 2.0, participants who are 60, 61, 62 or 63 at the end of the year get a super catch-up of $11,250 (2026) or $11,750 (2027) instead; the year you turn 64 you drop back to the regular catch-up. Your plan must permit catch-up contributions. Since 2026, if your prior-year Social Security wages from that employer exceeded $150,000 ($155,000 for the 2027 limit year), catch-up contributions must be made as Roth.
+
+**Q. How is the employer match calculated?**
+
+Employer match = the smaller of your deferral or (pay counted for the match × match limit %) × match %. The most common formula is 50% of the first 6% of pay, which is 3% of salary once you defer 6% or more. On an $80,000 salary with 50% of the first 6%, deferring 10% ($8,000) earns a $2,400 match; deferring only 3% earns $1,200 and leaves $1,200 a year on the table. Employer money counts toward the $72,000 (2026) or $75,000 (2027) annual additions limit, and match is calculated on compensation up to $360,000 / $375,000.
+
+**Q. What is the 401(k) annual additions limit for 2026 and 2027?**
+
+The section 415(c) limit on total annual additions — employee elective deferrals (not catch-up), employer match, nonelective contributions and forfeitures — is the lesser of 100% of compensation and $72,000 for 2026 or $75,000 for 2027. Catch-up contributions sit on top: $80,000 (2026) and $83,500 (2027) total for age 50–59 or 64+, and $83,250 / $86,750 for ages 60–63 using the super catch-up. If your deferrals plus match would exceed the limit, the calculator caps the match.
+
+**Q. How much does a 1% expense ratio cost over 30 years?**
+
+Fees compound against you exactly the way returns compound for you. On the calculator's default inputs, the same contributions growing at 7.00% with a 0.50% expense ratio end below the no-fee balance — the gap shown in the "Lost to fees" box is the total cost of that 0.50% over the whole period. The expense-ratio table in the results compares 0.03% (a broad index fund), 0.25%, 0.50%, 0.75% and 1.00% plans; the difference between the cheapest and most expensive column is what a low-cost plan is worth to you. One percentage point of extra fees on a long projection typically removes 20%–25% of the final balance.
+
+**Q. Should I choose Traditional or Roth 401(k)?**
+
+Traditional 401(k) contributions come out of pre-tax pay and are taxed when you withdraw; Roth contributions are taxed now and grow tax-free. For the same gross salary, Traditional leaves you with (1 − your retirement tax rate) × the growth, while Roth leaves you with (1 − your current tax rate) × the growth. Traditional wins when your retirement rate is lower than today's rate, Roth when it is higher. The comparison table in the results plugs in your current and expected retirement rates. Employer match is always made pre-tax into a Traditional account, and if your prior-year FICA wages exceeded $150,000 (2026) or $155,000 (2027), catch-up contributions must be Roth.
+
+**Q. What return should I assume for a 401(k) projection?**
+
+The default is 7.00% a year before fees, with a 0.50% expense ratio, for a net 6.50%. Long-run U.S. stock market returns have averaged roughly 7%–10% a year before fees and inflation; a diversified target-date fund holding bonds is usually lower. These are nominal returns, not adjusted for inflation — at 2.5% inflation, $1 million in 30 years buys roughly $480,000 of today's goods. The sensitivity table shows the final balance at 5%, 6%, 7%, 8% and 9%. Sequence of returns and market crashes are not modelled.
+
+**Q. What does this calculator leave out?**
+
+It holds the chosen year's IRS limits constant for every future year (it does not inflate them for cost-of-living adjustments), and it does not model employer vesting schedules, plan-specific limits or true-up rules, non-discrimination testing for highly compensated employees, after-tax or mega-backdoor Roth contributions, plan loans, hardship withdrawals, the 10% early withdrawal penalty, required minimum distributions (age 73 or 75 depending on birth year), state tax detail, IRA contributions, Social Security, inflation or investment sequence risk. Employer match is assumed to be contributed and vested. It is a planning estimate, not tax, investment or legal advice.
+
+### 2. Mortgage Payment Calculator 2026–2027
 
 URL: https://neminiss.github.io/en/tools/mortgage-payment/
 
-Enter home price, down payment and rate to see your monthly mortgage payment — principal, interest, property tax, insurance, PMI and HOA — plus total interest, the 2026–2027 conforming loan limits ($832,750 / $855,400) and what an extra payment saves. Free, no sign-up.
+Enter home price, down payment and rate to see your monthly mortgage payment — principal, interest, property tax, insurance, PMI and HOA — plus total interest, the 2026–2027 conforming loan limits ($832,750 / $855,400) and what an extra payment saves.
 
 입력 항목: Home price (USD), Down payment (USD), Interest rate — annual, fixed (%), Loan term, Property tax — annual, % of home value, Homeowners insurance (USD per year), HOA dues (USD per month), PMI rate — annual, % of loan (when LTV > 80%), Extra principal per month (USD, optional), Conforming loan limit to check.
 
@@ -949,7 +1036,7 @@ Yes — because every extra dollar goes straight to principal and removes all th
 
 It does not model closing costs and escrow prepayments, property-tax and insurance changes over time, adjustable-rate or interest-only loans, FHA/VA/USDA mortgage insurance, jumbo pricing, points or lender fees, mortgage interest tax deduction, home equity, maintenance, PMI removal appraisals, or the debt-to-income and credit checks a lender runs. Tax and insurance figures are editable estimates — the county tax assessor and your insurance quote are the authoritative numbers.
 
-### 2. Capital Gains Tax Calculator 2026–2027
+### 3. Capital Gains Tax Calculator 2026–2027
 
 URL: https://neminiss.github.io/en/tools/capital-gains-tax/
 
@@ -991,7 +1078,7 @@ Common, legitimate ways: keep taxable income under the 0% ceiling and harvest ga
 
 It assumes the standard deduction and no other income or deductions beyond what you enter. It does not model itemized deductions, the qualified business income deduction, credits, the 0.9% additional Medicare tax on wages, AMT, collectibles taxed at 28%, unrecaptured § 1250 gain taxed at 25%, real-estate depreciation recapture, capital-loss carryovers, trusts and estates, state-specific rules (including Washington’s excise tax and Massachusetts surtax), or NIIT on dividends, interest and other investment income. For a filing that matters, check IRS Publication 550, Schedule D and a tax professional.
 
-### 3. Paycheck Calculator 2026–2027
+### 4. Paycheck Calculator 2026–2027
 
 URL: https://neminiss.github.io/en/tools/paycheck-net/
 
@@ -1033,7 +1120,7 @@ Employers withhold using the federal percentage-method tables in IRS Publication
 
 The One Big Beautiful Bill Act (Public Law 119-21) kept the current seven federal rates and raised the standard deduction to $16,100 single / $32,200 joint for 2026. It made the $2,200 Child Tax Credit and the $500 other-dependent credit permanent (indexed after 2025). New for 2025–2028: a deduction of up to $25,000 for qualified tips, up to $12,500 ($25,000 joint) for the overtime premium, and a $6,000 deduction for taxpayers 65 or older — the tips and overtime deductions phase out over $150,000 modified AGI ($300,000 joint) and the senior deduction over $75,000 ($150,000 joint). None of these are included in this calculator's automatic figures.
 
-### 4. Dropshipping Profit Calculator 2026
+### 5. Dropshipping Profit Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/dropshipping-profit/
 
@@ -1071,7 +1158,7 @@ Not in the arithmetic. Both are supplier cost plus supplier shipping. What chang
 
 Sales tax registration and filing, refunds of the processing fee on some payments, chargeback fees as a separate line, subscriptions for apps and tools beyond the fixed monthly figure you enter, the cost of creative production and samples, currency conversion, and your own time. It also assumes every returned order costs the full product and shipping with no revenue. Treat the result as the contribution on an average order, not your annual net profit.
 
-### 5. Print on Demand Profit Calculator 2026
+### 6. Print on Demand Profit Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/pod-cost/
 
@@ -1109,7 +1196,7 @@ Etsy brings buyers and charges about 11% all-in; Shopify charges $39 a month plu
 
 Design time, mockups and photography, samples, refunds and reprints, chargebacks, larger sizes and extra print placements, sales tax filing, and tool subscriptions. Printful also charges $5.95 for a back print and $2.49 for a sleeve print. Treat the result as the margin on a clean order, not your net profit for the year.
 
-### 6. Shopify vs WooCommerce Cost Calculator 2026
+### 7. Shopify vs WooCommerce Cost Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/store-platform-cost/
 
@@ -1147,7 +1234,7 @@ Yearly is roughly 25% cheaper on Shopify: $29 a month against $39, or $348 again
 
 Themes, email and SMS tools, review apps, ad spend, sales tax filing fees, chargebacks and disputes, currency conversion, and your own time. It assumes one payment provider and a single-currency US card mix. Those omissions can easily exceed the platform bill, so treat the total as the floor of what the store costs.
 
-### 7. Payment Processing Fee Calculator 2026
+### 8. Payment Processing Fee Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/payment-fees/
 
@@ -1185,7 +1272,7 @@ Absorb it and round the price up. A visible card surcharge at checkout costs mor
 
 No. All calculations run locally in your browser. Nothing is uploaded, stored or logged by this site.
 
-### 8. AI API Token Cost Calculator
+### 9. AI API Token Cost Calculator
 
 URL: https://neminiss.github.io/en/tools/ai-token-cost/
 
@@ -1227,7 +1314,7 @@ Cache the stable prefix, batch non-urgent work for 50% off, route easy requests 
 
 No. All calculations run locally in your browser. Nothing is uploaded, stored or logged by this site.
 
-### 9. 1099 & Freelancer Tax Calculator (2026–2027)
+### 10. 1099 & Freelancer Tax Calculator (2026–2027)
 
 URL: https://neminiss.github.io/en/tools/freelance-tax/
 
@@ -1273,7 +1360,7 @@ No. S-corp owners pay Social Security and Medicare only on a reasonable salary, 
 
 Only as a flat rate you supply, applied to AGI. Real state returns have their own brackets and credits; leave the rate at zero for the federal-only figure.
 
-### 10. SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)
+### 11. SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)
 
 URL: https://neminiss.github.io/en/tools/saas-unit-economics/
 
@@ -1319,7 +1406,7 @@ ARR growth plus free-cash-flow margin should exceed 40. Growing 30% at a 15% mar
 
 Yes — enter monthly expansion as a percentage of MRR. The result shows net revenue retention and uses net revenue churn for lifetime, so a product expanding faster than it churns gets a defensible longer lifetime.
 
-### 11. Etsy Fee & Profit Calculator 2026
+### 12. Etsy Fee & Profit Calculator 2026
 
 URL: https://neminiss.github.io/en/tools/etsy-fees/
 
@@ -1357,9 +1444,51 @@ No — mandatory fees and Offsite Ads only. Etsy Ads is a click budget you set, 
 
 No. Everything runs locally in your browser. Nothing is uploaded, stored or logged by this site.
 
-## 日本語ツール (3종)
+## 日本語ツール (4종)
 
-### 1. iDeCo 2026 掛金上限・節税シミュレーター｜月6.2万円・年22万円の節税
+### 1. 医療費控除 2026 還付金シミュレーター｜10万円の壁・セルフメディケーション比較
+
+URL: https://neminiss.github.io/jp/tools/medical-deduction-2026/
+
+年間の医療費と年収を入れると、2026年（令和8年分）の医療費控除額（医療費−補てん−10万円、最高200万円）と、所得税・住民税で戻る税金の目安を計算します。セルフメディケーション税制（12,000円超・上限88,000円）との得な方を比較し、年収別早見表と対象・対象外の医療費も確認できます。
+
+입력 항목: 年収（給与収入・源泉徴収票の支払金額）, 1年間に支払った医療費の合計, 保険金などで補てんされる金額, その他の所得控除（生命保険料など・年額・任意）, セルフメディケーション税制の対象医薬品の購入費（年額）, 健康診断・予防接種などの「一定の取組」をしたか.
+
+자주 묻는 질문:
+
+**Q. 医療費控除はいくら戻りますか？計算式を教えてください。**
+
+医療費控除額は「実際に支払った医療費 − 保険金などで補てんされる金額 − min(10万円, 総所得金額等の5%)」で、最高200万円です。戻る税金は、この控除額だけ課税所得が下がることで減る所得税（×1.021の復興特別所得税込み）と住民税10%の合計です。年収600万円（給与所得436万円）・医療費15万円・補てん0円なら、足切り10万円を引いた5万円が控除額となり、所得税5,000円×1.021＋住民税5,000円＝約10,105円が戻る計算です。
+
+**Q. 医療費控除の「10万円の壁」と上限200万円はどう決まりますか？**
+
+足切り額は原則10万円です。ただしその年の総所得金額等が200万円未満の人は、10万円ではなく総所得金額等の5%になります（例：総所得150万円なら7万5,000円）。医療費控除額の上限は200万円で、200万円を超える医療費は控除できません。総所得金額等には給与所得控除後の給与所得のほか、事業所得・雑所得・配当所得などを合計します。
+
+**Q. セルフメディケーション税制と医療費控除はどちらが得ですか？**
+
+セルフメディケーション税制は、健康診断・予防接種・定期健康診断などの「一定の取組」を行っている人が、特定一般用医薬品等（スイッチOTC医薬品など）を購入した場合に、購入費の合計から12,000円を引いた額を控除します。上限は88,000円です。通常の医療費控除とは選択適用で、両方同時には使えません。医療費が10万円を超えるなら医療費控除、市販薬の購入が中心で医療費が10万円に届かないならセルフメディケーション税制が有利になることが多いです。上のシミュレーターで両方の還付額を比べられます。
+
+**Q. 医療費控除の対象になる医療費はどんなものですか？**
+
+治療や療養に必要な医師の診察・入院・処方薬・歯科治療・出産（分娩費）・通院の電車やバスなどの公共交通機関の運賃・治療目的のマッサージ・保険外診療の一部などは対象です。一方、健康診断・人間ドック（一定の条件を除く）・予防接種・美容整形・差額ベッド代（室料差額）・通院のタクシー代や自家用車のガソリン代・お見舞い品・健康食品やビタミン剤（治療目的でないもの）は対象になりません。
+
+**Q. 保険金や高額療養費を受け取った場合はどうなりますか？**
+
+生命保険の入院給付金・保険金、健康保険から支給される高額療養費・家族療養費・出産育児一時金などは「保険金などで補てんされる金額」として、支払った医療費から差し引きます。差し引くのはその給付の目的となった医療費の金額までで、引ききれない金額は他の医療費からは差し引けません。高額療養費の支給額は、窓口で支払った医療費の合計から、高額療養費の自己負担限度額を引いた額が目安です（例：医療費100万円・自己負担限度額8万円なら補てん92万円）。
+
+**Q. 共働きや家族の医療費は合算できますか？**
+
+自分と生計を一にする配偶者やその他の親族（子供・父母など）のために支払った医療費は、合算して医療費控除の対象にできます。共働きで夫婦それぞれに所得がある場合は、所得の高い方がまとめて申告するのが一般的ですが、どちらが申告しても構いません。同じ医療費を二人の確定申告で二重に控除することはできないので、一度だけ使いましょう。
+
+**Q. 医療費控除の申告はいつ、どうやってしますか？**
+
+2026年（令和8年分）の医療費控除は、2027年2月16日から3月15日の確定申告の期間に申告します（会社員は年末調整では受けられないため確定申告が必要）。医療費控除の明細書を確定申告書に添付し、医療費の領収書は自宅で5年間保管します。還付申告だけなら申告期間を待たずに翌年1月1日からでき、5年遡って申告できます。確定申告で医療費控除を申告すれば、所得税だけでなく翌年度の住民税も軽くなります。
+
+**Q. 2026年（令和8年分）の税制で押さえるべき点はありますか？**
+
+令和8年度税制改正で、所得税の基礎控除は合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円）、給与所得控除の最低額は74万円に上がり、この計算機は2026年分の値を反映しています。医療費控除の計算式（10万円・総所得200万円未満は5%、上限200万円）は令和8年分でも変わりません。セルフメディケーション税制は令和9年分から、スイッチOTC医薬品の適用期限がなくなり、それ以外の対象医薬品は令和13年12月31日までとなる予定です。所得が上がって税率が変わる年は、医療費控除の還付額も変わります。
+
+### 2. iDeCo 2026 掛金上限・節税シミュレーター｜月6.2万円・年22万円の節税
 
 URL: https://neminiss.github.io/jp/tools/ideco-2026/
 
@@ -1395,13 +1524,13 @@ iDeCoは原則60歳まで引き出せません（加入者資格を失った場�
 
 **Q. 2026年の税制改正は節税額に影響しますか？**
 
-令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下で104万円（従来の58万円から増額）、給与所得控除の最低額が74万円（従来の65万円）になりました。課税所得が下がり、所得税の税率が1段階下がる年収帯（例：年収500万円は税率10%→5%、年収900万円前後も区分が変わり得る）では、掛金1円あたりの節税率が下がります。この計算機は2026年分の基礎控除・給与所得控除を反映して計算しています。
+令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下で104万円（従来の58万円から増額）、給与所得控除の最低額が74万円（従来の65万円）になりました。課税所得が下がり、所得税の税率が1段階下がる年収帯（例：年収500万円は税率10%→5%、年収660万〜680万円あたりは20%に上がる境目が少し上がる）では、掛金1円あたりの節税率が下がります。この計算機は2026年分の基礎控除・給与所得控除を反映して計算しています。
 
 **Q. 誰がiDeCoに加入できますか？企業型DCだけの人も入れますか？**
 
 20歳以上65歳未満の国民年金被保険者（第1号・第2号・第3号）が加入できます。2026年12月からは、60歳以上70歳未満で一定の要件を満たす人（第5号加入者）も加入・継続拠出が可能になりました。企業型DCに加入している人は、事業主掛金のみの場合はiDeCoに加入できず、マッチング拠出として拠出できます（企業型DCとiDeCoの合計が月6万2,000円の枠内）。国民年金保険料の未納がある場合などは加入できないことがあります。
 
-### 2. 新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円
+### 3. 新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円
 
 URL: https://neminiss.github.io/jp/tools/nisa-2026/
 
@@ -1443,7 +1572,7 @@ URL: https://neminiss.github.io/jp/tools/nisa-2026/
 
 NISAは非課税になるだけで、元本や運用成果は保証されません。市場の下落で元本を割り込むことがあります。使わなかった年間枠は翌年に繰り越されず、枠は売却した翌年まで戻りません。投資信託は信託報酬などのコストがかかるため、商品選びは手数料も含めて確認してください。制度の詳細は金融庁・国税庁の公式情報でご確認ください。
 
-### 3. ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算
+### 4. ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算
 
 URL: https://neminiss.github.io/jp/tools/furusato-tax/
 
@@ -1491,4 +1620,4 @@ URL: https://neminiss.github.io/jp/tools/furusato-tax/
 - 개인정보처리방침: https://neminiss.github.io/jeolse-etf-hub/privacy.html · https://neminiss.github.io/en/privacy.html · https://neminiss.github.io/jp/privacy.html
 - 이용약관: https://neminiss.github.io/jeolse-etf-hub/terms.html · https://neminiss.github.io/en/terms.html · https://neminiss.github.io/jp/terms.html
 - sitemap: https://neminiss.github.io/jeolse-etf-hub/sitemap.xml · https://neminiss.github.io/sitemap.xml
-- 최종 갱신: 2026-12-22
+- 최종 갱신: 2026-12-23

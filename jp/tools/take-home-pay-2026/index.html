@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手取り計算 2026 シミュレーター｜令和8年分 給与・賞与・社会保険料</title>
+<meta name="description" content="年収・賞与・年齢・都道府県・扶養家族を入れると、2026年（令和8年分）の所得税・住民税・社会保険料（健康保険・子ども・子育て支援金・介護保険・厚生年金・雇用保険）を引いた手取り年額・月額と控除の内訳を計算します。年収300万〜1,200万円の早見表と、令和8年分の基礎控除104万円・給与所得控除最低74万円にも対応。">
+<meta name="keywords" content="手取り計算 2026, 手取り シミュレーター, 手取り 年収500万, 令和8年分 手取り, 社会保険料 2026, 所得税 基礎控除 104万円, 給与所得控除 74万円, 子ども・子育て支援金 0.23%, 協会けんぽ 令和8年度 料率, 手取り 早見表, 年収 手取り 計算, ボーナス 手取り, 40歳 介護保険, 手取り計算 2026 令和8年分">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jp/tools/take-home-pay-2026/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="マネー節税ハブ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="手取り計算 2026 シミュレーター — 令和8年分 給与・賞与・社会保険料">
+<meta property="og:description" content="年収と条件を入れると、2026年（令和8年分）の社会保険料・所得税・住民税を引いた手取り年額・月額と内訳、年収別早見表を表示します。">
+<meta property="og:url" content="https://neminiss.github.io/jp/tools/take-home-pay-2026/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="手取り計算 2026 シミュレーター（令和8年分）">
+<meta name="twitter:description" content="年収500万円・東京都・40歳未満・独身なら手取りは約394万円。社会保険料・所得税・住民税の内訳と年収別早見表つき。登録不要。">
+
+<link rel="alternate" hreflang="ko" href="https://neminiss.github.io/">
+<link rel="alternate" hreflang="en" href="https://neminiss.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://neminiss.github.io/jp/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jp/tools/take-home-pay-2026/#app",
+      "name": "手取り計算 2026 シミュレーター（令和8年分）",
+      "url": "https://neminiss.github.io/jp/tools/take-home-pay-2026/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "TaxCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 対応ブラウザ",
+      "inLanguage": "ja",
+      "isAccessibleForFree": true,
+      "description": "年収・賞与の割合・年齢・都道府県（協会けんぽ令和8年度料率）・扶養家族を入れると、2026年（令和8年分）の社会保険料（健康保険9.85%・子ども・子育て支援金0.23%・介護保険1.62%・厚生年金18.3%・雇用保険0.5%の本人負担分）と、所得税（基礎控除104万円・給与所得控除最低74万円・税率5〜45%×1.021）・住民税（基礎控除43万円・所得割10%・均等割5,000円）を計算し、手取り年額・月額と内訳、年収300万〜1,200万円の早見表を表示します。",
+      "featureList": [
+        "令和8年分の給与所得控除（最低74万円）と所得税の基礎控除（104万円・67万円・62万円）を反映",
+        "2026年度の協会けんぽ健康保険料率（47都道府県、東京都9.85%）と子ども・子育て支援金0.23%（2026年4月分から）",
+        "介護保険料1.62%（40〜64歳）・厚生年金18.3%（標準報酬月額65万円上限）・雇用保険0.5%（令和8年度・本人負担）",
+        "賞与の割合（年収の0〜30%）を入れて月給と賞与の社会保険料を分けて計算",
+        "配偶者控除・扶養控除（一般・特定）と調整控除を反映した所得税・住民税",
+        "手取り年額・月額・手取り率と控除内訳の明細表",
+        "年収300万〜1,200万円の早見表（社会保険料・所得税・住民税・手取り・手取り率）",
+        "JP-05 ショート動画「手取り計算 2026」へのリンク"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+      "dateModified": "2026-12-24",
+      "publisher": {
+        "@type": "Organization",
+        "name": "マネー節税ハブ",
+        "url": "https://neminiss.github.io/jp/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "計算機一覧", "item": "https://neminiss.github.io/jp/" },
+        { "@type": "ListItem", "position": 2, "name": "手取り計算 2026 シミュレーター", "item": "https://neminiss.github.io/jp/tools/take-home-pay-2026/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jp/tools/take-home-pay-2026/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "年収500万円の手取りはいくらですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "東京都（協会けんぽ令和8年度9.85%）・40歳未満・独身・賞与なし・扶養なしの場合、年収500万円の手取りは約394万円（3,942,000円前後、手取り率78.8%、月あたり約32.8万円）です。内訳は社会保険料が約72.3万円（健康保険24.2万円・子ども・子育て支援金0.6万円・厚生年金45.0万円・雇用保険2.5万円）、所得税が約9.2万円（復興特別所得税込み）、住民税が約24.3万円です。給与所得控除は144万円（500万円×20%＋44万円）、所得税の基礎控除は104万円（令和8年分）です。" }
+        },
+        {
+          "@type": "Question",
+          "name": "2026年（令和8年分）の税制改正で手取りはどう変わる？",
+          "acceptedAnswer": { "@type": "Answer", "text": "令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円）に上がり、給与所得控除の最低保障額が65万円から74万円に上がりました（令和8年分・令和9年分に適用）。年収500万円の独身会社員なら所得税が約2.8万円下がります。一方、2026年4月分から子ども・子育て支援金0.23%（本人負担0.115%）が加わり、介護保険料は1.62%（本人0.81%）に上がりました。雇用保険料は令和8年度から本人負担0.5%に下がり、協会けんぽ東京都の健康保険料率は9.91%→9.85%になりました。改正は年末調整（12月）で精算されます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "社会保険料はどうやって計算していますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "会社員（協会けんぽ加入）として、令和8年度の料率をもとに本人負担分だけを計算します。健康保険は都道府県ごとの協会けんぽ料率の半分（東京都9.85%→本人4.925%）、子ども・子育て支援金0.23%（本人0.115%）、介護保険1.62%（40〜64歳、本人0.81%）、厚生年金18.3%（本人9.15%）、雇用保険0.5%（本人、一般の事業）です。月給から標準報酬月額（1万円単位に切り下げ）を求め、厚生年金は標準報酬月額65万円が上限、健康保険・介護・支援金は139万円が上限です。賞与は夏・冬の2回支給として厚生年金は1回150万円、健康保険は年間573万円が上限です。" }
+        },
+        {
+          "@type": "Question",
+          "name": "賞与（ボーナス）があると手取りはどう変わりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "年収が同じでも、賞与の割合が大きいほど毎月の手取りは減り、その分が賞与の支給月に入ります。社会保険料は月給と賞与で別々に計算され、厚生年金は標準報酬月額65万円・標準賞与額1回150万円で頭打ちになるため、年収が同じなら賞与があるほうが社会保険料がわずかに少なくなることがあります。年収500万円で賞与が100万円（2割）なら、賞与のない月の手取りは約25.6万円、賞与月にまとめて約49万円（1回・概算）が入ります。所得税は賞与支給時に源泉徴収され、年末調整で年収全体で精算されます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "40歳を過ぎると手取りはどれくらい減りますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "40歳から64歳までは介護保険料（1.62%、本人0.81%）が健康保険料に上乗せされます。年収500万円・東京都・独身・賞与なしなら、40歳未満の約394万円に対して40〜64歳は約390万円台前半（年約3.4万円減）になります。介護保険料は40歳の誕生日の前日がある月の分から引かれ、65歳になると介護保険は別の制度（第1号被保険者）に移ります。" }
+        },
+        {
+          "@type": "Question",
+          "name": "扶養家族がいると手取りは増えますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "配偶者控除や扶養控除は税金（所得税・住民税）だけを減らし、社会保険料は変わりません。配偶者控除は38万円（70歳以上48万円）、一般の扶養親族（16〜18歳・23〜69歳）は1人38万円、特定扶養親族（19〜22歳）は1人63万円で、住民税ではそれぞれ33万円・33万円・45万円です。年収500万円・40〜64歳で配偶者控除と扶養1人なら手取りは約400万円（独身より約6万円増）になります。15歳以下の子どもは扶養控除の対象外（児童手当の対象）です。" }
+        },
+        {
+          "@type": "Question",
+          "name": "手取りを増やすにはどうすればいいですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "会社員ができる主な方法は、①iDeCo（小規模企業共済等掛金控除。2026年12月改正で会社員・企業年金なしは月62,000円まで）②ふるさと納税（自己負担2,000円で寄附金の一部が所得税・住民税から控除）③医療費控除（10万円を超えた医療費）④新NISAでの運用（運用益が非課税）です。iDeCoの掛金は全額が所得控除になり、年収500万円・月62,000円なら年約11万円の節税になります。ふるさと納税の上限額は年収と家族構成で変わります。このサイトの各シミュレーターで自分の数字を確認できます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "都道府県によって手取りは違いますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "協会けんぽの健康保険料率は都道府県ごとに違い、令和8年度は新潟県9.21%がもっとも低く、佐賀県10.55%がもっとも高いです（東京都9.85%、大阪府10.13%、神奈川県9.92%）。年収500万円・40歳未満・独身で比べると、新潟県と佐賀県で年に約2.8万円の差になります。料率は勤め先の事業所がある都道府県で決まるので、住んでいる場所ではなく会社の所在地を選んでください。健康保険組合に加入している場合は組合ごとに料率が違います。" }
+        },
+        {
+          "@type": "Question",
+          "name": "この計算機に含まれていないものは？",
+          "acceptedAnswer": { "@type": "Answer", "text": "健康保険組合の独自料率、住民税の自治体ごとの差（均等割の上乗せなど）、住民税の調整控除の細かな人的控除差（この計算機は基礎5万円・配偶者5万円・一般扶養5万円・特定扶養18万円で概算）、生命保険料控除・iDeCo・住宅ローン控除などのその他の所得控除（入力欄に合計額を入れてください）、源泉徴収票の社会保険料の端数処理、標準報酬月額の等級表による細かな丸め、賞与が3回以上の場合、退職金・事業所得・給与以外の所得は含んでいません。実際の手取りは給与明細・源泉徴収票・住民税決定通知書で確認してください。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/jp/"><span class="mark" aria-hidden="true">N</span>マネー節税ハブ</a>
+    <nav class="site-nav" aria-label="メイン">
+      <a href="/jp/" aria-current="page">計算機一覧</a>
+      <a href="/jp/tools/take-home-pay-2026/">手取り計算</a>
+      <a href="/jp/tools/nisa-2026/">新NISA</a>
+      <a href="/jp/tools/furusato-tax/">ふるさと納税</a>
+      <a href="/jp/tools/ideco-2026/">iDeCo</a>
+      <a href="/jp/tools/medical-deduction-2026/">医療費控除</a>
+      <a href="/jp/about.html">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="/jp/">計算機一覧</a><span>/</span><span>手取り計算 2026 シミュレーター</span>
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">手取り計算 2026 · 令和8年分 · 協会けんぽ令和8年度料率・国税庁 令和8年分所得税</span>
+      <h1>年収500万円の手取りは、いくら？</h1>
+      <p class="lead">年収・賞与の割合・年齢・都道府県・扶養家族を入れると、<strong>社会保険料</strong>（健康保険・子ども・子育て支援金・介護保険・厚生年金・雇用保険）と<strong>所得税</strong>（基礎控除104万円・給与所得控除最低74万円・復興特別所得税2.1%込み）・<strong>住民税</strong>（所得割10%・均等割5,000円）を引いた<strong>手取り年額・月額</strong>と控除の内訳を計算します。年収300万〜1,200万円の早見表つき。</p>
+      <p style="font-size:0.85rem;color:var(--muted)">制度の数字を確認した日 <strong>2026年12月24日</strong> &middot; 日本円 &middot; 計算はすべてブラウザ内で実行 &middot; <a href="https://youtube.com/shorts/4q8nWjoSHyA" rel="noopener">30秒のショート動画で解説（JP-05）</a></p>
+    </section>
+
+    <aside class="ad-slot" data-ad-slot="top" aria-label="広告">広告</aside>
+
+    <section class="calc" aria-label="手取り計算 2026 シミュレーター">
+      <div class="panel">
+        <h2>年収と条件を入力</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="annual">年収（額面・賞与込み・源泉徴収票の支払金額）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="annual" type="number" min="0" max="50000000" step="100000" value="5000000" inputmode="numeric"></div>
+              <p class="hint">例：年収500万円＝5000000。給与所得控除（最低74万円）を引いて給与所得を出します。</p>
+            </div>
+            <div class="field">
+              <label for="bonusPct">うち賞与（ボーナス）の割合</label>
+              <select id="bonusPct">
+                <option value="0" selected>なし（0%） — 年収を12か月で均等</option>
+                <option value="10">年収の10%</option>
+                <option value="15">年収の15%</option>
+                <option value="20">年収の20%（例：500万円で100万円）</option>
+                <option value="25">年収の25%</option>
+                <option value="30">年収の30%</option>
+              </select>
+              <p class="hint">夏・冬の2回支給として、月給と賞与に分けて社会保険料を計算します。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="ageBracket">年齢</label>
+              <select id="ageBracket">
+                <option value="lt40" selected>40歳未満（介護保険なし）</option>
+                <option value="40to64">40〜64歳（介護保険 1.62%）</option>
+                <option value="ge65">65歳以上（介護保険なし）</option>
+              </select>
+              <p class="hint">40〜64歳は介護保険料（本人0.81%）が健康保険に加わります。</p>
+            </div>
+            <div class="field">
+              <label for="pref">勤め先の都道府県（協会けんぽ 令和8年度）</label>
+              <select id="pref"></select>
+              <p class="hint">健康保険料率は勤め先の事業所がある都道府県で決まります（東京都9.85%）。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="spouse">配偶者控除</label>
+              <select id="spouse">
+                <option value="0" selected>なし（独身・配偶者に所得あり）</option>
+                <option value="380000">配偶者控除 38万円（配偶者の年収103万円以下など）</option>
+                <option value="480000">配偶者控除 48万円（70歳以上の配偶者）</option>
+              </select>
+              <p class="hint">住民税では33万円（70歳以上38万円）で計算します。</p>
+            </div>
+            <div class="field">
+              <label for="other">その他の所得控除（年額・任意）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="other" type="number" min="0" max="20000000" step="10000" value="0" inputmode="numeric"></div>
+              <p class="hint">生命保険料控除・iDeCoの掛金など、所得税・住民税から差し引く控除の合計（概算）。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="depGeneral">扶養親族（16〜18歳・23〜69歳）</label>
+              <select id="depGeneral">
+                <option value="0" selected>0人</option>
+                <option value="1">1人（扶養控除 38万円）</option>
+                <option value="2">2人（76万円）</option>
+                <option value="3">3人（114万円）</option>
+              </select>
+              <p class="hint">住民税では1人33万円。15歳以下の子どもは対象外です。</p>
+            </div>
+            <div class="field">
+              <label for="depSpecific">特定扶養親族（19〜22歳・大学生など）</label>
+              <select id="depSpecific">
+                <option value="0" selected>0人</option>
+                <option value="1">1人（扶養控除 63万円）</option>
+                <option value="2">2人（126万円）</option>
+              </select>
+              <p class="hint">住民税では1人45万円。16〜18歳は「一般」に入れてください。</p>
+            </div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">初期値に戻す</button>
+          </div>
+        </form>
+        <div class="note" style="margin-bottom:0">
+          <p><strong>計算の前提</strong>：会社員（協会けんぽ加入）・給与収入のみ。社会保険料は令和8年度の本人負担分（健康保険は都道府県別協会けんぽ料率の半分、子ども・子育て支援金0.23%の半分、介護保険1.62%の半分、厚生年金18.3%の半分、雇用保険0.5%）。標準報酬月額は月給を1万円単位に切り下げ、厚生年金は65万円・健康保険等は139万円が上限。所得税は令和8年分の給与所得控除（最低74万円）・基礎控除（合計所得489万円以下104万円、655万円以下67万円、2,350万円以下62万円）・税率5〜45%に復興特別所得税2.1%を上乗せ。住民税は所得割10%・基礎控除43万円・調整控除・均等割4,000円＋森林環境税1,000円。社会保険料は2026年度料率を1年分に適用しています。</p>
+        </div>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label" id="headlineLabel">手取り年額（額面 − 社会保険料 − 所得税 − 住民税）</p>
+          <p class="value" id="takeHome">&mdash;</p>
+          <p class="sub" id="takeHomeSub">&mdash;</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">社会保険料</p><p class="v" id="social">&mdash;</p><p class="n" id="socialNote"></p></div>
+          <div class="kpi"><p class="k">所得税（復興特別所得税込み）</p><p class="v" id="incomeTax">&mdash;</p><p class="n" id="incomeNote"></p></div>
+          <div class="kpi"><p class="k">住民税</p><p class="v" id="residentTax">&mdash;</p><p class="n" id="residentNote"></p></div>
+          <div class="kpi"><p class="k">手取り率</p><p class="v" id="netRate">&mdash;</p><p class="n" id="rateNote"></p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </section>
+
+    <h2>手取りの計算内訳</h2>
+    <p>「年収 → 給与所得控除 → 給与所得 → 社会保険料・所得控除 → 課税所得 → 所得税・住民税 → 手取り」の順に計算します。</p>
+    <div class="table-wrap">
+      <table id="breakdownTable">
+        <caption id="breakdownCaption">手取りと控除の内訳（令和8年分）。</caption>
+        <thead>
+          <tr><th scope="col">項目</th><th scope="col" class="num">金額</th></tr>
+        </thead>
+        <tbody id="breakdownBody"></tbody>
+      </table>
+      <p class="note"><span>読み方：</span>年収500万円・東京都・40歳未満・独身・賞与なしなら、給与所得控除144万円（500万円×20%＋44万円）→ 給与所得356万円、社会保険料約72.3万円、所得税の基礎控除104万円を引いた課税所得約179.7万円に5%をかけた所得税約9.2万円（復興特別所得税込み）、住民税は約24.3万円。手取りは<strong>約394万円</strong>（手取り率78.8%、月あたり約32.8万円）です。</p>
+    </div>
+
+    <h2>年収別 手取り早見表（2026年・令和8年分）</h2>
+    <p>都道府県・年齢・賞与の割合・扶養家族・その他の控除は今の入力のまま、年収だけを300万〜1,200万円に変えた場合の目安です。</p>
+    <div class="table-wrap">
+      <table id="incomeTable">
+        <caption id="incomeCaption">年収別の社会保険料・所得税・住民税・手取り（令和8年分）。</caption>
+        <thead>
+          <tr><th scope="col">年収</th><th scope="col" class="num">給与所得</th><th scope="col" class="num">社会保険料</th><th scope="col" class="num">所得税</th><th scope="col" class="num">住民税</th><th scope="col" class="num">手取り</th><th scope="col" class="num">手取り率</th><th scope="col" class="num">月あたり</th></tr>
+        </thead>
+        <tbody id="incomeBody"></tbody>
+      </table>
+      <p class="note"><span>前提：</span>協会けんぽ加入の会社員・給与収入のみ・賞与は入力した割合で夏冬2回・社会保険料は令和8年度料率を1年分に適用。住民税は翌年度（2027年6月から）の額で、均等割5,000円（森林環境税込み）・調整控除を含みます。自治体・健康保険組合・扶養状況で変わります。</p>
+    </div>
+
+    <h2>2026年度（令和8年度）の社会保険料率と税金の控除</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>社会保険料の本人負担分（令和8年度・協会けんぽ）</caption>
+        <thead><tr><th scope="col">項目</th><th scope="col" class="num">料率（労使合計）</th><th scope="col" class="num">本人負担</th><th scope="col">備考</th></tr></thead>
+        <tbody>
+          <tr class="is-key"><td>健康保険（東京都）</td><td class="num">9.85%</td><td class="num">4.925%</td><td>令和8年3月分（4月納付分）から9.91%→9.85%。都道府県別9.21〜10.55%</td></tr>
+          <tr class="is-key"><td>子ども・子育て支援金</td><td class="num">0.23%</td><td class="num">0.115%</td><td>2026年4月分（5月納付分）から新設。賞与にもかかる</td></tr>
+          <tr><td>介護保険（40〜64歳）</td><td class="num">1.62%</td><td class="num">0.81%</td><td>令和8年3月分から1.59%→1.62%</td></tr>
+          <tr><td>厚生年金</td><td class="num">18.3%</td><td class="num">9.15%</td><td>標準報酬月額65万円・標準賞与額1回150万円が上限</td></tr>
+          <tr><td>雇用保険（一般の事業）</td><td class="num">1.35%</td><td class="num">0.5%</td><td>令和8年度は5.5/1,000→5/1,000</td></tr>
+        </tbody>
+      </table>
+      <p class="note"><span>上限：</span>健康保険・介護保険・子ども・子育て支援金は標準報酬月額139万円・標準賞与額は年度累計573万円、厚生年金は標準報酬月額65万円・標準賞与額1回150万円。健康保険組合に加入している場合は料率が異なります。</p>
+    </div>
+
+    <div class="table-wrap" style="margin-top:18px">
+      <table>
+        <caption>令和8年分 給与所得控除と所得税・住民税の基礎控除</caption>
+        <thead><tr><th scope="col">給与等の収入金額</th><th scope="col" class="num">給与所得控除額</th></tr></thead>
+        <tbody>
+          <tr><td>220万円以下</td><td class="num">74万円</td></tr>
+          <tr><td>220万円超〜360万円以下</td><td class="num">収入金額×30%＋8万円</td></tr>
+          <tr><td>360万円超〜660万円以下</td><td class="num">収入金額×20%＋44万円</td></tr>
+          <tr><td>660万円超〜850万円以下</td><td class="num">収入金額×10%＋110万円</td></tr>
+          <tr><td>850万円超</td><td class="num">195万円（上限）</td></tr>
+        </tbody>
+      </table>
+      <p class="note">所得税の基礎控除は合計所得489万円以下104万円・655万円以下67万円・2,350万円以下62万円（令和8年分、令和8年12月1日施行）。住民税の基礎控除は43万円です。給与所得控除の最低額は65万円→74万円に上がりました（令和8年・9年分）。</p>
+    </div>
+
+    <div class="table-wrap" style="margin-top:18px">
+      <table>
+        <caption>所得税の税率（速算表・令和8年分）</caption>
+        <thead><tr><th scope="col">課税所得</th><th scope="col" class="num">税率</th><th scope="col" class="num">控除額</th></tr></thead>
+        <tbody>
+          <tr><td>1,949,000円以下</td><td class="num">5%</td><td class="num">0円</td></tr>
+          <tr><td>1,949,001〜3,299,000円</td><td class="num">10%</td><td class="num">97,500円</td></tr>
+          <tr><td>3,299,001〜6,949,000円</td><td class="num">20%</td><td class="num">427,500円</td></tr>
+          <tr><td>6,949,001〜8,999,000円</td><td class="num">23%</td><td class="num">636,000円</td></tr>
+          <tr><td>8,999,001〜17,999,000円</td><td class="num">33%</td><td class="num">1,536,000円</td></tr>
+          <tr><td>17,999,001〜39,999,000円</td><td class="num">40%</td><td class="num">2,796,000円</td></tr>
+          <tr><td>40,000,000円超</td><td class="num">45%</td><td class="num">4,796,000円</td></tr>
+        </tbody>
+      </table>
+      <p class="note">所得税額 = 課税所得 × 税率 − 控除額（1円未満切り捨て）。これに復興特別所得税2.1%（所得税額×0.021）を上乗せします。住民税は課税所得×10%（所得割）− 調整控除 ＋ 均等割5,000円（4,000円＋森林環境税1,000円）です。</p>
+    </div>
+
+    <div class="prose">
+      <h2>結果の読み方</h2>
+      <h3>1. 手取りは「額面の約8割」— 年収が上がるほど割合は下がる</h3>
+      <p>年収500万円・東京都・40歳未満・独身なら手取りは約394万円（78.8%）。年収300万円では約80%、1,000万円では約73%まで下がります。社会保険料の割合はおよそ15%で大きく変わらない一方、所得税の税率が5%→10%→20%→23%と上がるためです。年収1,000万円で手取り率が下がりにくくなるのは、厚生年金の標準報酬月額が65万円で頭打ちになるからです。</p>
+      <div class="formula">
+        手取り = 年収 − 社会保険料 − 所得税（×1.021）− 住民税<br>
+        給与所得 = 年収 − 給与所得控除（最低74万円）　課税所得 = 給与所得 − 社会保険料 − 基礎控除104万円 − 配偶者・扶養控除<br>
+        所得税 = 課税所得 × 税率 − 控除額（5〜45%）　住民税 = 課税所得（住民税） × 10% − 調整控除 ＋ 均等割5,000円
+      </div>
+      <h3>2. 2026年度（令和8年度）に変わったこと</h3>
+      <p>①所得税の基礎控除が最大104万円に上がり、給与所得控除の最低額が74万円に（令和8年分から、12月の年末調整で精算）。②子ども・子育て支援金0.23%（本人0.115%）が2026年4月分から給与・賞与にかかる。③介護保険料が1.59%→1.62%。④雇用保険料が本人5.5/1,000→5/1,000に下がる。⑤協会けんぽの健康保険料率は東京都9.91%→9.85%（40都道府県で引き下げ）。差し引きすると、年収500万円の独身会社員の手取りは前年より約2万円ほど増える計算です。</p>
+      <h3>3. ショート動画の「手取り392万円」との違い</h3>
+      <p>チャンネルのショート動画（JP-05「年収500万円の手取りは392万円」）は、社会保険料を<strong>年収の15%の概算</strong>（75万円）で計算しています。この計算機は協会けんぽ・厚生年金の実際の料率（東京都・40歳未満で約14.7%）と標準報酬月額・上限で計算するため、年収500万円・東京都・40歳未満・独身・賞与なしでは社会保険料が約72.3万円、<strong>手取りは約394万円</strong>になります。社会保険料を年収の15%で概算すると392万円（手取り率78.4%）になります。どちらも同じ令和8年分の税制（基礎控除104万円・給与所得控除74万円）を使っています。</p>
+      <h3>4. 賞与・年齢・扶養で変わるポイント</h3>
+      <p>賞与の割合が大きいほど毎月の手取りは減りますが、年収が同じなら1年の手取りはほぼ同じです（厚生年金の上限の関係で若干変わります）。40歳になると介護保険料（本人0.81%）で年約3.4万円減ります。配偶者控除・扶養控除は税金だけを下げ、年収500万円・40〜64歳で配偶者と扶養1人なら約6万円の手取り増です。</p>
+      <h3>5. 手取りを増やす制度はこちら</h3>
+      <p>iDeCoの掛金は全額が所得控除になります（<a href="/jp/tools/ideco-2026/">iDeCo 2026 掛金上限・節税シミュレーター</a>）。ふるさと納税は上限の範囲で寄附すれば自己負担2,000円（<a href="/jp/tools/furusato-tax/">ふるさと納税 控除上限額シミュレーター</a>）。医療費が10万円を超えたら医療費控除（<a href="/jp/tools/medical-deduction-2026/">医療費控除 2026 還付金シミュレーター</a>）。運用益を非課税にするなら新NISA（<a href="/jp/tools/nisa-2026/">新NISA 積立・非課税メリット計算機</a>）を確認してください。</p>
+      <p class="source-note">出典：国税庁「令和8年 源泉所得税の改正のあらまし」「令和8年分 年末調整のしかた」、国税庁タックスアンサー No.1410（給与所得控除）・No.1199（基礎控除）・No.2260（所得税の税率）、協会けんぽ「令和8年度都道府県単位保険料率」「介護保険料率」「子ども・子育て支援金率」、厚生労働省「令和8年度 雇用保険料率」、日本年金機構（厚生年金保険料率18.3%）、総務省・地方税法（住民税）。数字は2026年12月24日確認時点です。</p>
+    </div>
+
+    <h2>手取り計算 2026 のよくある質問</h2>
+    <div class="faq">
+      <details>
+        <summary>年収500万円の手取りはいくらですか？</summary>
+        <p>東京都（協会けんぽ令和8年度9.85%）・40歳未満・独身・賞与なし・扶養なしの場合、年収500万円の手取りは約394万円（3,942,000円前後、手取り率78.8%、月あたり約32.8万円）です。内訳は社会保険料が約72.3万円（健康保険24.2万円・子ども・子育て支援金0.6万円・厚生年金45.0万円・雇用保険2.5万円）、所得税が約9.2万円（復興特別所得税込み）、住民税が約24.3万円です。給与所得控除は144万円（500万円×20%＋44万円）、所得税の基礎控除は104万円（令和8年分）です。</p>
+      </details>
+      <details>
+        <summary>2026年（令和8年分）の税制改正で手取りはどう変わる？</summary>
+        <p>令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円）に上がり、給与所得控除の最低保障額が65万円から74万円に上がりました（令和8年分・令和9年分に適用）。年収500万円の独身会社員なら所得税が約2.8万円下がります。一方、2026年4月分から子ども・子育て支援金0.23%（本人負担0.115%）が加わり、介護保険料は1.62%（本人0.81%）に上がりました。雇用保険料は令和8年度から本人負担0.5%に下がり、協会けんぽ東京都の健康保険料率は9.91%→9.85%になりました。改正は年末調整（12月）で精算されます。</p>
+      </details>
+      <details>
+        <summary>社会保険料はどうやって計算していますか？</summary>
+        <p>会社員（協会けんぽ加入）として、令和8年度の料率をもとに本人負担分だけを計算します。健康保険は都道府県ごとの協会けんぽ料率の半分（東京都9.85%→本人4.925%）、子ども・子育て支援金0.23%（本人0.115%）、介護保険1.62%（40〜64歳、本人0.81%）、厚生年金18.3%（本人9.15%）、雇用保険0.5%（本人、一般の事業）です。月給から標準報酬月額（1万円単位に切り下げ）を求め、厚生年金は標準報酬月額65万円が上限、健康保険・介護・支援金は139万円が上限です。賞与は夏・冬の2回支給として厚生年金は1回150万円、健康保険は年間573万円が上限です。</p>
+      </details>
+      <details>
+        <summary>賞与（ボーナス）があると手取りはどう変わりますか？</summary>
+        <p>年収が同じでも、賞与の割合が大きいほど毎月の手取りは減り、その分が賞与の支給月に入ります。社会保険料は月給と賞与で別々に計算され、厚生年金は標準報酬月額65万円・標準賞与額1回150万円で頭打ちになるため、年収が同じなら賞与があるほうが社会保険料がわずかに少なくなることがあります。年収500万円で賞与が100万円（2割）なら、賞与のない月の手取りは約25.6万円、賞与月にまとめて約49万円（1回・概算）が入ります。所得税は賞与支給時に源泉徴収され、年末調整で年収全体で精算されます。</p>
+      </details>
+      <details>
+        <summary>40歳を過ぎると手取りはどれくらい減りますか？</summary>
+        <p>40歳から64歳までは介護保険料（1.62%、本人0.81%）が健康保険料に上乗せされます。年収500万円・東京都・独身・賞与なしなら、40歳未満の約394万円に対して40〜64歳は約390万円台前半（年約3.4万円減）になります。介護保険料は40歳の誕生日の前日がある月の分から引かれ、65歳になると介護保険は別の制度（第1号被保険者）に移ります。</p>
+      </details>
+      <details>
+        <summary>扶養家族がいると手取りは増えますか？</summary>
+        <p>配偶者控除や扶養控除は税金（所得税・住民税）だけを減らし、社会保険料は変わりません。配偶者控除は38万円（70歳以上48万円）、一般の扶養親族（16〜18歳・23〜69歳）は1人38万円、特定扶養親族（19〜22歳）は1人63万円で、住民税ではそれぞれ33万円・33万円・45万円です。年収500万円・40〜64歳で配偶者控除と扶養1人なら手取りは約400万円（独身より約6万円増）になります。15歳以下の子どもは扶養控除の対象外（児童手当の対象）です。</p>
+      </details>
+      <details>
+        <summary>手取りを増やすにはどうすればいいですか？</summary>
+        <p>会社員ができる主な方法は、①iDeCo（小規模企業共済等掛金控除。2026年12月改正で会社員・企業年金なしは月62,000円まで）②ふるさと納税（自己負担2,000円で寄附金の一部が所得税・住民税から控除）③医療費控除（10万円を超えた医療費）④新NISAでの運用（運用益が非課税）です。iDeCoの掛金は全額が所得控除になり、年収500万円・月62,000円なら年約11万円の節税になります。ふるさと納税の上限額は年収と家族構成で変わります。このサイトの各シミュレーターで自分の数字を確認できます。</p>
+      </details>
+      <details>
+        <summary>都道府県によって手取りは違いますか？</summary>
+        <p>協会けんぽの健康保険料率は都道府県ごとに違い、令和8年度は新潟県9.21%がもっとも低く、佐賀県10.55%がもっとも高いです（東京都9.85%、大阪府10.13%、神奈川県9.92%）。年収500万円・40歳未満・独身で比べると、新潟県と佐賀県で年に約2.8万円の差になります。料率は勤め先の事業所がある都道府県で決まるので、住んでいる場所ではなく会社の所在地を選んでください。健康保険組合に加入している場合は組合ごとに料率が違います。</p>
+      </details>
+      <details>
+        <summary>この計算機に含まれていないものは？</summary>
+        <p>健康保険組合の独自料率、住民税の自治体ごとの差（均等割の上乗せなど）、住民税の調整控除の細かな人的控除差（この計算機は基礎5万円・配偶者5万円・一般扶養5万円・特定扶養18万円で概算）、生命保険料控除・iDeCo・住宅ローン控除などのその他の所得控除（入力欄に合計額を入れてください）、源泉徴収票の社会保険料の端数処理、標準報酬月額の等級表による細かな丸め、賞与が3回以上の場合、退職金・事業所得・給与以外の所得は含んでいません。実際の手取りは給与明細・源泉徴収票・住民税決定通知書で確認してください。</p>
+      </details>
+    </div>
+
+    <aside class="ad-slot" data-ad-slot="bottom" aria-label="広告">広告</aside>
+
+    <section class="card" aria-labelledby="related">
+      <h3 id="related" style="margin-top:0">あわせて使う</h3>
+      <p><a href="https://youtube.com/shorts/4q8nWjoSHyA" rel="noopener">ショート動画：手取り計算 2026（年収500万円の手取りは392万円・社会保険料と税金で108万円）</a> — 30秒で制度をまとめました。動画は社会保険料を年収の15%で概算しています。</p>
+      <p><a href="/jp/tools/ideco-2026/">iDeCo 2026 掛金上限・節税シミュレーター</a> — 掛金の所得控除で年間いくら節税になるか、手取りがいくら増えるかを計算。</p>
+      <p><a href="/jp/tools/furusato-tax/">ふるさと納税 控除上限額シミュレーター</a> — 年収と家族構成から、自己負担2,000円で済む寄附の上限額を計算。</p>
+      <p><a href="/jp/tools/medical-deduction-2026/">医療費控除 2026 還付金シミュレーター</a> — 医療費15万円で税金が約1万円戻る。10万円の壁とセルフメディケーション税制の比較。</p>
+      <p><a href="/jp/tools/nisa-2026/">新NISA 積立・非課税メリット計算機（2026）</a> — 年360万円・生涯1,800万円の非課税枠で税金がいくら0円になるか計算。</p>
+      <p><a href="/jp/">計算機一覧へ</a> · <a href="/jp/about.html">このサイトについて</a></p>
+    </section>
+  </div>
+</main>
+
+<noscript><p style="max-width:1100px;margin:18px auto;padding:12px 18px;border:1px solid #d7dce5;border-radius:10px;font-size:0.9rem">この計算機を使うにはJavaScriptが必要です。ブラウザでJavaScriptを有効にすると、入力に合わせて自動で計算します。</p></noscript>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="サイト情報">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/about.html">このサイトについて</a>
+      <a href="/jp/privacy.html">プライバシーポリシー</a>
+      <a href="/jp/terms.html">利用規約</a>
+      <a href="mailto:deathyo3@gmail.com">お問い合わせ</a>
+      <a href="https://neminiss.github.io/en/" hreflang="en" lang="en">English</a>
+      <a href="https://neminiss.github.io/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <p class="disclaimer">数字は、令和8年分の国税庁の税制（基礎控除104万円・給与所得控除最低74万円）、協会けんぽ令和8年度料率、厚生労働省令和8年度雇用保険料率をもとにした目安です。個別の税務・労務の助言ではなく、実際の手取りは勤め先の健康保険・標準報酬月額・自治体によって変わります。給与明細・源泉徴収票・住民税決定通知書でご確認ください。</p>
+    <p>&copy; 2026 マネー節税ハブ. 計算はブラウザ内で実行されます。</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var root = document.documentElement;
+  function $(id) { return document.getElementById(id); }
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function yen(n, d) {
+    n = isFinite(n) ? n : 0;
+    d = d === undefined ? 0 : d;
+    var neg = n < 0;
+    var s = Math.abs(n).toFixed(d);
+    var parts = s.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-¥" : "¥") + parts.join(".");
+  }
+  function man(n) {
+    var v = n / 10000;
+    var r = Math.round(v * 10) / 10;
+    return "¥" + r.toLocaleString("en-US") + "万";
+  }
+  function pct(r, d) { return (r * 100).toFixed(d === undefined ? 1 : d) + "%"; }
+
+  /* 協会けんぽ 令和8年度 都道府県単位保険料率（労使合計 %） */
+  var PREFS = [
+    ["北海道", 10.28], ["青森県", 9.85], ["岩手県", 9.51], ["宮城県", 10.10], ["秋田県", 10.01], ["山形県", 9.75], ["福島県", 9.50],
+    ["茨城県", 9.52], ["栃木県", 9.82], ["群馬県", 9.68], ["埼玉県", 9.67], ["千葉県", 9.73], ["東京都", 9.85], ["神奈川県", 9.92],
+    ["新潟県", 9.21], ["富山県", 9.59], ["石川県", 9.70], ["福井県", 9.71], ["山梨県", 9.55], ["長野県", 9.63], ["岐阜県", 9.80],
+    ["静岡県", 9.61], ["愛知県", 9.93], ["三重県", 9.77], ["滋賀県", 9.88], ["京都府", 9.89], ["大阪府", 10.13], ["兵庫県", 10.12],
+    ["奈良県", 9.91], ["和歌山県", 10.06], ["鳥取県", 9.86], ["島根県", 9.94], ["岡山県", 10.05], ["広島県", 9.78], ["山口県", 10.15],
+    ["徳島県", 10.24], ["香川県", 10.02], ["愛媛県", 9.98], ["高知県", 10.05], ["福岡県", 10.11], ["佐賀県", 10.55], ["長崎県", 10.06],
+    ["熊本県", 10.08], ["大分県", 10.08], ["宮崎県", 9.77], ["鹿児島県", 10.13], ["沖縄県", 9.44]
+  ];
+  var TOKYO_INDEX = 12;
+
+  var RATES = {
+    shien: 0.23,        /* 子ども・子育て支援金 労使合計 %（2026年4月分から） */
+    kaigo: 1.62,        /* 介護保険 労使合計 %（令和8年度） */
+    nenkin: 18.3,       /* 厚生年金 労使合計 % */
+    koyo: 0.5,          /* 雇用保険 本人負担・一般の事業 %（令和8年度） */
+    kenkoMaxMonthly: 1390000,
+    nenkinMaxMonthly: 650000,
+    kenkoMaxBonusYear: 5730000,
+    nenkinMaxBonusOnce: 1500000,
+    kyuyoMin: 740000,
+    kisoIncome: [
+      { max: 4890000, val: 1040000 },
+      { max: 6550000, val: 670000 },
+      { max: 23500000, val: 620000 },
+      { max: Infinity, val: 620000 }
+    ],
+    kisoResident: 430000,
+    seido: 10000,
+    shotokuWariRate: 0.10,
+    kintou: 5000 /* 均等割4,000円＋森林環境税1,000円 */
+  };
+
+  /* 令和8年分 所得税の速算表 */
+  var INCOME_BRACKETS = [
+    { max: 1949000, rate: 0.05, ded: 0 },
+    { max: 3299000, rate: 0.10, ded: 97500 },
+    { max: 6949000, rate: 0.20, ded: 427500 },
+    { max: 8999000, rate: 0.23, ded: 636000 },
+    { max: 17999000, rate: 0.33, ded: 1536000 },
+    { max: 39999000, rate: 0.40, ded: 2796000 },
+    { max: Infinity, rate: 0.45, ded: 4796000 }
+  ];
+
+  function pickIncomeBracket(taxable) {
+    for (var i = 0; i < INCOME_BRACKETS.length; i++) {
+      if (taxable <= INCOME_BRACKETS[i].max) return INCOME_BRACKETS[i];
+    }
+    return INCOME_BRACKETS[INCOME_BRACKETS.length - 1];
+  }
+
+  /* 令和8年分 給与所得控除 */
+  function salaryDeduction(income) {
+    if (income <= 2200000) return Math.min(income, RATES.kyuyoMin);
+    if (income <= 3600000) return income * 0.30 + 80000;
+    if (income <= 6600000) return income * 0.20 + 440000;
+    if (income <= 8500000) return income * 0.10 + 1100000;
+    return 1950000;
+  }
+
+  function salaryIncome(income) {
+    return Math.max(0, income - salaryDeduction(income));
+  }
+
+  function basicDeductionIncome(totalIncome) {
+    for (var i = 0; i < RATES.kisoIncome.length; i++) {
+      if (totalIncome <= RATES.kisoIncome[i].max) return RATES.kisoIncome[i].val;
+    }
+    return RATES.kisoIncome[RATES.kisoIncome.length - 1].val;
+  }
+
+  /* 社会保険料（本人負担分・年額） */
+  function socialInsurance(o) {
+    var bonus = o.annual * o.bonusPct / 100;
+    var monthlyPay = (o.annual - bonus) / 12;
+    var stdMonthly = Math.floor(monthlyPay / 10000) * 10000;
+    if (stdMonthly < 58000) stdMonthly = 58000;
+    if (stdMonthly > RATES.kenkoMaxMonthly) stdMonthly = RATES.kenkoMaxMonthly;
+
+    var bonusFloor = Math.floor(bonus / 1000) * 1000;
+    var kenkoBonusBase = Math.min(bonusFloor, RATES.kenkoMaxBonusYear);
+    var nenkinBonusOnce = Math.min(Math.floor(bonus / 2 / 1000) * 1000, RATES.nenkinMaxBonusOnce);
+    var nenkinBonusBase = nenkinBonusOnce * 2;
+
+    var kenkoBase = stdMonthly * 12 + kenkoBonusBase;
+    var nenkinBase = Math.min(stdMonthly, RATES.nenkinMaxMonthly) * 12 + nenkinBonusBase;
+
+    var prefIdx = clamp(Math.round(o.pref), 0, PREFS.length - 1);
+    var kenkoRate = PREFS[prefIdx][1] / 100 / 2;
+    var shienRate = RATES.shien / 100 / 2;
+    var kaigoRate = o.ageBracket === "40to64" ? RATES.kaigo / 100 / 2 : 0;
+    var nenkinRate = RATES.nenkin / 100 / 2;
+
+    var kenko = kenkoBase * kenkoRate;
+    var shien = kenkoBase * shienRate;
+    var kaigo = kenkoBase * kaigoRate;
+    var nenkin = nenkinBase * nenkinRate;
+    var koyo = o.annual * RATES.koyo / 100;
+
+    var total = Math.floor(kenko + shien + kaigo + nenkin + koyo + 1e-6);
+    return {
+      bonus: bonus, monthlyPay: monthlyPay, stdMonthly: stdMonthly,
+      kenko: Math.floor(kenko + 1e-6), shien: Math.floor(shien + 1e-6), kaigo: Math.floor(kaigo + 1e-6),
+      nenkin: Math.floor(nenkin + 1e-6), koyo: Math.floor(koyo + 1e-6),
+      total: total, prefName: PREFS[prefIdx][0], prefRate: PREFS[prefIdx][1], kenkoRate: kenkoRate
+    };
+  }
+
+  function calc(o) {
+    var annual = Math.max(0, o.annual);
+    var sd = salaryDeduction(annual);
+    var si = salaryIncome(annual);
+    var soc = socialInsurance({
+      annual: annual, bonusPct: o.bonusPct, ageBracket: o.ageBracket, pref: o.pref
+    });
+
+    var spouseIncome = o.spouse || 0;
+    var spouseResident = spouseIncome >= 480000 ? 380000 : (spouseIncome >= 380000 ? 330000 : 0);
+    var depGenIncome = 380000 * o.depGeneral;
+    var depSpecIncome = 630000 * o.depSpecific;
+    var depGenResident = 330000 * o.depGeneral;
+    var depSpecResident = 450000 * o.depSpecific;
+    var other = Math.max(0, o.other);
+
+    /* 所得税 */
+    var kiso = basicDeductionIncome(si);
+    var taxableIncome = Math.max(0, si - soc.total - kiso - spouseIncome - depGenIncome - depSpecIncome - other);
+    taxableIncome = Math.floor(taxableIncome);
+    var br = pickIncomeBracket(taxableIncome);
+    var incomeTaxBase = Math.floor(taxableIncome * br.rate - br.ded + 1e-4);
+    if (incomeTaxBase < 0) incomeTaxBase = 0;
+    var fukko = Math.floor(incomeTaxBase * 0.021 + 1e-6);
+    var incomeTaxTotal = incomeTaxBase + fukko;
+
+    /* 住民税 */
+    var taxableResident = Math.max(0, si - soc.total - RATES.kisoResident - spouseResident - depGenResident - depSpecResident - other);
+    taxableResident = Math.floor(taxableResident);
+    var diffHuman = 50000 + (spouseIncome > 0 ? 50000 : 0) + 50000 * o.depGeneral + 180000 * o.depSpecific;
+    var adjust;
+    if (si <= 2000000) adjust = Math.floor(Math.min(diffHuman, taxableResident) * 0.05);
+    else adjust = Math.max(2500, Math.floor(diffHuman * 0.05));
+    var shotokuWariRaw = Math.max(0, taxableResident * RATES.shotokuWariRate - adjust);
+    var shotokuWari = Math.floor(shotokuWariRaw / 100) * 100;
+    var residentTotal = shotokuWari + RATES.kintou;
+
+    var takeHome = annual - soc.total - incomeTaxTotal - residentTotal;
+    var takeHomeMonthly = takeHome / 12;
+
+    return {
+      annual: annual, salaryDeduction: sd, salaryIncome: si, social: soc,
+      basicDeduction: kiso, spouseDeduction: spouseIncome, depGeneralDeduction: depGenIncome, depSpecificDeduction: depSpecIncome,
+      otherDeduction: other, taxableIncome: taxableIncome, bracket: br, incomeTaxBase: incomeTaxBase,
+      fukko: fukko, incomeTaxTotal: incomeTaxTotal,
+      residentBasic: RATES.kisoResident, residentSpouse: spouseResident, residentDepGen: depGenResident, residentDepSpec: depSpecResident,
+      taxableResident: taxableResident, humanDiff: diffHuman, adjust: adjust, shotokuWari: shotokuWari, kintou: RATES.kintou,
+      residentTotal: residentTotal, takeHome: takeHome, takeHomeMonthly: takeHomeMonthly,
+      netRate: annual > 0 ? takeHome / annual : 0,
+      totalBurden: soc.total + incomeTaxTotal + residentTotal
+    };
+  }
+
+  function buildPrefSelect() {
+    var sel = $("pref");
+    if (!sel) return;
+    var html = "";
+    for (var i = 0; i < PREFS.length; i++) {
+      html += '<option value="' + i + '"' + (i === TOKYO_INDEX ? " selected" : "") + ">" + PREFS[i][0] + "（" + PREFS[i][1].toFixed(2) + "%）</option>";
+    }
+    sel.innerHTML = html;
+  }
+
+  function readForm() {
+    return {
+      annual: Math.max(0, num($("annual").value)),
+      bonusPct: clamp(num($("bonusPct").value), 0, 100),
+      ageBracket: $("ageBracket").value,
+      pref: parseInt($("pref").value, 10) || TOKYO_INDEX,
+      spouse: num($("spouse").value),
+      depGeneral: parseInt($("depGeneral").value, 10) || 0,
+      depSpecific: parseInt($("depSpecific").value, 10) || 0,
+      other: Math.max(0, num($("other").value))
+    };
+  }
+
+  function brow(label, value, total) {
+    return '<div class="brow' + (total ? " total" : "") + '"><span class="k">' + label + '</span><span class="v">' + value + "</span></div>";
+  }
+  function trow(label, value, cls) {
+    return "<tr" + (cls ? ' class="' + cls + '"' : "") + '><th scope="row">' + label + '</th><td class="num">' + value + "</td></tr>";
+  }
+
+  function render() {
+    var p = readForm();
+    var r = calc(p);
+
+    $("takeHome").textContent = yen(r.takeHome);
+    $("takeHomeSub").textContent = "年収 " + yen(r.annual) + " · 月あたり約 " + yen(Math.round(r.takeHomeMonthly)) +
+      " · 手取り率 " + pct(r.netRate, 1) + " · " + r.social.prefName + "（協会けんぽ " + r.social.prefRate.toFixed(2) + "%）" +
+      (p.bonusPct > 0 ? " · 賞与" + p.bonusPct + "%" : "");
+
+    $("social").textContent = yen(r.social.total);
+    $("socialNote").textContent = "健康保険 " + yen(r.social.kenko) + " · 支援金 " + yen(r.social.shien) +
+      (r.social.kaigo > 0 ? " · 介護 " + yen(r.social.kaigo) : "") + " · 厚生年金 " + yen(r.social.nenkin) + " · 雇用 " + yen(r.social.koyo);
+    $("incomeTax").textContent = yen(r.incomeTaxTotal);
+    $("incomeNote").textContent = "課税所得 " + yen(r.taxableIncome) + " × " + pct(r.bracket.rate, 0) + " − " + yen(r.bracket.ded) + " ＋復興2.1%";
+    $("residentTax").textContent = yen(r.residentTotal);
+    $("residentNote").textContent = "所得割 " + yen(r.shotokuWari) + "（調整控除 " + yen(r.adjust) + "）＋均等割 " + yen(r.kintou);
+    $("netRate").textContent = pct(r.netRate, 1);
+    $("rateNote").textContent = "額面のうち手元に残る割合 · 負担合計 " + yen(r.totalBurden);
+
+    var bd = "";
+    bd += brow("年収（額面）", yen(r.annual));
+    bd += brow("社会保険料", "−" + yen(r.social.total));
+    bd += brow("所得税（復興特別所得税込み）", "−" + yen(r.incomeTaxTotal));
+    bd += brow("住民税", "−" + yen(r.residentTotal));
+    bd += brow("手取り年額", yen(r.takeHome), true);
+    $("breakdown").innerHTML = bd;
+
+    var vEl = $("verdict");
+    var vt = "";
+    var rate = r.netRate;
+    if (r.annual <= 0) {
+      vt = "年収を入力してください。";
+      vEl.className = "verdict";
+    } else {
+      vt = "<strong>手取りは " + yen(r.takeHome) + "（月あたり約 " + yen(Math.round(r.takeHomeMonthly)) + "、手取り率 " + pct(rate, 1) + "）。</strong>";
+      vt += "年収のうち " + yen(r.totalBurden) + " が引かれます（社会保険料 " + pct(r.social.total / r.annual, 1) + "、所得税 " + pct(r.incomeTaxTotal / r.annual, 1) + "、住民税 " + pct(r.residentTotal / r.annual, 1) + "）。";
+      vt += r.social.kaigo > 0 ? "40〜64歳の介護保険料（本人0.81%）が含まれています。" : "";
+      if (p.bonusPct > 0) vt += "賞与は年 " + yen(r.social.bonus) + "（2回に分けて支給）として計算しました。";
+      if (p.spouse > 0 || p.depGeneral > 0 || p.depSpecific > 0) vt += "配偶者・扶養控除で所得税・住民税が軽くなっています。";
+      vt += "節税は iDeCo・ふるさと納税・医療費控除・新NISA でも確認できます。";
+      vEl.className = "verdict " + (rate >= 0.75 ? "good" : (rate >= 0.68 ? "warn" : "bad"));
+    }
+    vEl.innerHTML = vt;
+
+    /* breakdown table */
+    var t = "";
+    t += trow("年収（額面）", yen(r.annual), "is-key");
+    t += trow("給与所得控除", "−" + yen(r.salaryDeduction));
+    t += trow("給与所得", yen(r.salaryIncome));
+    t += trow("健康保険（" + r.social.prefName + " 本人 " + pct(r.social.kenkoRate, 3) + "）", "−" + yen(r.social.kenko));
+    t += trow("子ども・子育て支援金（本人 0.115%）", "−" + yen(r.social.shien));
+    t += trow("介護保険（40〜64歳・本人 0.81%）", r.social.kaigo > 0 ? "−" + yen(r.social.kaigo) : "対象外");
+    t += trow("厚生年金（本人 9.15%）", "−" + yen(r.social.nenkin));
+    t += trow("雇用保険（本人 0.5%）", "−" + yen(r.social.koyo));
+    t += trow("社会保険料 合計", "−" + yen(r.social.total), "is-key");
+    t += trow("標準報酬月額（月給 " + yen(Math.round(r.social.monthlyPay)) + " から）", yen(r.social.stdMonthly));
+    t += trow("所得税の基礎控除", "−" + yen(r.basicDeduction));
+    if (r.spouseDeduction > 0) t += trow("配偶者控除", "−" + yen(r.spouseDeduction));
+    if (r.depGeneralDeduction > 0) t += trow("扶養控除（一般）", "−" + yen(r.depGeneralDeduction));
+    if (r.depSpecificDeduction > 0) t += trow("扶養控除（特定）", "−" + yen(r.depSpecificDeduction));
+    if (r.otherDeduction > 0) t += trow("その他の所得控除", "−" + yen(r.otherDeduction));
+    t += trow("課税所得（所得税）", yen(r.taxableIncome));
+    t += trow("所得税（" + pct(r.bracket.rate, 0) + "・控除 " + yen(r.bracket.ded) + "）", yen(r.incomeTaxBase));
+    t += trow("復興特別所得税（2.1%）", yen(r.fukko));
+    t += trow("所得税 合計", "−" + yen(r.incomeTaxTotal));
+    t += trow("住民税の基礎控除", "−" + yen(r.residentBasic));
+    t += trow("課税所得（住民税）", yen(r.taxableResident));
+    t += trow("住民税 所得割（10%）", yen(r.shotokuWari));
+    t += trow("調整控除", "−" + yen(r.adjust));
+    t += trow("均等割（4,000円＋森林環境税1,000円）", yen(r.kintou));
+    t += trow("住民税 合計", "−" + yen(r.residentTotal));
+    t += trow("手取り年額", yen(r.takeHome), "is-key");
+    t += trow("手取り月額（年額÷12・平均）", yen(Math.round(r.takeHomeMonthly)));
+    $("breakdownBody").innerHTML = t;
+    $("breakdownCaption").textContent = "手取りと控除の内訳 — 年収 " + yen(r.annual) + " · " + r.social.prefName + " · " +
+      (p.ageBracket === "lt40" ? "40歳未満" : (p.ageBracket === "40to64" ? "40〜64歳" : "65歳以上")) +
+      (p.bonusPct > 0 ? " · 賞与" + p.bonusPct + "%" : " · 賞与なし");
+
+    /* income table 300万〜1200万 */
+    var ib = "";
+    for (var inc = 3000000; inc <= 12000000; inc += 1000000) {
+      var q = {};
+      for (var k in p) { if (Object.prototype.hasOwnProperty.call(p, k)) q[k] = p[k]; }
+      q.annual = inc;
+      var rr = calc(q);
+      var cur = Math.abs(inc - r.annual) < 500000;
+      ib += "<tr" + (cur ? ' class="is-selected"' : "") + "><td>" + yen(inc) + (cur ? "（近い）" : "") + "</td>" +
+        '<td class="num">' + yen(rr.salaryIncome) + "</td>" +
+        '<td class="num">' + yen(rr.social.total) + "</td>" +
+        '<td class="num">' + yen(rr.incomeTaxTotal) + "</td>" +
+        '<td class="num">' + yen(rr.residentTotal) + "</td>" +
+        '<td class="num"><strong>' + yen(rr.takeHome) + "</strong></td>" +
+        '<td class="num">' + pct(rr.netRate, 1) + "</td>" +
+        '<td class="num">' + yen(Math.round(rr.takeHomeMonthly)) + "</td></tr>";
+    }
+    $("incomeBody").innerHTML = ib;
+    $("incomeCaption").textContent = "年収別 手取り早見表（令和8年分） — " + r.social.prefName + " · " +
+      (p.ageBracket === "lt40" ? "40歳未満" : (p.ageBracket === "40to64" ? "40〜64歳" : "65歳以上")) +
+      " · 賞与" + p.bonusPct + "%" + (p.spouse > 0 ? " · 配偶者控除あり" : "") +
+      (p.depGeneral + p.depSpecific > 0 ? " · 扶養" + (p.depGeneral + p.depSpecific) + "人" : "") + "。";
+  }
+
+  window.TEDORI = {
+    PREFS: PREFS,
+    RATES: RATES,
+    INCOME_BRACKETS: INCOME_BRACKETS,
+    pickIncomeBracket: pickIncomeBracket,
+    salaryDeduction: salaryDeduction,
+    salaryIncome: salaryIncome,
+    basicDeductionIncome: basicDeductionIncome,
+    socialInsurance: socialInsurance,
+    calc: calc,
+    readForm: readForm,
+    render: render
+  };
+
+  buildPrefSelect();
+  var form = $("calcForm");
+  if (form) {
+    form.addEventListener("input", render);
+    form.addEventListener("change", render);
+  }
+  var resetBtn = $("resetBtn");
+  if (resetBtn) resetBtn.addEventListener("click", function () { setTimeout(render, 0); });
+
+  render();
+})();
+</script>
+</body>
+</html>

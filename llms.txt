@@ -1,12 +1,12 @@
 # 절세·금융 계산기 허브 (neminiss.github.io)
 
-> 2026·2027년 한국 세법·금융 기준으로 주택 매수 vs 전세·월세 순자산·손익분기(취득세·중개수수료·주담대 이자·보유세·월세 세액공제·기회비용), 2027년 양도소득세(조정대상지역 다주택 중과 한시 완화·10년 거주 1주택 양도소득 기본공제 2,500만원·2028년 장기거주 소득공제 개편), 실업급여(구직급여) 수령액·소정급여일수, 12월 주택용 전기요금 누진제·슈퍼유저 요금, 퇴직금·퇴직소득세, 전세보증금 반환 지연이자·소송비용, 자동차세 2기분·연납, 상속세 공제와 세율, 국가건강검진 대상·검진비, 프리랜서 3.3% vs 사업자 종합소득세, 연말정산 환급액, 부동산 중개수수료·취득세, 증여세, 주담대·전세 대환 손익과 스트레스 DSR, 실손보험 4·5세대 전환, 연봉 실수령액, 전세 vs 월세, 국민연금, 자동차보험 마일리지, 월배당 ETF 세후 수익과 건강보험 피부양자 판정, RIA·ISA 절세를 가입·설치 없이 무료로 계산하는 웹 도구 모음입니다. 모든 계산은 방문자의 브라우저에서만 실행되며 입력값이 서버로 전송·저장되지 않습니다. 결과는 참고용 추정값이고 세무·법률·투자 자문이 아닙니다.
+> 2026·2027년 한국 세법·금융 기준으로 종합부동산세(종부세)와 농어촌특별세(1세대 1주택 12억·부부 공동명의 각 9억·2027년 개정 14억·비율 하한 70%·세율 인상), 주택 매수 vs 전세·월세 순자산·손익분기(취득세·중개수수료·주담대 이자·보유세·월세 세액공제·기회비용), 2027년 양도소득세(조정대상지역 다주택 중과 한시 완화·10년 거주 1주택 양도소득 기본공제 2,500만원·2028년 장기거주 소득공제 개편), 실업급여(구직급여) 수령액·소정급여일수, 12월 주택용 전기요금 누진제·슈퍼유저 요금, 퇴직금·퇴직소득세, 전세보증금 반환 지연이자·소송비용, 자동차세 2기분·연납, 상속세 공제와 세율, 국가건강검진 대상·검진비, 프리랜서 3.3% vs 사업자 종합소득세, 연말정산 환급액, 부동산 중개수수료·취득세, 증여세, 주담대·전세 대환 손익과 스트레스 DSR, 실손보험 4·5세대 전환, 연봉 실수령액, 전세 vs 월세, 국민연금, 자동차보험 마일리지, 월배당 ETF 세후 수익과 건강보험 피부양자 판정, RIA·ISA 절세를 가입·설치 없이 무료로 계산하는 웹 도구 모음입니다. 모든 계산은 방문자의 브라우저에서만 실행되며 입력값이 서버로 전송·저장되지 않습니다. 결과는 참고용 추정값이고 세무·법률·투자 자문이 아닙니다.
 
 ## 사이트 지도
 - [루트 허브](https://neminiss.github.io/): 한국어 계산기와 English tools로 가는 목록.
-- [절세ETF허브 — 한국어 계산기 대문](https://neminiss.github.io/jeolse-etf-hub/): 계산기 22종 + 허브 안 계산기 3종.
-- [English tools 대문](https://neminiss.github.io/en/): 글로벌 툴 12종.
-- [日本語 マネー節税ハブ 대문](https://neminiss.github.io/jp/): 일본어 계산기 4종(新NISA·ふるさと納税·iDeCo·医療費控除).
+- [절세ETF허브 — 한국어 계산기 대문](https://neminiss.github.io/jeolse-etf-hub/): 계산기 23종 + 허브 안 계산기 3종.
+- [English tools 대문](https://neminiss.github.io/en/): 글로벌 툴 13종.
+- [日本語 マネー節税ハブ 대문](https://neminiss.github.io/jp/): 일본어 계산기 5종(新NISA·ふるさと納税·iDeCo·医療費控除·手取り計算).
 
 ## 허브 페이지 안 계산기 3종 (한국어)
 
@@ -14,8 +14,9 @@
 - [ISA vs 일반계좌 세후 수익률 비교기](https://neminiss.github.io/jeolse-etf-hub/#calculators): 같은 투자금·수익률·기간이라도 ISA(비과세 한도 200만/400만원 + 초과분 9.9% 분리과세)와 일반계좌(배당·이자 15.4%)의 세후 결과가 달라집니다. 두 계좌의 세후 수익과 차액을 나란히 보여줍니다.
 - [배당·이자 금융소득 & 건보료 체크기](https://neminiss.github.io/jeolse-etf-hub/#calculators): 연간 이자·배당소득과 금융소득 외 소득을 넣으면 금융소득종합과세 기준(2,000만원)과 건강보험료·피부양자 판정 기준선(소득 2,000만원·재산 5.4억)에 걸리는지 확인합니다.
 
-## 한국어 계산기 22종
+## 한국어 계산기 23종
 
+- [2026·2027 종합부동산세(종부세) 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/comprehensive-real-estate-tax/): 주택 공시가격 합계·주택 수·거주 여부·연령·보유·거주기간으로 2026년 귀속 종합부동산세와 농어촌특별세를 계산합니다. 1세대 1주택 12억·그 외 9억·부부 공동명의 각 9억 공제, 공정시장가액비율 60%, 재산세 중복분 공제, 고령자·장기보유 세액공제(합산 최대 80%), 세부담 상한 150%, 2027년 개정(거주 1세대 1주택 14억·비거주 12억·공정시장가액비율 하한 70%·세율 인상·거주기간 세액공제·한도 800만원)을 반영하고 부부 공동명의 vs 단독명의, 2026 vs 2027, 공시가격별 종부세를 비교합니다.
 - [2026·2027 주택 매수 vs 전세·월세 순자산 비교 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/): 매매가·자기자본·주담대 금리·전세보증금·월세·집값 상승률·기회수익률을 넣으면 2026년 취득세(표준세율 1~3%·조정대상지역 2주택 8%·3주택 12%)와 매매 중개수수료, 주담대 원리금, 보유세·관리비, 전세대출 이자, 월세 세액공제(17%·15%, 연 1,000만원 한도)까지 반영해 매수·전세·월세의 거주기간별 최종 순자산과 손익분기 연수를 비교합니다.
 - [2027 양도소득세 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/): 양도가액·취득가액·필요경비·보유·거주기간·주택 수로 2027년 양도소득세와 지방소득세를 계산합니다. 조정대상지역 다주택 중과 한시 완화(2027년 2주택 +5%p·3주택 +10%p, 2028년 +10/+15%p, 2029년 +20/+30%p), 1세대 1주택 비과세 12억과 고가주택 과세 비율, 장기보유특별공제(표2 최대 80%)와 2028년 장기거주 소득공제 개편, 10년 이상 거주·30억 이하 1주택 양도소득 기본공제 2,500만원, 2026~2029년 양도 시기별 세액 비교까지 보여 줍니다.
 - [2026·2027 실업급여 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/unemployment-benefit/): 이직일·최근 3개월 임금·나이·고용보험 가입기간으로 2026년 구직급여(실업급여) 1일 수령액(상한 68,100원·하한 66,048원)과 소정급여일수 120~270일, 총 예상 수령액을 계산하고 2027년 하한 68,480원·12개월 수급기간까지 보여 줍니다.
@@ -41,6 +42,7 @@
 
 ## English tools
 
+- [Roth IRA Growth & Income Limit Calculator 2026–2027](https://neminiss.github.io/en/tools/roth-ira/): US Roth IRA growth and income limit calculator for 2026–2027 — IRS Notice 2025-67 / 2026-66 limits ($7,500 plus $1,100 age 50+ catch-up), MAGI phase-out (single/HoH $153,000–$168,000 in 2026 and $158,000–$173,000 in 2027; MFJ $242,000–$252,000 / $250,000–$260,000; MFS $0–$10,000), allowed contribution after the phase-out, projected tax-free balance at retirement, and a Roth vs Traditional IRA vs taxable brokerage comparison, plus backdoor Roth and the pro-rata rule.
 - [401(k) Growth & Employer Match Calculator 2026–2027](https://neminiss.github.io/en/tools/401k-retirement/): US 401(k) growth and employer match projection for 2026–2027 — salary, age, contribution rate, employer match, return and expense ratio in; projected balance, employer match, fee drag, year-by-year growth and Traditional vs Roth out, applying IRS Notice 2025-67 / 2026-66 limits ($24,500 / $25,500 deferral, $8,000 / $8,500 catch-up, $11,250 / $11,750 ages 60–63, $72,000 / $75,000 annual additions, $360,000 / $375,000 compensation).
 - [Mortgage Payment Calculator 2026–2027](https://neminiss.github.io/en/tools/mortgage-payment/): US monthly mortgage payment from home price, down payment, rate and term — principal and interest, property tax, insurance, PMI (ending at 78% LTV) and HOA, plus total interest, a year-by-year amortization schedule, extra-payment savings, 15 vs 30 year comparison and the 2026–2027 FHFA conforming loan limits ($832,750 / $855,400, ceiling $1,283,100).
 - [Capital Gains Tax Calculator 2026–2027](https://neminiss.github.io/en/tools/capital-gains-tax/): US long-term and short-term capital gains tax for 2026 and 2027 — the 0%, 15% and 20% brackets stacked on ordinary income, the 3.8% net investment income tax, state tax, and what the same gain would cost if sold short-term instead.
@@ -54,8 +56,9 @@
 - [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/): LTV:CAC, CAC payback in months, break-even customers and Rule of 40 from MRR, margin, churn and CAC, with 2026 SaaS benchmarks.
 - [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/): What Etsy actually keeps per sale in 2026 (listing, transaction, processing, Offsite Ads), profit per order, and the order volume where your own Shopify store becomes cheaper.
 
-## 日本語ツール (4종)
+## 日本語ツール (5종)
 
+- [手取り計算 2026 シミュレーター｜令和8年分 給与・賞与・社会保険料](https://neminiss.github.io/jp/tools/take-home-pay-2026/): 2026年（令和8年分）の手取り計算。年収・賞与の割合・年齢・都道府県（協会けんぽ令和8年度・東京9.85%）・扶養家族から、社会保険料（健康保険・子ども・子育て支援金0.23%・介護保険1.62%（40〜64歳）・厚生年金18.3%・雇用保険0.5%の本人負担分、標準報酬月額65万円・139万円上限）と、所得税（基礎控除104万円・67万円・62万円、給与所得控除最低74万円、税率5〜45%×1.021）・住民税（基礎控除43万円・所得割10%・均等割5,000円・調整控除）を引き、手取り年額・月額と控除の内訳、年収300万〜1,200万円の早見表を表示します。年収500万円・東京都・40歳未満・独身で約394万円。
 - [医療費控除 2026 還付金シミュレーター｜10万円の壁・セルフメディケーション比較](https://neminiss.github.io/jp/tools/medical-deduction-2026/): 2026年（令和8年分）の医療費控除（支払った医療費−保険金などの補てん−min(10万円, 総所得金額等の5%)、最高200万円）と、所得税（令和8年分の基礎控除104万円・給与所得控除最低74万円、税率5〜45%×1.021）・住民税10%で戻る税金を計算し、セルフメディケーション税制（12,000円超・上限88,000円・選択適用）と得な方を比較。年収別・医療費別の還付金早見表と対象・対象外の医療費一覧つき。
 - [iDeCo 2026 掛金上限・節税シミュレーター｜月6.2万円・年22万円の節税](https://neminiss.github.io/jp/tools/ideco-2026/): 2026年12月1日施行のiDeCo改正（会社員・企業年金なしの掛金上限 月2.3万円→6.2万円、自営業など第1号 月6.8万円→7.5万円、企業年金ありは合計6.2万円、第3号は月2.3万円、第5号新設・加入可能年齢70歳未満）を反映し、加入区分・掛金・年収から、掛金の所得控除による年間節税額（所得税率×1.021＋住民税10%）と手取りの実質負担、30年運用の運用益非課税メリット、改正前後の上限表・掛金別・年収別早見表を表示します。
 - [新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円](https://neminiss.github.io/jp/tools/nisa-2026/): 2026年の新NISA（つみたて投資枠 年120万円・成長投資枠 年240万円・年間投資枠 年360万円・生涯非課税保有限度額 1,800万円、うち成長投資枠 1,200万円）で毎月積み立てた場合の評価額と、課税口座との差額（税率20.315%の税金が0円になる節税メリット）、年ごとの推移、枠の残りを計算します。
@@ -67,4 +70,4 @@
 - [이용약관](https://neminiss.github.io/jeolse-etf-hub/terms.html): 결과의 성격(참고용 추정값)과 책임 범위.
 - [전체 문서(llms-full.txt)](https://neminiss.github.io/llms-full.txt): 계산기별 입력 항목과 자주 묻는 질문·답 전체.
 
-최종 갱신: 2026-12-23 · 문의: deathyo3@gmail.com
+최종 갱신: 2026-12-24 · 문의: deathyo3@gmail.com

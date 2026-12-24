@@ -157,6 +157,8 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--surface-2);
 .partner-card p { margin: 0 0 12px; }
 .partner-card p:last-child { margin-bottom: 0; }
 .partner-card .disclosure { font-size: 0.78rem; line-height: 1.5; color: var(--muted); margin: 14px 0 0; max-width: 72ch; }
+.partner-card .promo-note { margin: 0 0 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); }
+.partner-card .btn { white-space: normal; line-height: 1.45; }
 
 /* ---------- breadcrumbs ---------- */
 .crumbs { font-size: 0.85rem; color: var(--muted); padding: 18px 0 0; }

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贈与税 2026 計算機｜暦年課税と相続時精算課税（2,500万円）を比較</title>
+<meta name="description" content="2026年（令和8年）の贈与税を計算。暦年課税は基礎控除110万円と特例税率・一般税率の速算表、相続時精算課税は年110万円の基礎控除と特別控除2,500万円・超過分一律20%。同じ贈与額で2つの制度の税額を並べて比較し、1,000万円の一括贈与（暦年177万円・相続時精算0円）や申告期限も確認できます。">
+<meta name="keywords" content="贈与税 計算機, 贈与税 2026, 贈与税 暦年課税, 相続時精算課税, 特別控除 2500万円, 贈与税 速算表, 基礎控除 110万円, 特例税率, 一般税率, 贈与税 シミュレーター, 1000万円 一括贈与, 贈与税 申告期限, 生前贈与 加算 7年, 相続時精算課税 20%">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jp/tools/gift-tax-2026/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="マネー節税ハブ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="贈与税 2026 計算機 — 暦年課税と相続時精算課税（2,500万円）を比較">
+<meta property="og:description" content="基礎控除110万円・特例税率/一般税率の速算表と、年110万円の基礎控除＋特別控除2,500万円・一律20%の相続時精算課税を並べて計算。1,000万円の一括贈与は暦年課税177万円・相続時精算課税0円。">
+<meta property="og:url" content="https://neminiss.github.io/jp/tools/gift-tax-2026/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="贈与税 2026 計算機｜暦年課税 vs 相続時精算課税">
+<meta name="twitter:description" content="2026年の贈与税。基礎控除110万円・特例税率10〜55%の暦年課税と、特別控除2,500万円・一律20%の相続時精算課税を同じ贈与額で比較。">
+
+<link rel="alternate" hreflang="ko" href="https://neminiss.github.io/">
+<link rel="alternate" hreflang="en" href="https://neminiss.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://neminiss.github.io/jp/">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jp/tools/gift-tax-2026/#app",
+      "name": "贈与税 2026 計算機（暦年課税 vs 相続時精算課税）",
+      "url": "https://neminiss.github.io/jp/tools/gift-tax-2026/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "TaxCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 対応ブラウザ",
+      "inLanguage": "ja",
+      "isAccessibleForFree": true,
+      "description": "2026年（令和8年）の贈与税を計算。暦年課税は基礎控除110万円と速算表（特例贈与財産用：受贈者がその年の1月1日現在18歳以上の直系卑属で直系尊属から受けた場合10〜55%、一般贈与財産用：それ以外10〜55%）、相続時精算課税は年110万円の基礎控除（令和6年1月1日以後の贈与）と累計2,500万円の特別控除、超えた分に一律20%を適用し、同じ贈与額で2つの制度の贈与税額と相続財産への加算額を比較します。",
+      "featureList": [
+        "暦年課税：基礎控除110万円、特例税率（18歳以上・直系尊属から）と一般税率の速算表10〜55%、課税価格は1,000円未満切り捨て・税額は100円未満切り捨て",
+        "相続時精算課税：年110万円の基礎控除（令和6年1月1日以後の贈与）＋特別控除2,500万円（贈与者ごと・累計）、超過分に一律20%、これまでに使った特別控除額を入力して残額を計算",
+        "相続時精算課税の対象判定：贈与者60歳以上・受贈者18歳以上（贈与年の1月1日現在）・直系尊属から直系卑属（推定相続人または孫）へ",
+        "同じ贈与額で暦年課税（特例税率・一般税率）と相続時精算課税の税額を並べて比較し、差額と相続財産に加算される金額を表示",
+        "贈与額別の早見表（100万円〜5,000万円）と、暦年課税・相続時精算課税の制度比較表、速算表",
+        "1,000万円の一括贈与の例：暦年課税（特例税率）177万円・相続時精算課税0円（相続財産に890万円を加算）",
+        "生前贈与の相続財産加算期間（令和8年12月31日までの相続は3年以内、令和9〜12年は経過措置、令和13年以降7年以内）と申告期限（翌年2月1日〜3月15日）",
+        "JP-07 ショート動画「贈与税 2026（1,000万円の一括贈与、暦年課税なら177万円・相続時精算課税なら0円）」へのリンク"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+      "dateModified": "2026-12-26",
+      "publisher": {
+        "@type": "Organization",
+        "name": "マネー節税ハブ",
+        "url": "https://neminiss.github.io/jp/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "計算機一覧", "item": "https://neminiss.github.io/jp/" },
+        { "@type": "ListItem", "position": 2, "name": "贈与税 2026 計算機（暦年課税 vs 相続時精算課税）", "item": "https://neminiss.github.io/jp/tools/gift-tax-2026/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jp/tools/gift-tax-2026/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026年（令和8年）の贈与税はいくらからかかりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "暦年課税では、1年間（1月1日〜12月31日）に贈与でもらった財産の価額の合計額から基礎控除額110万円を引き、残額（基礎控除後の課税価格）に速算表の税率を掛けて贈与税を計算します。年間110万円以下なら贈与税はかからず、申告も不要です。令和6年1月1日以後の贈与で相続時精算課税を選んでいる場合も、年110万円の基礎控除があり、110万円以下なら申告は不要です（ごく少額の暦年課税の贈与は別に年110万円まで可能です）。" }
+        },
+        {
+          "@type": "Question",
+          "name": "暦年課税の税率（特例税率と一般税率）はどう違いますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "贈与を受けた年の1月1日現在で18歳以上の人が、直系尊属（父母・祖父母など）から贈与を受けた財産には特例税率（特例贈与財産用）を使います。基礎控除後の課税価格が200万円以下10%、400万円以下15%（控除10万円）、600万円以下20%（控除30万円）、1,000万円以下30%（控除90万円）、1,500万円以下40%（控除190万円）、3,000万円以下45%（控除265万円）、4,500万円以下50%（控除415万円）、4,500万円超55%（控除640万円）です。それ以外（配偶者・兄弟間、18歳未満の子など）は一般税率（一般贈与財産用）で、200万円以下10%から3,000万円超55%（控除400万円）まで、控除額が特例税率より小さくなります。" }
+        },
+        {
+          "@type": "Question",
+          "name": "相続時精算課税とはどんな制度ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "その年の1月1日現在で60歳以上の父母・祖父母などから、18歳以上の子・孫など（直系卑属の推定相続人または孫）への贈与について、贈与者ごとに選択できる制度です。1年間の贈与額から年110万円の基礎控除（令和6年1月1日以後の贈与）と、累計2,500万円の特別控除を引き、超えた分に一律20%の贈与税がかかります。贈与時に払った贈与税は、贈与者が亡くなったときの相続税から控除され、控除しきれない分は還付されます。一度選択した贈与者からの贈与は、その後すべて相続時精算課税になり、暦年課税へ戻すことはできません。" }
+        },
+        {
+          "@type": "Question",
+          "name": "1,000万円を一括で贈与すると贈与税はいくらですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "親から18歳以上の子へ1,000万円を一括贈与した場合、暦年課税（特例税率）は (1,000万円 − 110万円) = 890万円 × 30% − 90万円 = 177万円です。一般税率なら 890万円 × 40% − 125万円 = 231万円です。相続時精算課税を選ぶと、課税価格890万円から特別控除2,500万円を引いて0円です（ただし基礎控除後の890万円は贈与者の相続時に相続財産へ加算され、相続税で精算します）。" }
+        },
+        {
+          "@type": "Question",
+          "name": "暦年課税と相続時精算課税はどちらが得ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "贈与時の税額だけを見れば、1,000万円の一括贈与のように相続時精算課税の特別控除2,500万円枠を使える場合は0円になり得ます。ただし相続時精算課税は、贈与額から基礎控除110万円を引いた残額がすべて贈与者の相続財産に加算され、相続税で精算されます（相続税の基礎控除や税率は相続人・相続財産しだいです）。暦年課税は、相続開始前の一定期間の贈与が相続財産に加算されます（令和8年12月31日までの相続は3年以内、令和13年1月1日以後の相続は7年以内）。相続財産の規模や相続人の構成で結論が変わるため、2つの制度の税額と加算額を並べて確認してください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "贈与税の申告期限はいつですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "贈与税の申告期間は、贈与を受けた年の翌年2月1日から3月15日までです。2026年（令和8年）分なら2027年2月1日〜3月15日です。暦年課税はその年の贈与額が基礎控除110万円を超える場合に申告します。相続時精算課税を初めて選ぶ年は「相続時精算課税選択届出書」と戸籍の謄本などを、贈与税の申告書に添付して提出します（贈与額が110万円を超える場合）。特例税率の適用を受け、基礎控除後の課税価格が300万円を超えるときは、受贈者の戸籍の謄本なども添付します。" }
+        },
+        {
+          "@type": "Question",
+          "name": "生前贈与の加算期間（相続前何年分）はどうなっていますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "暦年課税で贈与した財産は、相続開始前の一定期間に贈与された分が相続財産に加算されます（相続税法第19条）。令和5年度改正で3年から7年に延長され、令和8年12月31日までの相続は従来どおり3年以内、令和9年1月1日〜令和12年12月31日の相続は2024年（令和6年）1月1日以後の贈与が対象で延長分（相続前4〜7年）は合計100万円を控除、令和13年1月1日以後の相続は7年以内です。相続時精算課税では、年110万円の基礎控除以内の贈与は相続財産に加算されません。" }
+        },
+        {
+          "@type": "Question",
+          "name": "住宅取得等資金・教育資金・結婚子育て資金の非課税は使えますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "住宅取得等資金の贈与の非課税は令和8年12月31日までの贈与が対象で、省エネ等住宅は1,000万円、一般住宅は500万円まで贈与税がかかりません（2027年1月1日以後の延長・拡充は令和9年度税制改正大綱に盛り込まれていますが、2026年12月時点で法案は未成立です）。教育資金の一括贈与の非課税は令和8年3月31日で新規受付が終了しました。結婚・子育て資金の一括贈与は令和9年3月31日までです。これらは暦年課税の基礎控除110万円とは別枠の特例です。" }
+        },
+        {
+          "@type": "Question",
+          "name": "この計算機に含まれないものは？",
+          "acceptedAnswer": { "@type": "Answer", "text": "相続税の本則計算（相続財産・法定相続人・相続税の速算表）、相続時精算課税を選んだ場合の相続税額と贈与税額の精算・還付の計算、一般贈与財産と特例贈与財産を両方受けた場合の按分計算、配偶者控除・配偶者間の居住用不動産の2,000万円控除、住宅取得等資金・教育資金・結婚子育て資金の非課税、農地・事業承継の納税猶予、非上場株式の評価、遺産分割・数次相続は含んでいません。相続時精算課税の判定は「贈与者60歳以上・受贈者18歳以上・直系尊属から直系卑属」の概略で、実際の申告は税務署・税理士に確認してください。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/jp/"><span class="mark" aria-hidden="true">N</span>マネー節税ハブ</a>
+    <nav class="site-nav" aria-label="メイン">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/tools/gift-tax-2026/" aria-current="page">贈与税</a>
+      <a href="/jp/tools/housing-loan-deduction-2026/">住宅ローン控除</a>
+      <a href="/jp/tools/take-home-pay-2026/">手取り計算</a>
+      <a href="/jp/tools/nisa-2026/">新NISA</a>
+      <a href="/jp/tools/furusato-tax/">ふるさと納税</a>
+      <a href="/jp/tools/ideco-2026/">iDeCo</a>
+      <a href="/jp/tools/medical-deduction-2026/">医療費控除</a>
+      <a href="/jp/about.html">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="/jp/">計算機一覧</a><span>/</span><span>贈与税 2026 計算機（暦年課税 vs 相続時精算課税）</span>
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">贈与税 2026 · 暦年課税（基礎控除110万円）vs 相続時精算課税（特別控除2,500万円）· 国税庁基準</span>
+      <h1>贈与税 2026 — 同じ贈与額で、暦年課税と相続時精算課税を並べて比較</h1>
+      <p class="lead">贈与額・贈与者・受贈者の年齢を入れると、<strong>暦年課税（基礎控除110万円・特例税率／一般税率の速算表10〜55%）</strong>と、<strong>相続時精算課税（年110万円の基礎控除＋特別控除2,500万円・超過分は一律20%）</strong>の贈与税額を並べて計算します。1,000万円の一括贈与なら、暦年課税（特例税率）は<strong>177万円</strong>、相続時精算課税は<strong>0円</strong>（基礎控除後の890万円は相続財産に加算）。どちらが有利かを、相続財産への加算額・申告期限・手続きとあわせて確認できます。</p>
+      <p style="font-size:0.85rem;color:var(--muted)">制度の数字を確認した日 <strong>2026年12月26日</strong> &middot; 日本円 &middot; 計算はすべてブラウザ内で実行 &middot; <a href="https://youtube.com/shorts/BIzazhtJsAI" rel="noopener">30秒のショート動画で解説（JP-07）</a></p>
+    </section>
+
+    <aside class="ad-slot" data-ad-slot="top" aria-label="広告">広告</aside>
+
+    <section class="calc" aria-label="贈与税 2026 計算機">
+      <div class="panel">
+        <h2>贈与の条件を入力</h2>
+        <form id="calcForm" onsubmit="return false">
+          <div class="grid cols-2" style="gap:12px">
+            <div class="field">
+              <label for="gift">贈与額（2026年中に贈与を受けた財産の価額）</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="gift" type="number" min="0" max="10000000000" step="100000" value="10000000" inputmode="numeric"></div>
+              <p class="hint">例：1,000万円＝10000000。同じ年にもらった財産は合算します。相続時精算課税は特定贈与者ごとに分けて計算します。</p>
+            </div>
+            <div class="field">
+              <label for="relation">贈与者との関係</label>
+              <select id="relation">
+                <option value="lineal" selected>直系尊属（父母・祖父母など）から</option>
+                <option value="other">それ以外（配偶者・兄弟・親族・他人）から</option>
+              </select>
+              <p class="hint">直系尊属から18歳以上の子・孫へは特例税率、それ以外は一般税率。相続時精算課税は直系尊属から直系卑属（推定相続人または孫）への贈与が対象です。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="ageAdult">受贈者の年齢（贈与年の1月1日現在）</label>
+              <select id="ageAdult">
+                <option value="yes" selected>18歳以上</option>
+                <option value="no">18歳未満</option>
+              </select>
+              <p class="hint">18歳未満は一般税率になり、特例税率・相続時精算課税の対象外です。</p>
+            </div>
+            <div class="field">
+              <label for="donor60">贈与者の年齢（贈与年の1月1日現在）</label>
+              <select id="donor60">
+                <option value="yes" selected>60歳以上</option>
+                <option value="no">60歳未満</option>
+              </select>
+              <p class="hint">相続時精算課税は贈与者が60歳以上であることが条件です（暦年課税には年齢制限なし）。</p>
+            </div>
+          </div>
+
+          <div class="grid cols-2" style="gap:12px;margin-top:12px">
+            <div class="field">
+              <label for="usedSpecial">これまでに使った相続時精算課税の特別控除額</label>
+              <div class="input-wrap"><span class="prefix">¥</span><input id="usedSpecial" type="number" min="0" max="25000000" step="100000" value="0" inputmode="numeric"></div>
+              <p class="hint">特別控除は2,500万円が累計の限度額。同じ贈与者から過去に使った分を入れると残額で計算します（初めてなら0）。</p>
+            </div>
+            <div class="field">
+              <label>この計算に含まれないもの</label>
+              <p class="hint" style="margin:0">相続税の本則計算と精算・還付、一般と特例の両方を受けた場合の按分、配偶者控除、居住用不動産の2,000万円控除、住宅取得等資金・教育資金・結婚子育て資金の非課税、納税猶予、非上場株式の評価。</p>
+            </div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px">
+            <button class="btn secondary" type="reset" id="resetBtn">初期値に戻す</button>
+          </div>
+        </form>
+        <div class="note" style="margin-bottom:0">
+          <p><strong>計算の前提</strong>：暦年課税＝（贈与額 − 基礎控除110万円）を1,000円未満切り捨て → 速算表の税率を掛けて控除額を引き、100円未満切り捨て。相続時精算課税＝（贈与額 − 年110万円の基礎控除）を1,000円未満切り捨て → 特別控除の残額（2,500万円 − 使用済み）を引いた残り × 20%（100円未満切り捨て）。相続時精算課税の基礎控除は令和6年1月1日以後の贈与から適用されます。</p>
+        </div>
+      </div>
+
+      <div class="panel results" aria-live="polite">
+        <div class="headline">
+          <p class="label" id="headlineLabel">贈与税額（暦年課税・基礎控除110万円）</p>
+          <p class="value" id="keiTax">&mdash;</p>
+          <p class="sub" id="keiSub">&mdash;</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><p class="k">基礎控除後の課税価格</p><p class="v" id="kpiTaxable">&mdash;</p><p class="n" id="kpiTaxableNote"></p></div>
+          <div class="kpi"><p class="k">適用した速算表</p><p class="v" id="kpiRate">&mdash;</p><p class="n" id="kpiRateNote"></p></div>
+          <div class="kpi"><p class="k">相続時精算課税の贈与税</p><p class="v" id="kpiSozoku">&mdash;</p><p class="n" id="kpiSozokuNote"></p></div>
+          <div class="kpi"><p class="k">相続財産への加算額</p><p class="v" id="kpiAdd">&mdash;</p><p class="n" id="kpiAddNote"></p></div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </section>
+
+    <h2>贈与額別 早見表（2026年・基礎控除110万円）</h2>
+    <p>贈与額ごとに、暦年課税（特例税率・一般税率）と相続時精算課税（特別控除の残額を使用）の贈与税額を比べた表です。相続時精算課税は「贈与者60歳以上・受贈者18歳以上・直系尊属から」の条件を満たす場合の金額です。</p>
+    <div class="table-wrap">
+      <table id="giftTable">
+        <caption id="giftCaption">贈与額別の贈与税額。</caption>
+        <thead>
+          <tr><th scope="col">贈与額</th><th scope="col" class="num">暦年課税（特例税率）</th><th scope="col" class="num">暦年課税（一般税率）</th><th scope="col" class="num">相続時精算課税</th></tr>
+        </thead>
+        <tbody id="giftBody"></tbody>
+      </table>
+      <p class="note"><span>読み方：</span>暦年課税は贈与額から基礎控除110万円を引き、1,000円未満を切り捨てた課税価格に速算表を適用します。相続時精算課税は基礎控除110万円と特別控除の残額を引いた残りに20%を掛けます。相続時精算課税の列は、特別控除の残額があと2,500万円ある前提（使用済み額は入力値）です。</p>
+    </div>
+
+    <h2>贈与税の速算表（暦年課税・令和8年4月1日現在法令）</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>特例贈与財産用（特例税率）— 受贈者が贈与年の1月1日現在18歳以上で、直系尊属（父母・祖父母など）から受けた財産</caption>
+        <thead><tr><th scope="col">基礎控除後の課税価格</th><th scope="col" class="num">特例税率</th><th scope="col" class="num">控除額</th></tr></thead>
+        <tbody>
+          <tr><td>200万円以下</td><td class="num">10%</td><td class="num">—</td></tr>
+          <tr><td>200万円超 400万円以下</td><td class="num">15%</td><td class="num">10万円</td></tr>
+          <tr><td>400万円超 600万円以下</td><td class="num">20%</td><td class="num">30万円</td></tr>
+          <tr class="is-key"><td>600万円超 1,000万円以下</td><td class="num">30%</td><td class="num">90万円</td></tr>
+          <tr><td>1,000万円超 1,500万円以下</td><td class="num">40%</td><td class="num">190万円</td></tr>
+          <tr><td>1,500万円超 3,000万円以下</td><td class="num">45%</td><td class="num">265万円</td></tr>
+          <tr><td>3,000万円超 4,500万円以下</td><td class="num">50%</td><td class="num">415万円</td></tr>
+          <tr><td>4,500万円超</td><td class="num">55%</td><td class="num">640万円</td></tr>
+        </tbody>
+      </table>
+      <p class="note">出典：国税庁タックスアンサー No.4408「贈与税の計算と税率（暦年課税）」（令和8年4月1日現在法令等）。</p>
+    </div>
+
+    <div class="table-wrap" style="margin-top:18px">
+      <table>
+        <caption>一般贈与財産用（一般税率）— それ以外（兄弟間・夫婦間、18歳未満の子・孫など）</caption>
+        <thead><tr><th scope="col">基礎控除後の課税価格</th><th scope="col" class="num">一般税率</th><th scope="col" class="num">控除額</th></tr></thead>
+        <tbody>
+          <tr><td>200万円以下</td><td class="num">10%</td><td class="num">—</td></tr>
+          <tr><td>200万円超 300万円以下</td><td class="num">15%</td><td class="num">10万円</td></tr>
+          <tr><td>300万円超 400万円以下</td><td class="num">20%</td><td class="num">25万円</td></tr>
+          <tr><td>400万円超 600万円以下</td><td class="num">30%</td><td class="num">65万円</td></tr>
+          <tr><td>600万円超 1,000万円以下</td><td class="num">40%</td><td class="num">125万円</td></tr>
+          <tr><td>1,000万円超 1,500万円以下</td><td class="num">45%</td><td class="num">175万円</td></tr>
+          <tr><td>1,500万円超 3,000万円以下</td><td class="num">50%</td><td class="num">250万円</td></tr>
+          <tr><td>3,000万円超</td><td class="num">55%</td><td class="num">400万円</td></tr>
+        </tbody>
+      </table>
+      <p class="note">一般贈与財産と特例贈与財産の両方を受けた年は、合計額を基にそれぞれの税率で計算した税額を財産の割合で按分して合計します（この計算機では片方のみを想定）。</p>
+    </div>
+
+    <h2>暦年課税と相続時精算課税の比較</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>2026年（令和8年分）の贈与税 — 2つの課税方式</caption>
+        <thead><tr><th scope="col">項目</th><th scope="col">暦年課税</th><th scope="col">相続時精算課税</th></tr></thead>
+        <tbody>
+          <tr><td>対象者</td><td>だれでも（贈与者・受贈者の年齢制限なし）</td><td>贈与者が1月1日現在60歳以上、受贈者が18歳以上で、贈与者の直系卑属（推定相続人または孫）</td></tr>
+          <tr class="is-key"><td>基礎控除（毎年）</td><td>110万円</td><td>110万円（令和6年1月1日以後の贈与から）</td></tr>
+          <tr class="is-key"><td>特別控除</td><td>なし</td><td>2,500万円（贈与者ごと・累計）</td></tr>
+          <tr><td>税率</td><td>速算表（特例税率・一般税率）10〜55%</td><td>特別控除を超えた分に一律20%</td></tr>
+          <tr><td>相続時の扱い</td><td>相続開始前3年以内（令和8年12月31日までの相続）→ 経過措置 → 令和13年以降は7年以内の贈与を相続財産に加算</td><td>基礎控除後の贈与額を相続財産に加算し、相続税で精算（納めた贈与税は相続税から控除・還付）</td></tr>
+          <tr><td>申告</td><td>年間110万円超で申告（翌年2月1日〜3月15日）</td><td>初回に選択届出書。110万円超で申告（翌年2月1日〜3月15日）</td></tr>
+          <tr><td>選択の変更</td><td>—</td><td>一度選ぶと、その贈与者からの贈与は暦年課税に戻せない</td></tr>
+        </tbody>
+      </table>
+      <p class="note">出典：国税庁タックスアンサー No.4103「相続時精算課税の選択」・No.4408「贈与税の計算と税率（暦年課税）」、国税庁「令和8年分 贈与税の申告のしかた」、相続税法第19条・第21条の9〜第21条の13。令和8年度税制改正では暦年課税・相続時精算課税の基本ルールの変更はありません。</p>
+    </div>
+
+    <div class="prose">
+      <h2>結果の読み方</h2>
+      <h3>1. 暦年課税は「基礎控除110万円を引いた残り」に速算表</h3>
+      <p>1年間（1月1日〜12月31日）に贈与でもらった財産の価額を合計し、基礎控除110万円を引いた残額（基礎控除後の課税価格）に税率を掛け、控除額を引きます。贈与を受けた年の1月1日現在18歳以上の人が直系尊属（父母・祖父母など）から受けたときは特例税率、それ以外は一般税率です。課税価格は1,000円未満を切り捨て（国税通則法第118条・相続税法基本通達21の2-5）、税額は100円未満を切り捨てます（国税通則法第119条）。年間110万円以下なら贈与税は0円で、申告も不要です。</p>
+      <div class="formula">
+        暦年課税の贈与税 = 基礎控除後の課税価格（1,000円未満切り捨て）× 税率 − 控除額（100円未満切り捨て）<br>
+        例：1,000万円を18歳以上の子へ →（1,000万円 − 110万円）× 30% − 90万円 = 177万円<br>
+        例：500万円を18歳以上の子へ →（500万円 − 110万円）× 15% − 10万円 = 48万5,000円
+      </div>
+      <h3>2. 相続時精算課税は「年110万円の基礎控除＋累計2,500万円の特別控除」</h3>
+      <p>60歳以上の父母・祖父母などから18歳以上の子・孫などへの贈与で、贈与者ごとに選択します。令和6年1月1日以後の贈与から、暦年課税の基礎控除とは別に年110万円の基礎控除が使え、そのうえで累計2,500万円の特別控除を引いた残りに一律20%がかかります。1,000万円の一括贈与なら 1,000万円 − 110万円 = 890万円 が特別控除2,500万円に収まり、贈与税は0円です。ただし基礎控除後の890万円は贈与者の相続時に相続財産へ加算され、相続税の計算に含まれます（納めた贈与税があった場合は相続税から控除され、引ききれなければ還付）。</p>
+      <div class="formula">
+        相続時精算課税の贈与税 = max(0, （贈与額 − 110万円）− 特別控除の残額（2,500万円 − 使用済み）) × 20%<br>
+        例：1,000万円 →（890万円 − 2,500万円）＜ 0 → 0円・相続財産への加算額 890万円<br>
+        例：3,500万円 → 3,390万円 − 2,500万円 = 890万円 × 20% = 178万円
+      </div>
+      <h3>3. どちらが有利か — 贈与時の税額と相続時の加算をセットで見る</h3>
+      <p>贈与時の税額だけを見ると、相続時精算課税は2,500万円の枠を使い切るまで0円にできます。一方で、基礎控除後の贈与額は相続時にそのまま相続財産に加算され、相続税の基礎控除（3,000万円＋600万円×法定相続人の数）や税率しだいで相続税が増えることがあります。暦年課税は、相続開始前の一定期間（令和8年12月31日までの相続は3年以内、令和13年1月1日以後の相続は7年以内）の贈与が相続財産に加算されます。年110万円以下の贈与を長く続けるなら、相続時精算課税の基礎控除内の贈与は加算されない一方、一度選ぶと暦年課税に戻せない点に注意が必要です。相続財産の規模・相続人の構成・贈与の期間を踏まえて選んでください。</p>
+      <h3>4. 申告期限と手続き</h3>
+      <p>贈与税の申告期間は贈与を受けた年の翌年2月1日〜3月15日で、2026年分は2027年2月1日〜3月15日です。暦年課税は年間110万円を超えると申告が必要で、特例税率の適用を受けて基礎控除後の課税価格が300万円を超えるときは受贈者の戸籍の謄本なども添付します。相続時精算課税を初めて選ぶ年は「相続時精算課税選択届出書」を提出し、110万円を超える年は贈与税の申告書とあわせて提出します。期限を過ぎると選択自体ができません。</p>
+      <h3>5. ショート動画（JP-07）との関係</h3>
+      <p>チャンネルのショート動画「【贈与税 2026】1,000万円の一括贈与、暦年課税なら177万円・相続時精算課税なら0円｜特別控除2,500万円」は、このシミュレーターの初期値と同じ条件です。贈与額を変えると、暦年課税の税額と相続時精算課税の税額がどう変わるかをそのまま確認できます。</p>
+      <p class="source-note">出典：国税庁タックスアンサー No.4408「贈与税の計算と税率（暦年課税）」・No.4103「相続時精算課税の選択」（いずれも令和8年4月1日現在法令等）・No.4152「相続時精算課税の計算例」、国税庁「令和8年分 贈与税の申告のしかた」、国税庁「財産をもらったとき」、相続税法第19条・第21条の9〜第21条の13、国税通則法第118条・第119条、財務省「令和8年度税制改正の大綱」、令和9年度税制改正大綱（2026年12月18日・与党）。数字は2026年12月26日確認時点です。</p>
+    </div>
+
+    <h2>贈与税 2026 のよくある質問</h2>
+    <div class="faq">
+      <details>
+        <summary>2026年（令和8年）の贈与税はいくらからかかりますか？</summary>
+        <p>暦年課税では、1年間（1月1日〜12月31日）に贈与でもらった財産の価額の合計額から基礎控除額110万円を引き、残額（基礎控除後の課税価格）に速算表の税率を掛けて贈与税を計算します。年間110万円以下なら贈与税はかからず、申告も不要です。令和6年1月1日以後の贈与で相続時精算課税を選んでいる場合も、年110万円の基礎控除があり、110万円以下なら申告は不要です（ごく少額の暦年課税の贈与は別に年110万円まで可能です）。</p>
+      </details>
+      <details>
+        <summary>暦年課税の税率（特例税率と一般税率）はどう違いますか？</summary>
+        <p>贈与を受けた年の1月1日現在で18歳以上の人が、直系尊属（父母・祖父母など）から贈与を受けた財産には特例税率（特例贈与財産用）を使います。基礎控除後の課税価格が200万円以下10%、400万円以下15%（控除10万円）、600万円以下20%（控除30万円）、1,000万円以下30%（控除90万円）、1,500万円以下40%（控除190万円）、3,000万円以下45%（控除265万円）、4,500万円以下50%（控除415万円）、4,500万円超55%（控除640万円）です。それ以外（配偶者・兄弟間、18歳未満の子など）は一般税率（一般贈与財産用）で、200万円以下10%から3,000万円超55%（控除400万円）まで、控除額が特例税率より小さくなります。</p>
+      </details>
+      <details>
+        <summary>相続時精算課税とはどんな制度ですか？</summary>
+        <p>その年の1月1日現在で60歳以上の父母・祖父母などから、18歳以上の子・孫など（直系卑属の推定相続人または孫）への贈与について、贈与者ごとに選択できる制度です。1年間の贈与額から年110万円の基礎控除（令和6年1月1日以後の贈与）と、累計2,500万円の特別控除を引き、超えた分に一律20%の贈与税がかかります。贈与時に払った贈与税は、贈与者が亡くなったときの相続税から控除され、控除しきれない分は還付されます。一度選択した贈与者からの贈与は、その後すべて相続時精算課税になり、暦年課税へ戻すことはできません。</p>
+      </details>
+      <details>
+        <summary>1,000万円を一括で贈与すると贈与税はいくらですか？</summary>
+        <p>親から18歳以上の子へ1,000万円を一括贈与した場合、暦年課税（特例税率）は (1,000万円 − 110万円) = 890万円 × 30% − 90万円 = 177万円です。一般税率なら 890万円 × 40% − 125万円 = 231万円です。相続時精算課税を選ぶと、課税価格890万円から特別控除2,500万円を引いて0円です（ただし基礎控除後の890万円は贈与者の相続時に相続財産へ加算され、相続税で精算します）。</p>
+      </details>
+      <details>
+        <summary>暦年課税と相続時精算課税はどちらが得ですか？</summary>
+        <p>贈与時の税額だけを見れば、1,000万円の一括贈与のように相続時精算課税の特別控除2,500万円枠を使える場合は0円になり得ます。ただし相続時精算課税は、贈与額から基礎控除110万円を引いた残額がすべて贈与者の相続財産に加算され、相続税で精算されます（相続税の基礎控除や税率は相続人・相続財産しだいです）。暦年課税は、相続開始前の一定期間の贈与が相続財産に加算されます（令和8年12月31日までの相続は3年以内、令和13年1月1日以後の相続は7年以内）。相続財産の規模や相続人の構成で結論が変わるため、2つの制度の税額と加算額を並べて確認してください。</p>
+      </details>
+      <details>
+        <summary>贈与税の申告期限はいつですか？</summary>
+        <p>贈与税の申告期間は、贈与を受けた年の翌年2月1日から3月15日までです。2026年（令和8年）分なら2027年2月1日〜3月15日です。暦年課税はその年の贈与額が基礎控除110万円を超える場合に申告します。相続時精算課税を初めて選ぶ年は「相続時精算課税選択届出書」と戸籍の謄本などを、贈与税の申告書に添付して提出します（贈与額が110万円を超える場合）。特例税率の適用を受け、基礎控除後の課税価格が300万円を超えるときは、受贈者の戸籍の謄本なども添付します。</p>
+      </details>
+      <details>
+        <summary>生前贈与の加算期間（相続前何年分）はどうなっていますか？</summary>
+        <p>暦年課税で贈与した財産は、相続開始前の一定期間に贈与された分が相続財産に加算されます（相続税法第19条）。令和5年度改正で3年から7年に延長され、令和8年12月31日までの相続は従来どおり3年以内、令和9年1月1日〜令和12年12月31日の相続は2024年（令和6年）1月1日以後の贈与が対象で延長分（相続前4〜7年）は合計100万円を控除、令和13年1月1日以後の相続は7年以内です。相続時精算課税では、年110万円の基礎控除以内の贈与は相続財産に加算されません。</p>
+      </details>
+      <details>
+        <summary>住宅取得等資金・教育資金・結婚子育て資金の非課税は使えますか？</summary>
+        <p>住宅取得等資金の贈与の非課税は令和8年12月31日までの贈与が対象で、省エネ等住宅は1,000万円、一般住宅は500万円まで贈与税がかかりません（2027年1月1日以後の延長・拡充は令和9年度税制改正大綱に盛り込まれていますが、2026年12月時点で法案は未成立です）。教育資金の一括贈与の非課税は令和8年3月31日で新規受付が終了しました。結婚・子育て資金の一括贈与は令和9年3月31日までです。これらは暦年課税の基礎控除110万円とは別枠の特例です。</p>
+      </details>
+      <details>
+        <summary>この計算機に含まれないものは？</summary>
+        <p>相続税の本則計算（相続財産・法定相続人・相続税の速算表）、相続時精算課税を選んだ場合の相続税額と贈与税額の精算・還付の計算、一般贈与財産と特例贈与財産を両方受けた場合の按分計算、配偶者控除・配偶者間の居住用不動産の2,000万円控除、住宅取得等資金・教育資金・結婚子育て資金の非課税、農地・事業承継の納税猶予、非上場株式の評価、遺産分割・数次相続は含んでいません。相続時精算課税の判定は「贈与者60歳以上・受贈者18歳以上・直系尊属から直系卑属」の概略で、実際の申告は税務署・税理士に確認してください。</p>
+      </details>
+    </div>
+
+    <section class="card partner-card" aria-labelledby="amazon-gift-2026">
+      <p class="promo-note">※ 本ページはプロモーション（PR・広告）を含みます</p>
+      <span class="tag">Amazon.co.jp</span>
+      <h3 id="amazon-gift-2026">贈与税と相続時精算課税を、書籍で確認する</h3>
+      <p>税額はこの画面で計算できますが、生前贈与の組み方や相続税との精算、申告書の書き方は1冊にまとめて確認しておくと安心です。贈与を始める前に基本から押さえておきましょう。</p>
+      <p><a class="btn" href="https://www.amazon.co.jp/s?k=%E8%B4%88%E4%B8%8E%E7%A8%8E%20%E7%9B%B8%E7%B6%9A%E6%99%82%E7%B2%BE%E7%AE%97%E8%AA%B2%E7%A8%8E%20%E6%9C%AC&amp;tag=moneysetsuzei-22" target="_blank" rel="noopener noreferrer sponsored">Amazonで「贈与税 相続時精算課税 本」を探す →</a></p>
+      <p class="disclosure">Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
+    </section>
+
+    <section class="card partner-card" aria-labelledby="tv-gift-2026">
+      <p class="promo-note">※ 本ページはプロモーション（PR・広告）を含みます</p>
+      <span class="tag">TradingView</span>
+      <h3 id="tv-gift-2026">贈与した資金の運用を考えるときに、市場と金利の値動きを見る</h3>
+      <p>子どもや孫へ贈る資金をNISAやiDeCoで運用する場合も、相続税の精算を見据える場合も、指数や金利の動きを確認しておくと計画を立てやすくなります。TradingViewのチャートで市場の動きをチェックできます。</p>
+      <p><a class="btn" href="https://jp.tradingview.com/?aff_id=1178378" target="_blank" rel="noopener noreferrer sponsored">TradingViewでチャートを見る →</a></p>
+      <p class="disclosure">※ TradingViewのアフィリエイトリンクです。リンク先で有料プランを登録すると、当サイトに紹介料が支払われることがあります。</p>
+    </section>
+
+    <aside class="ad-slot" data-ad-slot="bottom" aria-label="広告">広告</aside>
+
+    <section class="card" aria-labelledby="related">
+      <h3 id="related" style="margin-top:0">あわせて使う</h3>
+      <p><a href="https://youtube.com/shorts/BIzazhtJsAI" rel="noopener">ショート動画：贈与税 2026（1,000万円の一括贈与、暦年課税なら177万円・相続時精算課税なら0円｜特別控除2,500万円）</a> — 30秒で制度の要点をまとめました。動画は1,000万円の例なので、自分の贈与額は上のシミュレーターで確認してください。</p>
+      <p><a href="/jp/tools/housing-loan-deduction-2026/">住宅ローン控除 2026 節税シミュレーター</a> — 住宅取得等資金の贈与の非課税（令和8年12月31日まで）とあわせて使う計算機。年末残高×0.7%・最長13年。</p>
+      <p><a href="/jp/tools/take-home-pay-2026/">手取り計算 2026 シミュレーター</a> — 贈与税を払う原資を家計から出す前に、手取りと税金を確認。</p>
+      <p><a href="/jp/tools/nisa-2026/">新NISA 積立・非課税メリット計算機</a> — 贈与した資金を非課税で運用した場合の評価額を計算。</p>
+      <p><a href="/jp/tools/ideco-2026/">iDeCo 2026 掛金上限・節税シミュレーター</a> — 2026年12月改正で会社員は月6万2,000円まで。所得控除で贈与と並ぶ節税策。</p>
+      <p><a href="/jp/tools/furusato-tax/">ふるさと納税 控除上限額シミュレーター</a> — 所得税が変わると控除上限額も変わることがあります。</p>
+      <p><a href="/jp/tools/medical-deduction-2026/">医療費控除 2026 還付金シミュレーター</a> — 医療費15万円で税金が約1万円戻る。10万円の壁とセルフメディケーション税制の比較。</p>
+      <p><a href="/jp/">計算機一覧へ</a> · <a href="/jp/about.html">このサイトについて</a></p>
+    </section>
+  </div>
+</main>
+
+<noscript><p style="max-width:1100px;margin:18px auto;padding:12px 18px;border:1px solid #d7dce5;border-radius:10px;font-size:0.9rem">この計算機を使うにはJavaScriptが必要です。ブラウザでJavaScriptを有効にすると、入力に合わせて自動で計算します。</p></noscript>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="サイト情報">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/about.html">このサイトについて</a>
+      <a href="/jp/privacy.html">プライバシーポリシー</a>
+      <a href="/jp/terms.html">利用規約</a>
+      <a href="mailto:deathyo3@gmail.com">お問い合わせ</a>
+      <a href="https://neminiss.github.io/en/" hreflang="en" lang="en">English</a>
+      <a href="https://neminiss.github.io/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <p class="disclaimer">数字は、国税庁タックスアンサー No.4408「贈与税の計算と税率（暦年課税）」・No.4103「相続時精算課税の選択」（令和8年4月1日現在法令等）、国税庁「令和8年分 贈与税の申告のしかた」、相続税法第19条・第21条の9〜第21条の13をもとにした目安です。個別の税務の助言ではなく、実際の申告は税務署・税理士等でご確認ください。</p>
+    <p class="disclosure-footer">※ 当サイトは計算結果の目安を提供するもので、特定商品の勧誘・投資助言を行うものではありません。リンク先には広告（アフィリエイトリンク）を含みます。</p>
+    <p>&copy; 2026 マネー節税ハブ. 計算はブラウザ内で実行されます。</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var root = document.documentElement;
+  function $(id) { return document.getElementById(id); }
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function yen(n, d) {
+    n = isFinite(n) ? n : 0;
+    d = d === undefined ? 0 : d;
+    var neg = n < 0;
+    var s = Math.abs(n).toFixed(d);
+    var parts = s.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-¥" : "¥") + parts.join(".");
+  }
+  function man(n) {
+    var v = n / 10000;
+    var r = Math.round(v * 10) / 10;
+    return "¥" + r.toLocaleString("en-US") + "万";
+  }
+  function pct(r, d) { return (r * 100).toFixed(d === undefined ? 1 : d) + "%"; }
+
+  /* 国税通則法第118条（課税価格は1,000円未満切捨て）・第119条（税額は100円未満切捨て） */
+  function trunc1000(n) { return Math.floor((Math.max(0, n) + 1e-6) / 1000) * 1000; }
+  function trunc100(n) { return Math.floor((Math.max(0, n) + 1e-6) / 100) * 100; }
+
+  var BASE = 1100000;        /* 基礎控除 110万円（暦年課税・相続時精算課税とも） */
+  var SPECIAL = 25000000;    /* 相続時精算課税の特別控除 2,500万円（贈与者ごと・累計） */
+  var RATE20 = 0.20;         /* 相続時精算課税の一律20% */
+
+  /* 速算表［上限（基礎控除後の課税価格、円）, 税率, 控除額（円）］— 国税庁 No.4408 令和8年4月1日現在法令 */
+  var TOKUREI = [
+    [2000000, 0.10, 0],
+    [4000000, 0.15, 100000],
+    [6000000, 0.20, 300000],
+    [10000000, 0.30, 900000],
+    [15000000, 0.40, 1900000],
+    [30000000, 0.45, 2650000],
+    [45000000, 0.50, 4150000],
+    [Infinity, 0.55, 6400000]
+  ];
+  var IPPAN = [
+    [2000000, 0.10, 0],
+    [3000000, 0.15, 100000],
+    [4000000, 0.20, 250000],
+    [6000000, 0.30, 650000],
+    [10000000, 0.40, 1250000],
+    [15000000, 0.45, 1750000],
+    [30000000, 0.50, 2500000],
+    [Infinity, 0.55, 4000000]
+  ];
+
+  function bracket(table, taxable) {
+    for (var i = 0; i < table.length; i++) {
+      if (taxable <= table[i][0]) return { rate: table[i][1], deduction: table[i][2], index: i };
+    }
+    var last = table[table.length - 1];
+    return { rate: last[1], deduction: last[2], index: table.length - 1 };
+  }
+
+  /* 暦年課税 */
+  function kei(gift, isTokurei) {
+    var table = isTokurei ? TOKUREI : IPPAN;
+    var g = Math.max(0, gift);
+    var taxable = trunc1000(g - BASE);
+    if (taxable <= 0) return { taxable: 0, rate: 0, deduction: 0, tax: 0, table: isTokurei ? "tokurei" : "ippan", required: false };
+    var br = bracket(table, taxable);
+    var tax = trunc100(max(0, taxable * br.rate - br.deduction));
+    return { taxable: taxable, rate: br.rate, deduction: br.deduction, tax: tax, table: isTokurei ? "tokurei" : "ippan", required: true };
+  }
+
+  /* 相続時精算課税 */
+  function sozoku(gift, usedSpecial) {
+    var g = Math.max(0, gift);
+    var taxable = trunc1000(g - BASE);              /* 年110万円の基礎控除後（1,000円未満切捨て） */
+    var used = clamp(Math.max(0, usedSpecial), 0, SPECIAL);
+    var remaining = Math.max(0, SPECIAL - used);
+    var after = Math.max(0, taxable - remaining);
+    var tax = trunc100(after * RATE20);
+    return { taxable: taxable, used: used, remaining: remaining, afterSpecial: after, tax: tax, addToEstate: taxable, required: taxable > 0 };
+  }
+
+  function max(a, b) { return a > b ? a : b; }
+
+  function calc(o) {
+    var gift = Math.max(0, num(o.gift));
+    var isLineal = o.relation === "lineal";
+    var adult = !!o.ageAdult;
+    var donor60 = !!o.donor60;
+    var used = clamp(num(o.usedSpecial), 0, SPECIAL);
+    var isTokurei = isLineal && adult;
+    var k = kei(gift, isTokurei);
+    var kIppan = kei(gift, false);
+    var eligible = isLineal && adult && donor60;
+    var s = eligible ? sozoku(gift, used) : null;
+    var sIfEligible = sozoku(gift, used);
+    return {
+      gift: gift, isLineal: isLineal, adult: adult, donor60: donor60, used: used,
+      isTokurei: isTokurei, eligible: eligible,
+      kei: k, keiIppan: kIppan, sozoku: s, sozokuIfEligible: sIfEligible,
+      diff: s ? (k.tax - s.tax) : null
+    };
+  }
+
+  function readForm() {
+    return {
+      gift: Math.max(0, num($("gift").value)),
+      relation: $("relation").value === "other" ? "other" : "lineal",
+      ageAdult: $("ageAdult").value !== "no",
+      donor60: $("donor60").value !== "no",
+      usedSpecial: clamp(num($("usedSpecial").value), 0, SPECIAL)
+    };
+  }
+
+  function brow(label, value, total) {
+    return '<div class="brow' + (total ? " total" : "") + '"><span class="k">' + label + '</span><span class="v">' + value + "</span></div>";
+  }
+
+  function render() {
+    var p = readForm();
+    var r = calc(p);
+    var k = r.kei;
+    var s = r.sozoku;
+
+    $("headlineLabel").textContent = "贈与税額（暦年課税・" + (r.isTokurei ? "特例税率" : "一般税率") + "・基礎控除110万円）";
+    $("keiTax").textContent = yen(k.tax);
+    if (s) {
+      $("keiSub").textContent = "相続時精算課税なら " + yen(s.tax) + "（特別控除の残り " + yen(s.remaining) + "） · 差額 " + yen(k.tax - s.tax) + " · 相続財産への加算額 " + yen(s.addToEstate);
+    } else {
+      var why = !r.isLineal ? "直系尊属以外からの贈与" : (!r.adult ? "受贈者が18歳未満" : "贈与者が60歳未満");
+      $("keiSub").textContent = "相続時精算課税は対象外（" + why + "） · 一般税率なら " + yen(r.keiIppan.tax);
+    }
+
+    $("kpiTaxable").textContent = yen(k.taxable);
+    $("kpiTaxableNote").textContent = k.taxable > 0 ? "贈与額 " + yen(r.gift) + " − 基礎控除 110万円（1,000円未満切り捨て）" : "贈与額が基礎控除110万円以下 — 贈与税0円・申告不要";
+    $("kpiRate").textContent = k.taxable > 0 ? pct(k.rate, 0) + (r.isTokurei ? "（特例税率）" : "（一般税率）") : "—";
+    $("kpiRateNote").textContent = k.taxable > 0 ? "控除額 " + yen(k.deduction) + " ／ " + yen(k.taxable) + " × " + pct(k.rate, 0) + " − " + yen(k.deduction) : "—";
+    if (s) {
+      $("kpiSozoku").textContent = yen(s.tax);
+      $("kpiSozokuNote").textContent = s.afterSpecial > 0
+        ? "（" + yen(s.taxable) + " − 特別控除 " + yen(s.remaining) + "）= " + yen(s.afterSpecial) + " × 20%"
+        : "特別控除の残り " + yen(s.remaining) + " に収まるため0円";
+      $("kpiAdd").textContent = yen(s.addToEstate);
+      $("kpiAddNote").textContent = "贈与者が亡くなったとき相続財産に加算され、相続税で精算（納めた贈与税は控除・還付）";
+    } else {
+      $("kpiSozoku").textContent = "対象外";
+      $("kpiSozokuNote").textContent = "贈与者60歳以上・受贈者18歳以上・直系尊属から直系卑属へ";
+      $("kpiAdd").textContent = "—";
+      $("kpiAddNote").textContent = "—";
+    }
+
+    var bd = "";
+    bd += brow("贈与額", yen(r.gift));
+    bd += brow("贈与者・受贈者", (r.isLineal ? "直系尊属から" : "それ以外から") + " · " + (r.adult ? "受贈者18歳以上" : "受贈者18歳未満") + " · " + (r.donor60 ? "贈与者60歳以上" : "贈与者60歳未満"));
+    bd += brow("暦年課税 — 課税価格（基礎控除110万円後）", yen(k.taxable));
+    bd += brow("暦年課税 — 速算表", k.taxable > 0 ? (r.isTokurei ? "特例税率 " : "一般税率 ") + pct(k.rate, 0) + " − " + yen(k.deduction) : "—");
+    bd += brow("暦年課税 — 贈与税", yen(k.tax), true);
+    bd += brow("暦年課税 — 参考：一般税率で計算した場合", yen(r.keiIppan.tax));
+    if (s) {
+      bd += brow("相続時精算課税 — 課税価格（年110万円の基礎控除後）", yen(s.taxable));
+      bd += brow("相続時精算課税 — 特別控除（残り）", yen(s.remaining) + (s.used > 0 ? "（使用済み " + yen(s.used) + "）" : "（2,500万円）"));
+      bd += brow("相続時精算課税 — 特別控除を超えた額", yen(s.afterSpecial));
+      bd += brow("相続時精算課税 — 贈与税（一律20%）", yen(s.tax), true);
+      bd += brow("暦年課税との差額", yen(k.tax - s.tax));
+      bd += brow("相続財産への加算額（贈与者が亡くなったとき）", yen(s.addToEstate));
+    }
+    $("breakdown").innerHTML = bd;
+
+    var vEl = $("verdict");
+    if (s) {
+      if (s.tax < k.tax) {
+        vEl.className = "verdict good";
+        vEl.innerHTML = "<strong>相続時精算課税なら贈与税 " + yen(s.tax) + "（暦年課税 " + yen(k.tax) + " より " + yen(k.tax - s.tax) + " 少ない）。</strong>" +
+          "ただし基礎控除後の " + yen(s.addToEstate) + " は贈与者の相続時に相続財産へ加算され、相続税で精算されます。一度選ぶと暦年課税に戻せず、贈与者ごと（父・母別）に選択します。" +
+          (s.tax === 0 ? "贈与額が年110万円以下なら申告も不要です。" : "");
+      } else if (s.tax === k.tax) {
+        vEl.className = "verdict";
+        vEl.innerHTML = "<strong>暦年課税と相続時精算課税の贈与税は同じ " + yen(k.tax) + " です。</strong>相続時精算課税は基礎控除後の " + yen(s.addToEstate) + " が相続財産に加算されるため、相続税の精算まで比べて選んでください。";
+      } else {
+        vEl.className = "verdict warn";
+        vEl.innerHTML = "<strong>この条件では暦年課税（" + yen(k.tax) + "）のほうが相続時精算課税（" + yen(s.tax) + "）より " + yen(s.tax - k.tax) + " 少ないです。</strong>特別控除の残りを超える贈与は、暦年課税の速算表より20%が高くつくことがあります。";
+      }
+      vEl.className += " ";
+      vEl.className = vEl.className.trim();
+    } else {
+      vEl.className = "verdict bad";
+      var why2 = !r.isLineal ? "直系尊属以外からの贈与です" : (!r.adult ? "受贈者が18歳未満です" : "贈与者が60歳未満です");
+      vEl.innerHTML = "<strong>相続時精算課税は選べません（" + why2 + "）。</strong>暦年課税（" + (r.isTokurei ? "特例税率" : "一般税率") + "）で " + yen(k.tax) + " です。贈与者60歳以上・受贈者18歳以上（贈与年の1月1日現在）・直系尊属から直系卑属（推定相続人または孫）が要件です。";
+    }
+
+    /* 贈与額別 早見表 */
+    var amounts = [1000000, 2000000, 3000000, 5000000, 7000000, 10000000, 15000000, 20000000, 30000000, 50000000];
+    var gb = "";
+    for (var i = 0; i < amounts.length; i++) {
+      var g = amounts[i];
+      var kt = kei(g, true), ki = kei(g, false), sz = sozoku(g, p.usedSpecial);
+      var cur = Math.abs(r.gift - g) <= 500000;
+      gb += "<tr" + (cur ? ' class="is-selected"' : "") + "><td>" + yen(g) + (cur ? "（近い）" : "") + "</td>" +
+        '<td class="num"><strong>' + yen(kt.tax) + "</strong></td>" +
+        '<td class="num">' + yen(ki.tax) + "</td>" +
+        '<td class="num">' + yen(sz.tax) + "</td></tr>";
+    }
+    $("giftBody").innerHTML = gb;
+    $("giftCaption").textContent = "贈与額別の贈与税額（2026年・基礎控除110万円／相続時精算課税は特別控除の残り " + yen(Math.max(0, SPECIAL - p.usedSpecial)) + "）";
+  }
+
+  window.GIFT = {
+    BASE: BASE,
+    SPECIAL: SPECIAL,
+    RATE20: RATE20,
+    TOKUREI: TOKUREI,
+    IPPAN: IPPAN,
+    bracket: bracket,
+    kei: kei,
+    sozoku: sozoku,
+    calc: calc,
+    readForm: readForm,
+    render: render
+  };
+
+  var form = $("calcForm");
+  if (form) {
+    form.addEventListener("input", render);
+    form.addEventListener("change", render);
+  }
+  var resetBtn = $("resetBtn");
+  if (resetBtn) resetBtn.addEventListener("click", function () { setTimeout(render, 0); });
+
+  render();
+})();
+</script>
+</body>
+</html>

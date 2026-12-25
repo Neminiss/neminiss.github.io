@@ -559,7 +559,7 @@
       $("keiSub").textContent = "相続時精算課税なら " + yen(s.tax) + "（特別控除の残り " + yen(s.remaining) + "） · 差額 " + yen(k.tax - s.tax) + " · 相続財産への加算額 " + yen(s.addToEstate);
     } else {
       var why = !r.isLineal ? "直系尊属以外からの贈与" : (!r.adult ? "受贈者が18歳未満" : "贈与者が60歳未満");
-      $("keiSub").textContent = "相続時精算課税は対象外（" + why + "） · 一般税率なら " + yen(r.keiIppan.tax);
+      $("keiSub").textContent = "相続時精算課税は対象外（" + why + "）" + (r.isTokurei ? " · 一般税率なら " + yen(r.keiIppan.tax) : " · 特例税率なら " + yen(kei(r.gift, true).tax));
     }
 
     $("kpiTaxable").textContent = yen(k.taxable);
@@ -586,7 +586,7 @@
     bd += brow("暦年課税 — 課税価格（基礎控除110万円後）", yen(k.taxable));
     bd += brow("暦年課税 — 速算表", k.taxable > 0 ? (r.isTokurei ? "特例税率 " : "一般税率 ") + pct(k.rate, 0) + " − " + yen(k.deduction) : "—");
     bd += brow("暦年課税 — 贈与税", yen(k.tax), true);
-    bd += brow("暦年課税 — 参考：一般税率で計算した場合", yen(r.keiIppan.tax));
+    bd += brow(r.isTokurei ? "暦年課税 — 参考：一般税率で計算した場合" : "暦年課税 — 参考：特例税率で計算した場合", yen(r.isTokurei ? r.keiIppan.tax : kei(r.gift, true).tax));
     if (s) {
       bd += brow("相続時精算課税 — 課税価格（年110万円の基礎控除後）", yen(s.taxable));
       bd += brow("相続時精算課税 — 特別控除（残り）", yen(s.remaining) + (s.used > 0 ? "（使用済み " + yen(s.used) + "）" : "（2,500万円）"));

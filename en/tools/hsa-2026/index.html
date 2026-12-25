@@ -346,7 +346,7 @@
         </thead>
         <tbody id="scenarioBody"></tbody>
       </table>
-      <p class="note">Self-only and family limit rows use the selected tax year; catch-up rows assume age 55+.</p>
+      <p class="note">Self-only and family limit rows use the selected tax year; catch-up rows assume age 55+. "Within limit" compares the amount with the selected year, coverage and age limit (amounts above it would face the 6% excise tax unless corrected).</p>
     </div>
 
     <h2>2026 vs 2027 HSA and HDHP limits</h2>
@@ -726,9 +726,9 @@
     for (var k = 0; k < opts.length; k++) {
       var a = opts[k].amount;
       var within = a <= L.total;
-      var sv = taxSavings(Math.min(a, L.total), p.fedRate, p.stateRate, p.fica);
-      var hsaFv = fv(0, Math.min(a, L.total), p.returnRate, pr.years);
-      var taxFv = fv(0, Math.min(a, L.total) * (1 - (p.fedRate + p.stateRate + (p.fica ? FICA_RATE : 0))), pr.rTaxable, pr.years);
+      var sv = taxSavings(a, p.fedRate, p.stateRate, p.fica);
+      var hsaFv = fv(0, a, p.returnRate, pr.years);
+      var taxFv = fv(0, a * (1 - (p.fedRate + p.stateRate + (p.fica ? FICA_RATE : 0))), pr.rTaxable, pr.years);
       var cur = Math.abs(r.contribution - a) <= 25;
       sb += "<tr" + (cur ? ' class="is-selected"' : "") + "><td>" + opts[k].label + (cur ? " (current)" : "") + "</td>" +
         '<td class="num">' + (within ? "Yes" : "No") + "</td>" +

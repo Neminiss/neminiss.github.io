@@ -106,7 +106,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/#calculators
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/pension-saving-irp/
 
-2026·2027년 연금저축·IRP 세액공제를 계산합니다. 연금저축 600만원·합산 900만원(ISA 만기 전환 시 최대 1,200만원) 한도, 총급여 5,500만원 이하 16.5%·초과 13.2% 환급액, 12월 31일 납입 막차, 연금 수령 시 연금소득세 3.3~5.5%와 중도해지 16.5%를 비교합니다.
+2026·2027년 연금저축·IRP 세액공제를 계산합니다. 연금저축 600만원·합산 900만원(ISA 만기 전환 시 최대 1,200만원) 한도, 총급여 5,500만원 이하 16.5%·초과 13.2% 환급액, 12월 31일 납입 마감, 연금소득세와 중도해지 16.5% 비교.
 
 입력 항목: 납입 연도, 소득 유형, 총급여 (또는 종합소득금액), 청년(만 15~34세, 군 복무 최대 6년 가산)?, 연금저축계좌 납입액, IRP·DC 퇴직연금계좌 납입액, ISA 만기자금 전환금액 (만기 후 60일 내 연금계좌 이전), 직전 과세기간에 이미 받은 ISA 전환 추가한도, 올해 예상 산출세액(결정세액), 연금을 받기 시작하는 나이, 연간 사적연금 수령액 (연 1,500만원 기준), 적립 기간과 운용수익률 (중도해지 비교용).
 
@@ -152,7 +152,7 @@ IRP에 이체한 퇴직금(이연퇴직소득)의 퇴직소득세 과세이연·
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/ria-account/
 
-2025년 12월 23일 이전 보유 해외주식을 RIA(국내시장복귀계좌)로 2026년 12월 31일까지 매도할 때, 결제일별 공제율(100%·80%·50%)과 조정비율, 5,000만원 납입한도, 기본공제 250만원을 반영해 해외주식 양도세 22%와 비교한 절세액을 계산합니다. 2027년 5월 확정신고와 1년 내 인출 추징까지.
+2025년 12월 23일 이전 보유 해외주식을 RIA로 2026년 12월 31일까지 매도할 때, 결제일별 공제율(100·80·50%)과 조정비율, 5,000만원 한도, 기본공제 250만원을 반영해 양도세 22% 대비 절세액을 계산합니다.
 
 입력 항목: 매도 결제일 구간, RIA 계좌에서 매도한 해외주식 양도가액 (매도금액), 그 매도 건의 양도소득금액 (양도차익), 1~5월 순매수 (복귀가중치 100%), 6~7월 순매수 (복귀가중치 80%), 8~12월 순매수 (복귀가중치 50%), 납입일부터 인출까지 경과일.
 
@@ -198,7 +198,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/ria-account/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/health-insurance-fee/
 
-보수월액·소득·재산을 넣으면 2026·2027년 건강보험료와 장기요양보험료를 계산합니다. 직장가입자 7.19%(본인 3.595%), 장기요양 0.9448%→0.9994%, 지역가입자 소득·재산등급 60등급(점수당 211.5원), 임의계속가입 50% 경감(36개월), 피부양자 소득 2,000만원·재산 5.4억 판정까지.
+보수월액·소득·재산을 넣으면 2026·2027년 건강보험료와 장기요양보험료를 계산합니다. 직장 7.19%(본인 3.595%), 장기요양 0.9448%→0.9994%, 지역 소득·재산 60등급(점수당 211.5원), 임의계속 50% 경감, 피부양자 2,000만원·5.4억 판정까지.
 
 입력 항목: 가입 유형, 기준 연도, 보수월액 (월급, 비과세 제외), 연간 보수 외 소득 (선택 — 2,000만원 초과분만 부과), 보수 외 소득의 종류, 사업·기타소득 (연간, 필요경비 차감 후), 이자·배당소득 (연간), 근로소득 (연간), 연금소득 (연간, 공적연금), 재산세 과세표준 합계 (주택·건물·토지 등), 전세보증금 (무주택 세대, 선택), 월세 (월, 무주택 세대, 선택), 주택 관련 대출 공제액 (선택), 최근 12개월 평균 보수월액, 비교: 첫 지역보험료 고지액 (월, 장기요양 포함, 선택), 직장가입자와의 관계, 연 소득 합계 (이자·배당·사업·근로·연금·기타), 사업소득 금액 (연간), 사업자등록·자격 상태, 재산세 과세표준 합계 (본인 명의).
 
@@ -248,7 +248,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/health-insurance-fee/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/comprehensive-real-estate-tax/
 
-주택 공시가격과 주택 수, 거주·보유기간, 연령을 넣으면 2026년 귀속 종합부동산세와 농어촌특별세를 계산합니다. 1세대 1주택 12억·부부 공동명의 각 9억 공제, 공정시장가액비율 60%, 재산세 중복분 공제, 고령자·장기보유 세액공제(최대 80%), 세부담 상한 150%와 2027년 개정(거주 1세대 1주택 14억·공정시장가액비율 하한 70%·세율 인상)까지 비교합니다.
+공시가격과 주택 수, 거주·보유기간, 연령을 넣으면 2026년 귀속 종합부동산세와 농어촌특별세를 계산합니다. 1세대 1주택 12억·부부 공동명의 9억 공제, 공정시장가액비율 60%, 세액공제·세부담 상한과 2027년 개정까지 비교합니다.
 
 입력 항목: 주택 공시가격 합계 (전국), 주택 수 (납세자별), 과세 연도, 해당 주택에 거주하나요?, 명의 (1주택일 때), 거주주택 공시가격 (다주택·2027 공제용), 과세기준일 현재 연령, 보유기간, 거주기간 (2027년 거주 공제용), 2027년 공정시장가액비율 가정 — 70~100%, 전년도 재산세+종부세 합계 (세부담 상한용, 선택), 반영하지 않은 것.
 
@@ -340,7 +340,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/
 
-양도가액·취득가액·보유·거주기간·주택 수를 넣으면 2027년 양도소득세를 계산합니다. 조정대상지역 다주택 중과 한시 완화(2주택 +5%p·3주택 +10%p), 1세대 1주택 비과세 12억·고가주택, 장기보유특별공제와 2028년 개편, 10년 이상 거주 1주택 기본공제 2,500만원까지 한 화면에서 확인하세요.
+양도가액·취득가액·보유·거주기간·주택 수를 넣으면 2027년 양도소득세를 계산합니다. 조정대상지역 다주택 중과 완화(2주택 +5%p·3주택 +10%p), 1세대 1주택 12억 비과세·고가주택, 장기보유특별공제, 10년 이상 거주 기본공제 2,500만원까지 확인하세요.
 
 입력 항목: 양도가액 (매도 금액), 취득가액 (매수 금액), 필요경비 (취득세·중개보수·자본적지출 등), 취득일, 양도일 (예정일), 거주기간 — 년, 양도일 현재 1세대 보유 주택 수, 양도 주택이 조정대상지역에 있나요?, 양도 시기, 감면 (1세대 1주택·2027~2028년 양도만).
 
@@ -424,7 +424,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/unemployment-benefit/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/electricity-bill/
 
-한 달 전기 사용량(kWh)과 계절을 넣으면 2026년 4분기 기준 한전 주택용 전기요금 청구 예상액을 계산합니다. 3단계 누진(120·214.6·307.3원), 기본요금 910·1,600·7,300원, 기후환경요금 9원, 연료비조정 +5원, 부가세 10%·전력기금 2.7%, 겨울 1,000kWh 초과 슈퍼유저 736.2원까지.
+한 달 전기 사용량(kWh)과 계절을 넣으면 2026년 4분기 기준 한전 주택용 전기요금 청구 예상액을 계산합니다. 3단계 누진(120·214.6·307.3원), 기본요금, 기후환경요금·연료비조정, 부가세·전력기금, 겨울 슈퍼유저 736.2원까지 반영합니다.
 
 입력 항목: 한 달 사용량, 사용한 달, 공급 방식 (계약 종별), 연료비조정단가, 기후환경요금.
 
@@ -466,7 +466,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/electricity-bill/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/severance-pay/
 
-입사일과 마지막 근무일, 최근 3개월 임금을 넣으면 2026년 기준 퇴직금과 평균임금·통상임금 하한을 자동 계산합니다. 연간 상여금·미사용 연차수당 3/12 반영, 근속연수공제·환산급여공제·기본세율로 퇴직소득세와 지방소득세를 빼 실수령액까지, 14일 지급기한 지연이자 연 20%와 IRP 의무 이체도 확인합니다.
+입사일과 마지막 근무일, 최근 3개월 임금을 넣으면 2026년 기준 퇴직금과 평균임금·통상임금 하한을 자동 계산합니다. 상여금·연차수당 3/12 반영, 퇴직소득세·지방소득세를 뺀 실수령액, 14일 지급기한 지연이자 연 20%, IRP 의무 이체까지 확인합니다.
 
 입력 항목: 입사일, 마지막 근무일, 1주 소정근로시간, 월 임금 — 기본급 + 매월 고정 수당, 최근 3개월 임금 총액 직접 입력 (선택), 연간 상여금 총액 (최근 12개월), 미사용 연차수당 (퇴직 전 발생분, 1년치), 정기상여금을 통상임금에도 포함 (대법원 2024.12.19 전원합의체), 퇴직금 지급일 (또는 지급 예정일).
 
@@ -592,7 +592,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-tax/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/inheritance-tax/
 
-상속재산과 배우자·자녀 수를 넣으면 2026년 현행 상속세 및 증여세법으로 공제와 세액을 계산합니다. 기초공제 2억·일괄공제 5억, 배우자공제 5억~30억(법정상속분 한도), 금융재산·동거주택 공제, 10년 사전증여 합산과 증여세액공제, 세대생략 할증 30%, 신고세액공제 3%, 연부연납까지.
+상속재산과 배우자·자녀 수를 넣으면 2026년 현행법 기준 상속세 공제와 세액을 계산합니다. 기초공제 2억·일괄공제 5억, 배우자공제 5억~30억, 금융재산·동거주택 공제, 10년 사전증여 합산, 세대생략 할증 30%, 신고세액공제 3%, 연부연납까지.
 
 입력 항목: 총 상속재산가액, 채무·공과금·장례비, 10년 내 사전증여 재산, 그때 낸 증여세, 순금융재산 (금융채무 차감), 자녀 수 (태아 포함), 그중 미성년자, 미성년 자녀 평균 나이, 65세 이상 상속인, 배우자가 있다, 배우자가 실제 받는 금액 (비우면 법정상속분), 동거주택 가액 (10년 이상 동거), 세대를 건너뛴 상속이다 (손자녀·조카가 받음).
 
@@ -742,7 +742,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/
 
 **Q. 고향사랑기부금 20만원을 내면 얼마를 돌려받나요?**
 
-2026년 1월 1일 이후 기부분은 10만원까지 110분의 100, 10만원 초과 20만원까지 40%(지방소득세 포함 44%), 20만원 초과분은 15%를 세액공제합니다. 20만원을 기부하면 국세 13만 900원과 지방소득세 1만 3,090원을 합쳐 약 14만 4,000원을 돌려받고, 기부액의 30% 이내 답례품도 받습니다. 연간 기부 한도는 500만원입니다.
+2026년 1월 1일 이후 기부분은 10만원까지 110분의 100, 10만원 초과 20만원까지 40%(지방소득세 포함 44%), 20만원 초과분은 15%를 세액공제합니다. 20만원을 기부하면 국세 약 13만 909원과 지방소득세 약 1만 3,091원을 합쳐 약 14만 4,000원을 돌려받고, 기부액의 30% 이내 답례품도 받습니다. 연간 기부 한도는 500만원입니다.
 
 **Q. 월세 세액공제 요건과 한도는 어떻게 되나요?**
 
@@ -756,7 +756,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/year-end-tax/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/
 
-기존 대출 잔액·금리·남은 기간과 대환 금리·중도상환수수료·부대비용을 넣으면 월 상환액 차이, 총 이자 절감액, 손익분기 개월 수, 순이익을 바로 계산합니다. 2026년 하반기 스트레스 DSR 가산금리(수도권 3.0%·지방 0.75%)를 반영한 간이 한도 시뮬레이터 포함. 무료·설치 없음.
+기존 대출 잔액·금리·남은 기간과 대환 금리·중도상환수수료·부대비용을 넣으면 월 상환액 차이, 총 이자 절감액, 손익분기 개월 수, 순이익을 계산합니다. 2026년 하반기 스트레스 DSR 가산금리(수도권 3.0%·지방 0.75%) 간이 한도 포함.
 
 입력 항목: 대출 잔액, 기존 금리 (연), 남은 기간, 상환 방식, 대환 금리 (연), 대환 기간, 중도상환수수료율, 부대비용, 연소득, 기타 대출 연간 원리금 (대환 대상 제외), 신규(대환) 대출 금액, DSR 규제 한도, 지역·담보 유형, 스트레스 가산금리 (직접).
 
@@ -828,7 +828,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/
 
-연봉 또는 월급과 비과세 식대, 부양가족·자녀 수를 넣으면 2026년 4대보험 요율(국민연금 4.75%·건강보험 3.595%·장기요양 13.14%·고용 0.9%)과 근로소득세를 공제한 월 실수령액을 계산합니다. 공제 항목별 상세 표와 예상 퇴직금, 연봉 구간별 실수령액 한눈표까지. 2027년 국민연금 인상분도 반영.
+연봉·월급과 비과세 식대, 부양가족·자녀 수를 넣으면 2026년 4대보험(국민연금 4.75%·건강보험 3.595%·장기요양 13.14%·고용 0.9%)과 근로소득세를 뺀 월 실수령액을 계산합니다. 공제 항목별 표와 예상 퇴직금, 연봉 구간별 한눈표까지.
 
 입력 항목: 기준 연도, 입력 단위, 연봉 (세전), 비과세 식대 (월), 부양가족 수 (본인 포함), 20세 이하 자녀 수, 자녀가 모두 8세 이상이에요 (자녀세액공제 적용), 근속연수.
 
@@ -934,7 +934,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/youth-policy-loan/
 
 URL: https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/
 
-투자금과 배당수익률을 넣으면 배당소득세 15.4%, ISA 비과세(200·400만원)·9.9% 분리과세, 고배당기업 분리과세(15.4~33%), 연금계좌 과세이연까지 계좌별 세후 실수령액을 비교합니다. 금융소득종합과세 2,000만원과 건강보험 피부양자 탈락 기준(소득 2,000만원·재산 5.4억)도 함께 판정합니다. 무료·설치 없음.
+투자금과 배당수익률을 넣으면 배당소득세 15.4%, ISA 비과세·9.9% 분리과세, 고배당기업 분리과세, 연금계좌 과세이연까지 계좌별 세후 실수령액을 비교합니다. 금융소득종합과세 2,000만원·건보료 피부양자 기준(소득 2,000만원·재산 5.4억)도 판정합니다.
 
 입력 항목: 투자금, 배당수익률 (연), 배당 지급 주기, 배당 성격, 계좌, 배당 외 이자·배당소득, 종합소득 과세표준, 가입자 유형, 재산세 과세표준, 사업·연금·기타 소득.
 
@@ -1178,7 +1178,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/guides/pension-saving-irp-isa-202
 
 URL: https://neminiss.github.io/en/tools/hdhp-vs-ppo/
 
-HDHP vs PPO calculator for 2026–2027: add premiums, deductible, coinsurance and out-of-pocket max, subtract HSA/FSA tax savings and employer HSA money, and see which plan costs less at your medical spending (2027 limits: $4,500/$9,000 HSA, $3,500 FSA).
+HDHP vs PPO: add premiums, deductible, coinsurance and out-of-pocket max, subtract HSA/FSA tax savings, and see which plan costs less at your medical spending.
 
 입력 항목: Tax / plan year, Coverage, Your age at the end of the year, Expected medical spending this year (eligible costs), Federal marginal tax rate, State income tax rate (%), HSA and FSA through payroll (cafeteria plan)?, What the comparison assumes, HDHP annual premium — your share, HDHP deductible, HDHP coinsurance after the deductible (%), HDHP out-of-pocket maximum (in-network), Employer HSA contribution this year, Your HSA contribution this year, PPO annual premium — your share, PPO deductible, PPO coinsurance after the deductible (%), PPO out-of-pocket maximum (in-network), Health FSA salary reduction limit, FSA carryover (if your plan allows it).
 
@@ -1220,7 +1220,7 @@ It uses a single deductible-and-coinsurance model, so fixed copays before the de
 
 URL: https://neminiss.github.io/en/tools/hsa-2026/
 
-HSA calculator for 2026 and 2027: IRS limits ($4,400/$8,750 and $4,500/$9,000 plus $1,000 at 55+), HDHP deductible and out-of-pocket rules, federal, FICA and state tax savings, and HSA growth at 65 vs a taxable brokerage account.
+HSA calculator for 2026–2027: IRS limits ($4,400/$8,750 and $4,500/$9,000, plus $1,000 at 55+), HDHP rules, tax savings, and HSA growth vs a taxable account.
 
 입력 항목: Tax year, HDHP coverage, Your age at the end of the year, Your HSA contribution this year, Employer contribution this year, Contribution through payroll (saves FICA)?, Federal marginal tax rate, State income tax rate (%), Your plan's annual deductible (HDHP check), Your plan's out-of-pocket maximum (in-network), Current HSA balance, Expected annual return (%), Age contributions stop (Medicare at 65), Ordinary tax rate at withdrawal (%), Capital gains rate for the taxable account (%), What this model leaves out.
 
@@ -1266,7 +1266,7 @@ It does not model state tax differences (California and New Jersey tax HSA contr
 
 URL: https://neminiss.github.io/en/tools/social-security-2027/
 
-US Social Security benefits and 2027 COLA calculator: AIME, birth year and claim age give the 3.6% COLA benefit, 2026–2027 PIA bend points, 62/67/70 reductions and credits, spousal benefit, break-even age, earnings test and taxable Social Security.
+Calculate your US Social Security benefit with the 2027 3.6% COLA: PIA bend points, claiming at 62/67/70, spousal benefit, break-even age and the earnings test.
 
 입력 항목: Your birth year, Average indexed monthly earnings (AIME), Claim age (years), Benefit year (COLA shown), Spouse's PIA at their FRA (optional), Filing status (for taxable Social Security), Other income (pensions, 401(k), IRA, wages, interest), Plan to age (lifetime totals and break-even), Earnings while collecting (if claiming before FRA), Which earnings-test year?.
 
@@ -1316,7 +1316,7 @@ It does not model COLAs after 2027, Medicare Part B premiums deducted from check
 
 URL: https://neminiss.github.io/en/tools/roth-ira/
 
-Enter age, MAGI, filing status, balance and contribution to check your 2026–2027 Roth IRA income limits after the MAGI phase-out, project your tax-free balance at retirement, and compare a Traditional IRA and a taxable brokerage account.
+Check 2026–2027 Roth IRA income limits by MAGI, filing status and age, project tax-free growth to retirement, and compare a Traditional IRA and taxable account.
 
 입력 항목: Tax year for the limits, Filing status, Modified AGI (MAGI) for the year (USD), Your earned income / compensation (USD), Your age at the end of the year, Retirement age, Current Roth IRA balance (USD), Annual contribution you want to make (USD), Expected annual return (%), Covered by a workplace retirement plan (401(k), 403(b), pension)?, Current marginal tax rate — federal + state (%), Expected tax rate in retirement (%), Long-term capital gains rate for the taxable comparison (%), What is not included.
 
@@ -1358,7 +1358,7 @@ It does not model future cost-of-living increases to the contribution limits or 
 
 URL: https://neminiss.github.io/en/tools/401k-retirement/
 
-Project your 401(k) at retirement from salary, age, balance, contribution rate, employer match, return and fees — with the 2026–2027 IRS limits ($24,500 / $25,500, $8,000 / $8,500 catch-up, $11,250 / $11,750 ages 60–63), fee drag and Traditional vs Roth.
+Project your 401(k) at retirement from salary, age, contribution and match — 2026–2027 IRS limits ($24,500 / $25,500, catch-up) and Traditional vs Roth.
 
 입력 항목: Your age at the end of this year, Retirement age, Annual salary (gross, USD), Salary growth — annual (%), Current 401(k) balance (USD), Your contribution rate (% of salary), Employer match — % of your deferral, Employer match — up to % of pay, Expected annual return before fees (%), Plan expense ratio — annual (%), IRS limit year to apply, Current tax rate on a dollar of pay — federal + state (%), Tax rate in retirement (%), What is not included.
 
@@ -1400,7 +1400,7 @@ It holds the chosen year's IRS limits constant for every future year (it does no
 
 URL: https://neminiss.github.io/en/tools/mortgage-payment/
 
-Enter home price, down payment and rate to see your monthly mortgage payment — principal, interest, property tax, insurance, PMI and HOA — plus total interest, the 2026–2027 conforming loan limits ($832,750 / $855,400) and what an extra payment saves.
+Enter home price, down payment and rate to see your monthly mortgage payment (PITI, PMI, HOA), total interest, 2026–2027 loan limits and extra-payment savings.
 
 입력 항목: Home price (USD), Down payment (USD), Interest rate — annual, fixed (%), Loan term, Property tax — annual, % of home value, Homeowners insurance (USD per year), HOA dues (USD per month), PMI rate — annual, % of loan (when LTV > 80%), Extra principal per month (USD, optional), Conforming loan limit to check.
 
@@ -1442,7 +1442,7 @@ It does not model closing costs and escrow prepayments, property-tax and insuran
 
 URL: https://neminiss.github.io/en/tools/capital-gains-tax/
 
-See what your long-term capital gains cost in 2026 or 2027: the 0%, 15% and 20% brackets stacked on your ordinary income, the 3.8% net investment income tax, state tax, and what a short-term sale would cost instead. Free, no sign-up.
+See 2026–2027 long-term capital gains tax at 0%, 15% and 20% stacked on your income, the 3.8% NIIT, state tax and what a short-term sale would cost instead.
 
 입력 항목: Tax year, Filing status, Ordinary income — wages, interest, IRA withdrawals (USD), Long-term capital gain — held more than 1 year (USD), Short-term capital gain — held 1 year or less (USD), Capital gain distributions & qualified dividends, State income tax on the gain, State effective rate on gains (%).
 
@@ -1484,7 +1484,7 @@ It assumes the standard deduction and no other income or deductions beyond what 
 
 URL: https://neminiss.github.io/en/tools/paycheck-net/
 
-Enter your salary, filing status, state and 401(k) to see your 2026 or 2027 take-home pay per paycheck — federal income tax by bracket, Social Security and Medicare (FICA), state tax, the Child Tax Credit, and what the employer pays. Free, no sign-up.
+Enter salary, filing status, state and 401(k) to see 2026–2027 take-home pay: federal tax by bracket, FICA, state tax, the Child Tax Credit and employer cost.
 
 입력 항목: Tax year, Filing status, Pay type, Annual gross salary (USD), Hourly rate (USD), Hours per week, Weeks per year, Pay frequency, Spouse annual wages, joint return only (USD), Pre-tax 401(k) contribution (% of pay), Other pre-tax per year — Section 125 health, HSA (USD), State income tax, State effective rate (%), Qualifying children under 17, Other dependents.
 
@@ -1526,7 +1526,7 @@ The One Big Beautiful Bill Act (Public Law 119-21) kept the current seven federa
 
 URL: https://neminiss.github.io/en/tools/dropshipping-profit/
 
-Enter selling price, supplier cost, shipping, CPA and returns to see what one dropshipping order nets after Shopify fees, plan cost and ad spend — plus break-even ROAS, price for your target margin and a channel comparison across Shopify, Stripe and PayPal.
+Enter selling price, supplier cost, shipping, CPA and returns to see dropshipping profit after Shopify fees and ad spend, plus break-even ROAS and target price.
 
 입력 항목: Selling price (USD), Shipping charged to the customer (USD), Supplier product cost (USD), Supplier shipping you pay (USD), Where you sell, Orders per month, Apps, tools and domain per month (USD), Ad cost per acquisition, CPA (USD), Returns and refunds (% of orders), Target margin (%), Using a payment provider other than Shopify Payments (adds 2% on Basic, 1% on Grow, 0.6% on Advanced).
 
@@ -1564,7 +1564,7 @@ Sales tax registration and filing, refunds of the processing fee on some payment
 
 URL: https://neminiss.github.io/en/tools/pod-cost/
 
-See what one print-on-demand order nets after the provider base cost, shipping, Etsy or Shopify fees, Offsite Ads and ad spend — with December 2026 landed costs for a Bella+Canvas 3001 and the price that protects your margin.
+See what a print-on-demand order nets after base cost, shipping, Etsy or Shopify fees, Offsite Ads and ad spend, with 2026 landed costs and a margin-safe price.
 
 입력 항목: Retail price (item only, USD), Shipping charged to the buyer (USD), Print provider (fills base cost and shipping), Product base cost incl. print (USD), Shipping you pay the provider (USD), Where you sell, Orders per month, Sales tax rate baked into the order (%), Per-order extras (USD), Ad spend per order (USD), Target margin (%), Etsy Offsite Ads applied to this order (15%, or 12% above $10k a year), Currency conversion on Etsy (2.5%).
 
@@ -1602,7 +1602,7 @@ Design time, mockups and photography, samples, refunds and reprints, chargebacks
 
 URL: https://neminiss.github.io/en/tools/store-platform-cost/
 
-Enter your monthly revenue to see what an online store really costs per year on Shopify Basic, Grow and Advanced, WooCommerce, Squarespace and BigCommerce — plan or hosting, card fees, extensions and third-party transaction fees, plus the revenue where Shopify Grow beats a WordPress store.
+Compare annual store costs on Shopify, WooCommerce, Squarespace and BigCommerce: plan, card fees, extensions and third-party fees, plus break-even revenue.
 
 입력 항목: Monthly revenue (USD), Average order value (USD), Platform you are pricing, Bill the plan yearly (where the platform offers it), Use a payment provider other than Shopify Payments (adds the third-party transaction fee), Hosting, if self-hosted (USD/month), Paid extensions (USD/year), Apps and add-ons (USD/month).
 
@@ -1640,7 +1640,7 @@ Themes, email and SMS tools, review apps, ad spend, sales tax filing fees, charg
 
 URL: https://neminiss.github.io/en/tools/payment-fees/
 
-See what a payment processor actually takes: fee per order, effective rate, monthly and annual cost for Stripe, PayPal, Paddle, Lemon Squeezy and Gumroad. Includes merchant-of-record premium, the price you must charge to net a target amount, and December 2026 US rates.
+See what Stripe, PayPal, Paddle, Lemon Squeezy and Gumroad really take: fee per order, effective rate, monthly and annual cost, and the price to net a target.
 
 입력 항목: Average order value (USD), Sales per month, Share paid with a non-US card — 30%, Share paid from a PayPal wallet — 20%, Share that is recurring subscription revenue — 50%, Include Stripe Billing (0.7% on subscription volume), Include Stripe Tax (0.5% per transaction, calculates but does not file), Target net per order (USD).
 
@@ -1812,7 +1812,7 @@ Yes — enter monthly expansion as a percentage of MRR. The result shows net rev
 
 URL: https://neminiss.github.io/en/tools/etsy-fees/
 
-See what Etsy actually takes from a sale in 2026: $0.20 listing, 6.5% transaction fee, 3% + $0.25 processing, Offsite Ads at 15% or 12%. Get profit per order, effective take rate, monthly profit, and the order volume where your own Shopify store becomes cheaper.
+See what Etsy takes from a sale in 2026: $0.20 listing, 6.5% transaction fee, 3% + $0.25 processing and Offsite Ads, plus profit per order and monthly profit.
 
 입력 항목: Item price (USD), Shipping you charge (USD), Shipping label you pay (USD), Materials & labour per unit (USD), Average buyer sales tax — 7%, Share of orders from Offsite Ads — 20%, Orders per month, Target profit per order (USD), My shop has made $10,000+ in the past 365 days (Offsite Ads 12%), Listing currency differs from payout currency (+2.5%).
 

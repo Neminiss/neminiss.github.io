@@ -287,6 +287,9 @@ tr.is-selected td { font-weight: 700; }
   background: var(--surface);
 }
 
+/* Hide the empty ad placeholder until an AdSense unit is inserted. */
+.ad-slot:not(:has(ins.adsbygoogle)) { display: none; }
+
 /* ---------- prose blocks ---------- */
 .prose { max-width: 74ch; }
 .prose h2 { font-size: 1.35rem; }

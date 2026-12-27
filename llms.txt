@@ -7,6 +7,8 @@
 - [절세ETF허브 — 한국어 계산기 대문](https://neminiss.github.io/jeolse-etf-hub/): 계산기 26종 + 허브 안 계산기 3종.
 - [English tools 대문](https://neminiss.github.io/en/): 글로벌 툴 16종.
 - [日本語 マネー節税ハブ 대문](https://neminiss.github.io/jp/): 일본어 계산기 8종(新NISA·ふるさと納税·iDeCo·医療費控除·手取り計算·住宅ローン控除·贈与税·相続税).
+- [절세 가이드](https://neminiss.github.io/jeolse-etf-hub/guides/): 한국어 심층 해설 2편.
+- [日本語ガイド](https://neminiss.github.io/jp/guides/): 일본어 가이드 1편.
 
 ## 허브 페이지 안 계산기 3종 (한국어)
 
@@ -43,6 +45,11 @@
 - [2026 국민연금 예상 수령액 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/national-pension/): 가입기간과 평균소득(B값)으로 2026년 A값 3,193,511원·소득대체율 43% 기준 예상 수령액과 조기·연기수령 손익분기를 계산합니다.
 - [2026 자동차보험 갱신 계산기](https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/): 연간 주행거리로 2026년 삼성화재·DB·현대해상·KB 마일리지 특약 환급액과 실효 보험료를 계산하고 선할인·후할인을 비교합니다.
 
+## 한국어 절세 가이드 2편
+
+- [연말정산 환급액, 12월 마지막 주에 더 받는 체크리스트 (2026)](https://neminiss.github.io/jeolse-etf-hub/guides/year-end-tax-checklist-2026/): 12월 31일 전에 끝내야 하는 연금저축·IRP 900만원, 고향사랑기부 20만원, 카드·월세 공제를 정리한 2026년 귀속 연말정산 체크리스트. 총급여 5,000만원·7,500만원 예시 계산과 흔한 함정 5가지.
+- [연금저축 600만 vs IRP 900만 vs ISA 만기 전환 300만 총정리 (2026)](https://neminiss.github.io/jeolse-etf-hub/guides/pension-saving-irp-isa-2026/): 연금저축 600만원·IRP 합산 900만원 한도, ISA 만기자금 60일 내 전환 300만원 추가 한도, 16.5%/13.2% 환급액과 수령 시 3.3~5.5%·중도해지 16.5%를 예시 3개로 비교한 가이드.
+
 ## English tools
 
 - [HDHP vs PPO Calculator 2026–2027](https://neminiss.github.io/en/tools/hdhp-vs-ppo/): US HDHP vs PPO and HSA/FSA total healthcare cost calculator for 2026–2027 — enter each plan's premium, deductible, coinsurance and out-of-pocket maximum, your expected medical spending, employer HSA money and HSA/FSA tax savings; the calculator adds premiums and cost sharing and subtracts the tax breaks to show the cheaper plan, the break-even medical spending, and the 2026–2027 limits (HSA $4,400/$8,750 and $4,500/$9,000, HDHP minimum deductible $1,700/$3,400 and $1,750/$3,500, out-of-pocket maximum $8,500/$17,000 and $8,700/$17,400, health FSA $3,400/$3,500 with $680/$700 carryover, ACA out-of-pocket maximum $10,600/$21,200 and $12,000/$24,000).
@@ -73,8 +80,14 @@
 - [新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円](https://neminiss.github.io/jp/tools/nisa-2026/): 2026年の新NISA（つみたて投資枠 年120万円・成長投資枠 年240万円・年間投資枠 年360万円・生涯非課税保有限度額 1,800万円、うち成長投資枠 1,200万円）で毎月積み立てた場合の評価額と、課税口座との差額（税率20.315%の税金が0円になる節税メリット）、年ごとの推移、枠の残りを計算します。
 - [ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算](https://neminiss.github.io/jp/tools/furusato-tax/): 2026年（令和8年分）の所得税の基礎控除104万円・給与所得控除の最低額74万円を反映し、年収・配偶者控除・扶養控除から、ふるさと納税で自己負担2,000円で済む寄附額の上限（住民税所得割額×20%÷（90%−所得税率×1.021）＋2,000円）と控除の内訳、年収別・家族構成別の早見表を表示します。
 
+## 日本語ガイド (1편)
+
+- [ふるさと納税 2026 控除上限額の早見表と実例](https://neminiss.github.io/jp/guides/furusato-2026-guide/): ふるさと納税 2026（令和8年分）の控除上限額の早見表（年収500万・700万・1,000万円）と実例計算、ワンストップ特例の締切と落とし穴5つを解説した日本語ガイド。
+
 ## 사이트 정보
-- [사이트 소개](https://neminiss.github.io/jeolse-etf-hub/about.html): 누가 어떤 기준으로 계산하는지, 데이터 출처와 한계.
+- [절세 가이드](https://neminiss.github.io/jeolse-etf-hub/guides/): 계산기로 재현하는 심층 해설 글 목록(한국어).
+- [日本語ガイド](https://neminiss.github.io/jp/guides/): 日本語の解説ガイド一覧.
+- [사이트 소개](https://neminiss.github.io/jeolse-etf-hub/about.html): 누가 어떤 기준으로 계산하는지, 운영 투명성·AI 활용 고지, 정정 이력, 데이터 출처와 한계.
 - [개인정보처리방침](https://neminiss.github.io/jeolse-etf-hub/privacy.html): 쿠키·광고(Google AdSense)와 계산값 비전송 원칙.
 - [이용약관](https://neminiss.github.io/jeolse-etf-hub/terms.html): 결과의 성격(참고용 추정값)과 책임 범위.
 - [전체 문서(llms-full.txt)](https://neminiss.github.io/llms-full.txt): 계산기별 입력 항목과 자주 묻는 질문·답 전체.

@@ -30,7 +30,7 @@
   "url": "https://neminiss.github.io/en/about.html",
   "inLanguage": "en",
   "isPartOf": { "@type": "WebSite", "name": "Neminiss Global Tools", "url": "https://neminiss.github.io/en/" },
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-27"
 }
 </script>
 </head>
@@ -54,11 +54,11 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Global Tools</a><span aria-hidden="true">/</span>About</nav>
     <section class="hero" style="padding-bottom:0">
       <h1>About this site</h1>
-      <p style="color:var(--muted);font-size:0.9rem">Updated December 14, 2026</p>
+      <p style="color:var(--muted);font-size:0.9rem">Updated December 27, 2026</p>
     </section>
 
     <div class="prose">
-      <p>Neminiss Global Tools is a small, independent collection of calculators for people who run a business on the internet — freelancers, indie developers, and founders selling software. It is built and maintained by an individual, not a company, and it stays deliberately narrow: a handful of tools that answer a specific money question well, rather than a portal of thin pages.</p>
+      <p>Neminiss Global Tools is an independent collection of <strong>16 calculators</strong> for workers, retirees, freelancers, investors, homeowners, marketplace sellers, store owners and SaaS founders. It is built and maintained by an individual operator (published under the site’s operator name, not a company), and it stays deliberately focused: each tool answers a specific money question on one screen, shows the arithmetic, and prints the date its inputs were checked.</p>
 
       <h2>Why it exists</h2>
       <p>The same three questions come up constantly when you work for yourself:</p>
@@ -75,22 +75,44 @@
 
       <h2>Where the numbers come from</h2>
       <ul>
-        <li><strong>AI API prices</strong> — the public pricing pages of OpenAI, Anthropic and Google (AI Studio), read on December 14, 2026. Legacy models still in production are listed alongside current flagships so the comparison stays honest.</li>
-        <li><strong>US tax figures</strong> — IRS Revenue Procedure 2025-32 for tax year 2026 and Revenue Procedure 2026-35 for tax year 2027, plus the Social Security Administration’s contribution and benefit base and the Form 1040-ES and Schedule SE instructions.</li>
+        <li><strong>AI API prices</strong> — the public pricing pages of OpenAI, Anthropic and Google (AI Studio), read on December 27, 2026. Legacy models still in production are listed alongside current flagships so the comparison stays honest.</li>
+        <li><strong>US tax figures</strong> — <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" target="_blank" rel="noopener noreferrer">IRS Rev. Proc. 2025-32</a> for tax year 2026 and <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" target="_blank" rel="noopener noreferrer">Rev. Proc. 2026-35</a> for tax year 2027, plus <a href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf" target="_blank" rel="noopener noreferrer">Rev. Proc. 2025-19</a> and <a href="https://www.irs.gov/pub/irs-drop/rp-26-24.pdf" target="_blank" rel="noopener noreferrer">Rev. Proc. 2026-24</a> (HSA/HDHP limits), <a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener noreferrer">IRS Publication 969</a>, <a href="https://www.irs.gov/retirement-plans/roth-iras" target="_blank" rel="noopener noreferrer">IRS — Roth IRAs</a>, and the Form 1040-ES and Schedule SE instructions.</li>
         <li><strong>SaaS benchmarks</strong> — the 2026 Benchmarkit SaaS &amp; AI Metrics report, based on 342 companies and CY2025 data.</li>
-        <li><strong>Korean tools</strong> — the tax, loan, insurance and ETF calculators at <a href="https://neminiss.github.io/">neminiss.github.io</a> use Korean tax law, Financial Services Commission rules and KRX data, and are published in Korean.</li>
+        <li><strong>Korean tools</strong> — the tax, loan, insurance and ETF calculators at <a href="https://neminiss.github.io/">neminiss.github.io</a> use Korean tax law (National Tax Service and the Korean Law Information Center, <a href="https://www.law.go.kr/" target="_blank" rel="noopener noreferrer">law.go.kr</a>), Financial Services Commission rules and KRX data, and are published in Korean.</li>
       </ul>
+      <p>Each calculator page ends with a “Sources” line and, for the core tax and benefits tools, direct links to the official documents (IRS Revenue Procedures, Publication 969, IRS Roth IRA guidance, HealthCare.gov) that were checked to return HTTP 200 when published.</p>
+
+      <h2>How this site is made — operator review, AI assistance and corrections</h2>
+      <p>An individual operator plans the site, verifies every rate against primary sources and gives final approval. Code and first-draft summaries of regulations are prepared with <strong>AI tools used as an assistant</strong>; the operator remains responsible for every rate, limit and disclaimer that ships. The site name and the operator nickname (Neminiss Global Tools operator) are used instead of a personal name.</p>
+      <ul>
+        <li><strong>Operator:</strong> decides which calculators to build, confirms which 2026–2027 figures are enacted (and which are still proposals), and performs the final review.</li>
+        <li><strong>AI assistance:</strong> calculation code, page structure, draft summaries and proofreading. Every tax constant and threshold is checked against official documents before release.</li>
+        <li><strong>Official-source comparison:</strong> IRS Revenue Procedures, Publications and agency guidance (plus, for the Korean site, the National Tax Service, Korean Law Information Center and National Health Insurance Service) are linked at the bottom of each core calculator.</li>
+        <li><strong>Automated tests:</strong> base cases, boundary values and official worked examples are checked by automated test scripts before deployment.</li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <caption style="text-align:left;font-weight:700;padding:6px 0">Correction log (newest first)</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Page</th><th scope="col">Change</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-27</td><td>Korean pension calculator (<code>pension-saving-irp</code>)</td><td>Fixed a display bug that showed the pension income tax rate as “550.0%”; it now shows <strong>5.5%</strong> (wording only — the calculation was unaffected).</td></tr>
+            <tr><td>2026-12-27</td><td>15 core calculators (8 Korean, 4 Japanese, 3 English)</td><td>Added direct links to official sources (National Tax Service, Korean Law Information Center, NHIS, Japan National Tax Agency, Ministry of Internal Affairs and Communications, Financial Services Agency, IRS, HealthCare.gov), each checked for HTTP 200.</td></tr>
+            <tr><td>2026-12-27</td><td>Whole site</td><td>Launched the Japanese guide section, cleaned incorrect hreflang tags on individual tool pages, removed leftover template comments, and updated the English hub description and About page to reflect all 16 tools.</td></tr>
+            <tr><td>2026-12-26</td><td>Whole site</td><td>Removed pre-approval ad placeholder wording and hid empty ad slots.</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <h2>What this site will not do</h2>
       <p>It will not tell you what to invest in, which entity to form, or how to price your product. It will not ask for your email, your tax file or your bank details. It will not pretend an estimate is a filing. The tools are meant to make you better prepared for a conversation with an accountant, a lawyer or your own spreadsheets.</p>
 
       <h2>Corrections</h2>
-      <p>Pricing pages change quietly and tax rules change loudly; both can leave a number stale. If you find an error or an out-of-date rate, write to <a href="mailto:deathyo3@gmail.com">deathyo3@gmail.com</a> with the tool, the figure and the source you are comparing against. Verified corrections are applied and reflected in the page’s update date. Reports are welcome in English or Korean.</p>
+      <p>Pricing pages change quietly and tax rules change loudly; both can leave a number stale. If you find an error or an out-of-date rate, write to <a href="mailto:deathyo3@gmail.com">deathyo3@gmail.com</a> with the tool, the figure and the source you are comparing against. Verified corrections are applied, logged in the table above and reflected in the page’s update date. Reports are welcome in English or Korean.</p>
 
       <h2>Independence</h2>
       <p>The site carries advertising through Google AdSense, and some outbound links are disclosed affiliate links — for example to ElevenLabs on the AI cost page and Baremetrics on the SaaS metrics calculator. If you sign up through one, the site may earn a commission at no extra cost to you; every such link sits next to a disclosure saying so. No provider pays for placement in a comparison table, no provider sees or influences the numbers in a table, and the order of models in the AI cost table is decided by price, not by partnership.</p>
 
-      <p style="margin-top:2em;font-size:0.85rem;color:var(--muted)">See also: <a href="/en/privacy.html">Privacy Policy</a> · <a href="/en/terms.html">Terms of Use</a></p>
+      <p style="margin-top:2em;font-size:0.85rem;color:var(--muted)">See also: <a href="/en/privacy.html">Privacy Policy</a> · <a href="/en/terms.html">Terms of Use</a> · <a href="/jp/about.html">日本語</a> · <a href="/about.html">한국어</a></p>
     </div>
   </div>
 </main>

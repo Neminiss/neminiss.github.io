@@ -1053,7 +1053,7 @@ if (typeof window !== "undefined") window.SHOHIZEI_CSV = SHOHIZEI_CSV;
     } else {
       setStatus(fileName + " を読み込みました（" + state.rows.length + "行・" + state.header.length + "列・" + (state.encoding) + "・区切り " + (state.delimiter === "\t" ? "タブ" : state.delimiter === ";" ? "セミコロン" : "カンマ") + "）", "ok");
     }
-    populateGenericColumns();
+    populateGenericColumns(true);
     if ($("preset").value === "shopify") {
       var det = E.detectShopifyColumns(state.header);
       if (!det.ok && parsed.rows.length) {
@@ -1072,19 +1072,23 @@ if (typeof window !== "undefined") window.SHOHIZEI_CSV = SHOHIZEI_CSV;
     sel.innerHTML = html;
   }
 
-  function populateGenericColumns() {
+  function populateGenericColumns(useAutoDefaults) {
     var headers = state.header;
-    var prevPrice = $("priceCol").value;
-    var prevCmp = $("compareCol").value;
-    var prevName = $("nameCol").value;
-    var prevFilter = $("filterCol").value;
+    var prevPrice = useAutoDefaults ? "" : $("priceCol").value;
+    var prevCmp = useAutoDefaults ? null : $("compareCol").value;
+    var prevName = useAutoDefaults ? null : $("nameCol").value;
+    var prevFilter = useAutoDefaults ? null : $("filterCol").value;
     var autoPrice = E.findColumn(headers, ["price", "variant price", "価格", "価格(税込)", "税込価格", "単価", "料金"]);
     var autoName = E.findColumn(headers, ["title", "name", "商品名", "名称", "品名"]);
     var autoCmp = E.findColumn(headers, ["compare at price", "variant compare at price", "割引前価格", "定価", "通常価格"]);
-    populateSelect($("priceCol"), headers, { noneLabel: "価格列を選択", noneValue: "", selected: prevPrice !== "" ? prevPrice : String(autoPrice >= 0 ? autoPrice : "") });
-    populateSelect($("compareCol"), headers, { noneLabel: "使わない", noneValue: "-1", selected: prevCmp !== "" ? prevCmp : String(autoCmp >= 0 ? autoCmp : -1) });
-    populateSelect($("nameCol"), headers, { noneLabel: "使わない", noneValue: "-1", selected: prevName !== "" ? prevName : String(autoName >= 0 ? autoName : -1) });
-    populateSelect($("filterCol"), headers, { noneLabel: "絞り込まない", noneValue: "-1", selected: prevFilter !== "" ? prevFilter : "-1" });
+    var selPrice = (prevPrice !== "" && prevPrice != null) ? prevPrice : String(autoPrice >= 0 ? autoPrice : "");
+    var selCmp = (prevCmp !== null && prevCmp !== "" && prevCmp !== "-1") ? prevCmp : String(autoCmp >= 0 ? autoCmp : -1);
+    var selName = (prevName !== null && prevName !== "" && prevName !== "-1") ? prevName : String(autoName >= 0 ? autoName : -1);
+    var selFilter = (prevFilter !== null && prevFilter !== "") ? prevFilter : "-1";
+    populateSelect($("priceCol"), headers, { noneLabel: "価格列を選択", noneValue: "", selected: selPrice });
+    populateSelect($("compareCol"), headers, { noneLabel: "使わない", noneValue: "-1", selected: selCmp });
+    populateSelect($("nameCol"), headers, { noneLabel: "使わない", noneValue: "-1", selected: selName });
+    populateSelect($("filterCol"), headers, { noneLabel: "絞り込まない", noneValue: "-1", selected: selFilter });
   }
 
   function currentOptions() {

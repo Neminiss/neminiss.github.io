@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E">
+<meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>食料品 消費税1% CSV価格変換ツール 2027｜Shopify対応・ブラウザ完結</title>
+<meta name="description" content="2027年4月1日からの食料品消費税8%→1%（令和8年法律第102号）に合わせ、Shopify商品CSVやECのCSVの税込価格・割引前価格を一括変換。切捨・四捨五入・切上、8%→1%/1%→8%、スキップ報告、UTF-8 BOMのCSVダウンロードに対応。CSVはブラウザ内だけで処理し外部送信しません。">
+<meta name="keywords" content="消費税 1%, 食料品 消費税 1%, 2027年4月1日 消費税, 消費税 価格 変換, CSV 消費税 変換, Shopify 消費税 変更, Variant Price, 令和8年法律第102号, 税込価格 計算, 消費税 8% 1%, 2029年 消費税 8%, 食品 EC 消費税, 総額表示">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jp/tools/shohizei-1percent-csv/">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="マネー節税ハブ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="食料品 消費税1% CSV価格変換ツール 2027 — Shopify・ECの税込価格を一括変換">
+<meta property="og:description" content="2027年4月1日からの食料品消費税8%→1%に合わせて、Shopify商品CSVやECのCSVの税込価格・割引前価格を一括変換。8%→1%/1%→8%、切捨・四捨五入・切上、スキップ報告、UTF-8 BOMのCSV出力。CSVはブラウザ内だけで処理します。">
+<meta property="og:url" content="https://neminiss.github.io/jp/tools/shohizei-1percent-csv/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="食料品 消費税1% CSV価格変換ツール 2027｜Shopify対応">
+<meta name="twitter:description" content="2027年4月1日からの食料品消費税8%→1%に合わせ、Shopify商品CSVの税込価格・割引前価格を一括変換。切捨・四捨五入・切上、8%→1%/1%→8%、UTF-8 BOM出力。CSVはブラウザ内だけで処理。">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jp/tools/shohizei-1percent-csv/#app",
+      "name": "食料品 消費税1% CSV価格変換ツール 2027",
+      "url": "https://neminiss.github.io/jp/tools/shohizei-1percent-csv/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "CSVConverter",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 対応ブラウザ",
+      "inLanguage": "ja",
+      "isAccessibleForFree": true,
+      "description": "2027年4月1日から2029年3月31日まで飲食料品（酒類を除く）に適用される消費税率1%（令和8年法律第102号）に合わせて、Shopify商品CSVやECの商品CSVの税込価格・割引前価格を一括変換します。8%→1%と1%→8%の双方向、端数処理は切捨・四捨五入・切上、税抜価格維持と差額折半の2方式、変更・変更なし・スキップ・要確認のレポート、変換後CSVと変更レポートCSVのUTF-8 BOMダウンロードに対応。CSVはブラウザ内だけで処理し、サーバーへ送信しません。",
+      "featureList": [
+        "CSVドラッグ&ドロップまたはファイル選択。サンプルCSVのワンクリック体験つき",
+        "Shopify商品CSVプリセット（Variant Price・Variant Compare At Priceを自動検出）と、汎用EC CSVプリセット（価格列・割引前価格列・対象フィルタ列を手動指定）",
+        "変換方向は8%→1%（2027年4月1日〜2029年3月31日）と1%→8%（2029年4月1日〜）の双方向",
+        "端数処理は切捨・四捨五入・切上、価格方式は税抜価格維持（新価格＝旧価格×(1＋新税率)÷(1＋旧税率)）と差額折半",
+        "変更・変更なし・スキップ（空欄・数字でない・マイナス）・要確認（すでに変換先税率の疑いがある価格）を件数と理由でレポート",
+        "変換前→変換後の比較プレビュー表と、UTF-8 BOM付きCSVダウンロード2種（変換後CSV・変更レポートCSV）。日本語Excelで文字化けしない",
+        "読み込みはUTF-8とShift_JISを自動判別。CSVはブラウザ内だけで処理し、外部送信・保存なし"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "publisher": {
+        "@type": "Organization",
+        "name": "マネー節税ハブ",
+        "url": "https://neminiss.github.io/jp/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "計算機一覧", "item": "https://neminiss.github.io/jp/" },
+        { "@type": "ListItem", "position": 2, "name": "食料品 消費税1% CSV価格変換ツール 2027", "item": "https://neminiss.github.io/jp/tools/shohizei-1percent-csv/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jp/tools/shohizei-1percent-csv/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "食料品の消費税率はいつから1%になりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "令和8年法律第102号（2026年12月18日公布）により、2027年（令和9年）4月1日から2029年（令和11年）3月31日までの2年間、飲食料品（酒類を除く）の消費税率が8%から1%（国税0.78%＋地方0.22%）に引き下げられます。2029年4月1日からは8%に戻ります。当ツールはこの2つの切り替え（8%→1%、1%→8%）の両方に対応しています。" }
+        },
+        {
+          "@type": "Question",
+          "name": "外食・酒類・テイクアウトは1%の対象ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "外食と酒類は1%の対象外で10%のままです。持ち帰り（テイクアウト）と出前・デリバリーは飲食料品として1%の対象です。週2回以上発行される新聞の定期購読は8%のままです。CSVに外食・酒類の商品が混ざっている場合は、汎用ECモードの「対象フィルタ列」で飲食料品だけに絞るか、変換後に該当行を手で戻してください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "税込価格はどう計算しますか？（例：1,080円はいくらになりますか）",
+          "acceptedAnswer": { "@type": "Answer", "text": "税抜価格を維持する標準方式では「新価格＝旧価格×（1＋新税率）÷（1＋旧税率）」で計算します。8%→1%なら旧価格×101÷108です。1,080円（税抜1,000円）は1,010円、432円（税抜400円）は404円、756円（税抜700円）は707円になります。端数処理は切捨・四捨五入・切上から選べ、既定は切捨です。1,350円は1,262.5円となり、切捨なら1,262円、四捨五入・切上なら1,263円です。差額を折半する方式では1,080円は1,045円になります。" }
+        },
+        {
+          "@type": "Question",
+          "name": "割引前価格（Variant Compare At Price）はどうなりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "Shopifyの商品CSVでは「Variant Price」と「Variant Compare At Price」を自動で検出し、同じ税率・端数処理で割引前価格も変換します（チェックを外せば割引前価格は変更しません）。変換後の割引前価格が販売価格以下になる場合は、割引前価格として意味を失うため、元の差額を保つか空欄にします。割引前価格が空欄の行は空欄のままにします。" }
+        },
+        {
+          "@type": "Question",
+          "name": "スキップや「すでに1%の疑い」とは何ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "価格が空欄・数字として読めない・マイナスの行は変換せずスキップし、件数と理由を表示します。また、変換先の税率で割り戻した税抜価格が10円単位のきれいな整数になる価格（例：8%→1%で1,010円、1%→8%で1,080円）は、すでに変換済みの可能性があるため「要確認」として既定では変換しません。チェックを入れれば要確認の行も変換できます。元のCSVは上書きせず、変換後CSVを別名でダウンロードしてバックアップを残してください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "CSVの文字コードやExcelとの相性は大丈夫ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "読み込みはUTF-8とShift_JIS（日本語Excelの既定）を自動判別し、ダウンロードする変換後CSV・変更レポートCSVはどちらもUTF-8 BOM付き・CRLF改行で出力するため、WindowsのExcelで開いても日本語が文字化けしません。CSVはブラウザ内だけで処理し、サーバーへ送信・保存することはありません。" }
+        },
+        {
+          "@type": "Question",
+          "name": "2027年4月1日より前に契約した定期購入や、総額表示の特例はどう扱いますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "2027年1月1日前に契約した定期供給で同年4月1日前に対価を領収している部分や、通信販売で2027年1月1日前に条件を提示して4月1日前に申し込まれたものは、経過措置として8%のままです。また、総額表示は準備が間に合わない場合に限り2027年2月1日から5月31日まで8%表示と1%表示の混在が認められています。当ツールは販売価格の一括変換のみを行い、契約日や引渡日による経過措置の判定はしません。個別の請求書・帳簿の処理は税理士等にご確認ください。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  .dropzone {
+    border: 2px dashed var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface-2);
+    padding: 22px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .dropzone:hover, .dropzone:focus-within { border-color: var(--brand); background: var(--brand-soft); }
+  .dropzone.drag { border-color: var(--brand); background: var(--brand-soft); }
+  .dropzone p { margin: 0 0 4px; }
+  .dropzone .dz-title { font-weight: 700; color: var(--ink); }
+  .dropzone .dz-sub { font-size: 0.82rem; color: var(--muted); }
+  .dropzone input[type="file"] { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .file-status { font-size: 0.84rem; color: var(--muted); margin-top: 8px; min-height: 1.4em; }
+  .file-status.ok { color: var(--good); }
+  .file-status.err { color: var(--bad); }
+  .option-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 560px) { .option-grid { grid-template-columns: minmax(0, 1fr); } }
+  .hidden { display: none !important; }
+  .tag-chip { display: inline-block; font-size: 0.76rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line-strong); color: var(--ink-soft); background: var(--surface-2); white-space: nowrap; }
+  .tag-chip.good { color: var(--good); background: var(--good-soft); border-color: color-mix(in srgb, var(--good) 35%, transparent); }
+  .tag-chip.warn { color: var(--warn); background: var(--warn-soft); border-color: color-mix(in srgb, var(--warn) 35%, transparent); }
+  .tag-chip.bad { color: var(--bad); background: var(--bad-soft); border-color: color-mix(in srgb, var(--bad) 35%, transparent); }
+  .tag-chip.mute { color: var(--muted); }
+  .actions-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .btn[disabled] { opacity: 0.45; cursor: not-allowed; }
+  .preview-note { font-size: 0.82rem; color: var(--muted); margin: 8px 0 0; }
+  .filter-row { margin-top: 10px; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/jp/"><span class="mark" aria-hidden="true">N</span>マネー節税ハブ</a>
+    <nav class="site-nav" aria-label="メイン">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/tools/shohizei-1percent-csv/" aria-current="page">消費税1% CSV</a>
+      <a href="/jp/tools/inheritance-tax-2026/">相続税</a>
+      <a href="/jp/tools/gift-tax-2026/">贈与税</a>
+      <a href="/jp/tools/housing-loan-deduction-2026/">住宅ローン控除</a>
+      <a href="/jp/tools/take-home-pay-2026/">手取り計算</a>
+      <a href="/jp/tools/nisa-2026/">新NISA</a>
+      <a href="/jp/tools/furusato-tax/">ふるさと納税</a>
+      <a href="/jp/tools/ideco-2026/">iDeCo</a>
+      <a href="/jp/tools/medical-deduction-2026/">医療費控除</a>
+      <a href="/jp/about.html">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="/jp/">計算機一覧</a><span>/</span><span>食料品 消費税1% CSV価格変換ツール 2027</span>
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">令和8年法律第102号 · 食料品 8%→1%（2027年4月1日〜2029年3月31日）· Shopify・EC対応 · CSV外部送信なし</span>
+      <h1>食料品 消費税1% CSV価格変換 — 税込価格をブラウザだけで一括変換</h1>
+      <p class="lead">2027年4月1日から、飲食料品（酒類を除く）の消費税率が<strong>8%→1%</strong>に引き下げられます（令和8年法律第102号・2026年12月18日公布）。Shopifyの商品CSVやECの商品CSVを読み込むと、<strong>税込価格（Variant Price）と割引前価格（Variant Compare At Price）</strong>を自動で見つけ、<strong>税抜価格を維持する新価格（1,080円→1,010円）</strong>を計算して、変換前後の比較表と<strong>UTF-8 BOM付きのCSV</strong>をダウンロードできます。<strong>8%→1%（2027年4月1日）と1%→8%（2029年4月1日の戻し）</strong>の双方向対応。CSVはブラウザ内だけで処理し、外部へ送信しません。</p>
+      <p style="font-size:0.85rem;color:var(--muted)">制度の数字を確認した日 <strong>2027年1月1日</strong> &middot; 日本円 &middot; 計算とCSV処理はすべてブラウザ内で実行 &middot; <a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm" target="_blank" rel="noopener noreferrer">国税庁 消費税率引下げ特設サイト</a></p>
+      <p class="promo-note">※ 本ページはプロモーション（PR・広告）を含みます</p>
+    </section>
+
+    <aside class="ad-slot" data-ad-slot="top" aria-label="広告">広告</aside>
+
+    <section class="calc" aria-label="食料品 消費税1% CSV価格変換ツール">
+      <div class="panel">
+        <h2>1. CSVを読み込んで条件を選ぶ</h2>
+
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="CSVファイルを選択、またはドラッグ&ドロップ">
+          <p class="dz-title">CSVをここにドラッグ&ドロップ</p>
+          <p class="dz-sub">またはクリックしてファイルを選択（.csv / カンマ・タブ・セミコロン区切り / UTF-8・Shift_JIS 自動判別）</p>
+          <input type="file" id="fileInput" accept=".csv,text/csv,text/plain">
+        </div>
+        <div class="btn-row" style="margin-top:10px">
+          <button type="button" class="btn secondary" id="btnSample">サンプルCSVで試す（Shopify商品CSV）</button>
+          <button type="button" class="btn secondary" id="btnReset">クリア</button>
+        </div>
+        <p class="file-status" id="fileStatus" aria-live="polite">まだCSVが読み込まれていません。サンプルCSVで試せます。</p>
+
+        <form id="optionForm" onsubmit="return false" style="margin-top:14px">
+          <div class="option-grid">
+            <div class="field">
+              <label for="preset">CSVプリセット</label>
+              <select id="preset">
+                <option value="shopify" selected>Shopify 商品CSV（Variant Price 自動検出）</option>
+                <option value="generic">汎用EC CSV（列を自分で選ぶ）</option>
+              </select>
+              <p class="hint">Shopifyは「Variant Price」「Variant Compare At Price」「Title」をヘッダーから自動で探します。</p>
+            </div>
+            <div class="field">
+              <label for="direction">変換方向</label>
+              <select id="direction">
+                <option value="cut" selected>8% → 1%（2027年4月1日〜2029年3月31日）</option>
+                <option value="return">1% → 8%（2029年4月1日〜の戻し）</option>
+              </select>
+              <p class="hint">2027年4月1日の引下げと、2029年4月1日の8%への戻しの両方に対応します。</p>
+            </div>
+          </div>
+
+          <div class="option-grid">
+            <div class="field">
+              <label for="rounding">端数処理（円未満）</label>
+              <select id="rounding">
+                <option value="floor" selected>切捨（国税庁Q&Aの例 10,800円→10,100円と同じ）</option>
+                <option value="half_up">四捨五入</option>
+                <option value="ceil">切上</option>
+              </select>
+              <p class="hint">1,350円（8%・税抜1,250円）は1,262.5円 → 切捨1,262円／四捨五入・切上1,263円。</p>
+            </div>
+            <div class="field">
+              <label for="mode">価格の決め方</label>
+              <select id="mode">
+                <option value="net_keep" selected>税抜価格を維持（標準）</option>
+                <option value="half">差額を折半（旧価格と新価格の中間）</option>
+              </select>
+              <p class="hint">標準は 新価格＝旧価格×(1＋新税率)÷(1＋旧税率)。折半は 1,080円→1,045円。</p>
+            </div>
+          </div>
+
+          <div id="genericFields" class="hidden" style="margin-top:4px;border-top:1px solid var(--line);padding-top:12px">
+            <div class="option-grid">
+              <div class="field">
+                <label for="priceCol">価格列（必須）</label>
+                <select id="priceCol"><option value="">CSVを読み込むと選択できます</option></select>
+              </div>
+              <div class="field">
+                <label for="compareCol">割引前価格列（任意）</label>
+                <select id="compareCol"><option value="-1">使わない</option></select>
+              </div>
+            </div>
+            <div class="option-grid">
+              <div class="field">
+                <label for="nameCol">商品名列（プレビュー用・任意）</label>
+                <select id="nameCol"><option value="-1">使わない</option></select>
+              </div>
+              <div class="field">
+                <label for="filterCol">対象フィルタ列（任意）</label>
+                <select id="filterCol"><option value="-1">絞り込まない</option></select>
+              </div>
+            </div>
+            <div class="field filter-row">
+              <label for="filterValue">フィルタ値（上の列に「含む」行だけを変換）</label>
+              <input type="text" id="filterValue" placeholder="例：食品 ／ 飲食料品 ／ お菓子" autocomplete="off">
+              <p class="hint">外食・酒類など1%の対象外商品を除外したいときに使います。空欄ならすべての行が対象です。</p>
+            </div>
+          </div>
+
+          <div class="field" id="shopifyFields" style="margin-top:4px;border-top:1px solid var(--line);padding-top:12px">
+            <label class="check"><input type="checkbox" id="updateCompareAt" checked> 割引前価格（Variant Compare At Price）も同じ税率・端数処理で変換する</label>
+            <label class="check"><input type="checkbox" id="forceSuspect"> 「すでに変換先税率の疑い」がある行も変換する（既定ではスキップして要確認にします）</label>
+          </div>
+          <div class="field hidden" id="genericSuspectField">
+            <label class="check"><input type="checkbox" id="forceSuspectGeneric"> 「すでに変換先税率の疑い」がある行も変換する（既定ではスキップして要確認にします）</label>
+          </div>
+        </form>
+
+        <div class="note" style="margin-bottom:0">
+          <p><strong>対象は飲食料品（酒類を除く）です。</strong>外食と酒類は10%、週2回以上発行の新聞の定期購読は8%のまま。2027年1月1日前の契約に基づく定期供給の経過措置や、2027年2月1日〜5月31日の総額表示の特例（8%表示と1%表示の混在）はこのツールでは判定しません。変換後のCSVをアップロードする前に、必ず元ファイルのバックアップを残してください。</p>
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="headline">
+          <p class="label">変換プレビュー</p>
+          <p class="value" id="headlineValue">CSVを読み込んでください</p>
+          <p class="sub" id="headlineSub">変更行数と差額の合計を表示します</p>
+        </div>
+        <div class="kpis">
+          <div class="kpi">
+            <p class="k">変更した行</p>
+            <p class="v" id="kpiChanged">0</p>
+            <p class="n" id="kpiChangedN">価格が変わった行</p>
+          </div>
+          <div class="kpi">
+            <p class="k">変更なし</p>
+            <p class="v" id="kpiUnchanged">0</p>
+            <p class="n">0円などで価格が同じ行</p>
+          </div>
+          <div class="kpi">
+            <p class="k">スキップ</p>
+            <p class="v" id="kpiSkipped">0</p>
+            <p class="n" id="kpiSkippedN">空欄・数字でない・マイナス</p>
+          </div>
+          <div class="kpi">
+            <p class="k">要確認</p>
+            <p class="v" id="kpiSuspect">0</p>
+            <p class="n">すでに変換先税率の疑い</p>
+          </div>
+        </div>
+        <div class="breakdown">
+          <div class="brow"><span class="k">対象行数（フィルタ後）</span><span class="v" id="rowTotal">0行</span></div>
+          <div class="brow"><span class="k">価格合計（変更前 → 変更後）</span><span class="v" id="sumPrices">—</span></div>
+          <div class="brow"><span class="k">差額合計（税込・行合計）</span><span class="v" id="sumDiff">—</span></div>
+          <div class="brow"><span class="k">割引前価格を変更した行</span><span class="v" id="cmpChanged">0行</span></div>
+          <div class="brow total"><span class="k">変換後のCSVダウンロード</span><span class="v" id="downloadState">CSVを読み込むと有効になります</span></div>
+        </div>
+        <div class="verdict" id="verdict">CSVを読み込むと、ここに変換の結果と注意点を表示します。</div>
+        <div class="actions-row">
+          <button type="button" class="btn" id="btnDownloadCsv" disabled>変換後CSVをダウンロード</button>
+          <button type="button" class="btn secondary" id="btnDownloadReport" disabled>変更レポートCSVをダウンロード</button>
+        </div>
+        <p class="preview-note">出力はUTF-8 BOM付き・CRLF改行（日本語Excel対応）。CSVはブラウザ内だけで処理され、外部に送信・保存されません。</p>
+      </div>
+    </section>
+
+    <div style="margin-top:30px">
+      <h2 style="margin-top:0">変換前 → 変換後のプレビュー</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>商品名</th>
+              <th class="num">旧価格（税込）</th>
+              <th class="num">新価格（税込）</th>
+              <th class="num">差額</th>
+              <th class="num">割引前価格（旧 → 新）</th>
+              <th>判定</th>
+            </tr>
+          </thead>
+          <tbody id="previewBody">
+            <tr><td colspan="7">CSVを読み込むと、行ごとの変換前後の価格を表示します（表示は先頭200行まで、集計は全行）。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="preview-note" id="previewNote"></p>
+    </div>
+
+    <div class="prose">
+      <h2>使い方（4ステップ）</h2>
+      <ol>
+        <li><strong>CSVを読み込む</strong> — ショップ管理画面から書き出した商品CSVをドラッグ&ドロップするか、ファイルを選択します。ファイルがなくても「サンプルCSVで試す」で同じ画面を確認できます。</li>
+        <li><strong>プリセットと方向を選ぶ</strong> — Shopifyの商品CSVなら「Variant Price」「Variant Compare At Price」を自動で検出します。それ以外のECのCSVは「汎用EC CSV」を選び、価格列（必要なら割引前価格列・商品名列・対象フィルタ列）を指定します。</li>
+        <li><strong>端数処理と価格の決め方を確認する</strong> — 既定は「切捨」＋「税抜価格を維持」。必要に応じて「四捨五入」「切上」「差額を折半」に切り替えると、プレビューと集計がその場で変わります。</li>
+        <li><strong>変換後CSVをダウンロードして確認する</strong> — 変換後CSVは元と同じ列構成のまま価格列だけを書き換えたファイルです。変更レポートCSVには行ごとの旧価格・新価格・差額・判定が入ります。元のCSVは上書きされないので、アップロード前にバックアップとして残してください。</li>
+      </ol>
+
+      <h2>計算式 — 税抜価格を維持して8%→1%にする</h2>
+      <p>総額表示（税込価格）の商品で税率だけが変わるとき、税抜価格をそのままにすると新価格は次の式で求まります。旧価格を P、旧税率を f、新税率を t とすると、<strong>新価格 ＝ P × (1＋t) ÷ (1＋f)</strong> です。8%→1%なら <strong>P × 101 ÷ 108</strong>、1%→8%なら <strong>P × 108 ÷ 101</strong> になります。</p>
+      <div class="formula">
+        新価格（税抜維持）＝ 旧価格 × (100 ＋ 新税率%) ÷ (100 ＋ 旧税率%)<br>
+        例：1,080円（税抜1,000円）→ 1,080 × 101 ÷ 108 ＝ 1,010円<br>
+        例：432円（税抜400円）→ 432 × 101 ÷ 108 ＝ 404円<br>
+        例：756円（税抜700円）→ 756 × 101 ÷ 108 ＝ 707円<br>
+        差額折半 ＝ (旧価格 ＋ 税抜維持の新価格) ÷ 2　例：1,080円 → 1,045円
+      </div>
+      <p>計算は浮動小数点を使わず、整数の比（分数）で行っています。8%→1%で切捨て、その後1%→8%で四捨五入に戻すと、1円以内の誤差で元の価格に戻ります（100〜2,999円で検証済み）。</p>
+
+      <h2>端数処理と「すでに1%の疑い」の判定</h2>
+      <p>円未満の端数は<strong>切捨・四捨五入・切上</strong>から選べます。国税庁Q&Aの例（月10,800円の定期便→月10,100円）は、税抜1,000円を維持する切捨てと同じ結果です。1,350円（税抜1,250円）は1,262.5円になるため、切捨なら1,262円、四捨五入・切上なら1,263円になります。</p>
+      <p>変換先の税率で割り戻した税抜価格が<strong>10円単位のきれいな整数</strong>になる価格（例：8%→1%で1,010円、1%→8%で1,080円）は、すでに変換済みのCSVを誤って二重変換しないよう「<strong>要確認</strong>」として既定では変換しません。要確認の行も変換したい場合はチェックボックスをオンにしてください。</p>
+      <ul>
+        <li><strong>変更</strong> — 税込価格が変わった行（割引前価格のみ変わった行は「変更なし」と表示し、割引前価格の変更数に数えます）。</li>
+        <li><strong>変更なし</strong> — 0円の商品など、計算結果が旧価格と同じ行。</li>
+        <li><strong>スキップ</strong> — 価格が空欄・数字として読めない（例：abc）・マイナスの行。理由ごとに件数を表示し、行は元のまま出力します。</li>
+        <li><strong>要確認</strong> — 上記の「すでに変換先税率の疑い」がある行。既定では元のまま出力します。</li>
+        <li><strong>対象外（フィルタ）</strong> — 汎用ECモードの対象フィルタ列で「含む」に一致しなかった行。変換せずそのまま出力します。</li>
+      </ul>
+
+      <h2>対象になる食品・ならない食品（2027年4月1日〜2029年3月31日）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>品目・取引</th><th>2027年4月1日〜2029年3月31日</th><th>備考</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>飲食料品（酒類を除く）</td><td><strong>1%</strong>（国税0.78%＋地方0.22%）</td><td>スーパー・通販の食品、テイクアウト、出前・デリバリーが対象</td></tr>
+            <tr><td>外食</td><td>10%</td><td>店内飲食は対象外。持ち帰りは1%</td></tr>
+            <tr><td>酒類</td><td>10%</td><td>ビール・日本酒・ワインなど</td></tr>
+            <tr><td>週2回以上発行の新聞の定期購読</td><td>8%</td><td>1%の対象外</td></tr>
+            <tr><td>2027年1月1日前に契約した定期供給（経過措置）</td><td>8%</td><td>2027年4月1日前に対価を領収している部分など</td></tr>
+            <tr><td>2029年4月1日以降</td><td>8%に戻る</td><td>当ツールの「1% → 8%」で逆変換</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">出典：令和8年法律第102号「租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律」（2026年12月18日公布・2027年4月1日施行）、国税庁「消費税率引下げ特設サイト」・Q&A・リーフレット、内閣官房「消費税の引下げ・給付金に関する特設ページ」。数字は2027年1月1日確認時点です。</p>
+      <div class="note">
+        <p><strong>公式情報へのリンク（2027-01-01にHTTP 200で確認）</strong></p>
+        <ul>
+          <li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm" target="_blank" rel="noopener noreferrer">国税庁 消費税率引下げ特設サイト</a></li>
+          <li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf" target="_blank" rel="noopener noreferrer">国税庁 Q&amp;A（PDF）</a></li>
+          <li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf" target="_blank" rel="noopener noreferrer">国税庁 リーフレット（PDF）</a></li>
+          <li><a href="https://www.cas.go.jp/jp/seisaku/shouhizei_zeigakukoujo/index.html" target="_blank" rel="noopener noreferrer">内閣官房 消費税の引下げ・給付金に関する特設ページ</a></li>
+        </ul>
+      </div>
+
+      <h2>CSV・Excelで使うときの注意</h2>
+      <ul>
+        <li><strong>文字コード</strong> — 読み込みはUTF-8とShift_JIS（日本語Excelの既定）を自動判別します。出力はUTF-8 BOM付き・CRLF改行で、WindowsのExcelで開いても文字化けしません。元がShift_JISだった場合、出力したCSVをExcelで上書き保存すると文字コードが変わることがあるので、バックアップは元のまま残してください。</li>
+        <li><strong>価格の書き方</strong> — 変換した価格は「1010」のような半角数字の整数で出力します（カンマ・¥記号なし）。「¥1,080」「１０８０」「1080.0」のようにカンマ・通貨記号・全角数字・小数点が付いていても読み取れます。</li>
+        <li><strong>割引前価格の整合</strong> — 変換後の割引前価格が販売価格以下になるときは、元の差額を保つか空欄にします。割引前価格がもともと空欄の行は空欄のままです。</li>
+        <li><strong>CSVの書き戻し</strong> — 変換後CSVは元の行数・列数・ヘッダーを保ち、価格列（と割引前価格列）だけを書き換えます。スキップ・要確認・対象外の行は元の値をそのまま残します。</li>
+        <li><strong>プライバシー</strong> — ファイルはブラウザ内のJavaScriptだけで処理し、サーバーへアップロード・保存しません。ページを閉じると読み込んだ内容は消えます。</li>
+      </ul>
+    </div>
+
+    <h2>消費税1% CSV価格変換のよくある質問</h2>
+    <div class="faq">
+      <details>
+        <summary>食料品の消費税率はいつから1%になりますか？</summary>
+        <p>令和8年法律第102号（2026年12月18日公布）により、2027年（令和9年）4月1日から2029年（令和11年）3月31日までの2年間、飲食料品（酒類を除く）の消費税率が8%から1%（国税0.78%＋地方0.22%）に引き下げられます。2029年4月1日からは8%に戻ります。当ツールはこの2つの切り替え（8%→1%、1%→8%）の両方に対応しています。</p>
+      </details>
+      <details>
+        <summary>外食・酒類・テイクアウトは1%の対象ですか？</summary>
+        <p>外食と酒類は1%の対象外で10%のままです。持ち帰り（テイクアウト）と出前・デリバリーは飲食料品として1%の対象です。週2回以上発行される新聞の定期購読は8%のままです。CSVに外食・酒類の商品が混ざっている場合は、汎用ECモードの「対象フィルタ列」で飲食料品だけに絞るか、変換後に該当行を手で戻してください。</p>
+      </details>
+      <details>
+        <summary>税込価格はどう計算しますか？（例：1,080円はいくらになりますか）</summary>
+        <p>税抜価格を維持する標準方式では「新価格＝旧価格×（1＋新税率）÷（1＋旧税率）」で計算します。8%→1%なら旧価格×101÷108です。1,080円（税抜1,000円）は1,010円、432円（税抜400円）は404円、756円（税抜700円）は707円になります。端数処理は切捨・四捨五入・切上から選べ、既定は切捨です。1,350円は1,262.5円となり、切捨なら1,262円、四捨五入・切上なら1,263円です。差額を折半する方式では1,080円は1,045円になります。</p>
+      </details>
+      <details>
+        <summary>割引前価格（Variant Compare At Price）はどうなりますか？</summary>
+        <p>Shopifyの商品CSVでは「Variant Price」と「Variant Compare At Price」を自動で検出し、同じ税率・端数処理で割引前価格も変換します（チェックを外せば割引前価格は変更しません）。変換後の割引前価格が販売価格以下になる場合は、割引前価格として意味を失うため、元の差額を保つか空欄にします。割引前価格が空欄の行は空欄のままにします。</p>
+      </details>
+      <details>
+        <summary>スキップや「すでに1%の疑い」とは何ですか？</summary>
+        <p>価格が空欄・数字として読めない・マイナスの行は変換せずスキップし、件数と理由を表示します。また、変換先の税率で割り戻した税抜価格が10円単位のきれいな整数になる価格（例：8%→1%で1,010円、1%→8%で1,080円）は、すでに変換済みの可能性があるため「要確認」として既定では変換しません。チェックを入れれば要確認の行も変換できます。元のCSVは上書きせず、変換後CSVを別名でダウンロードしてバックアップを残してください。</p>
+      </details>
+      <details>
+        <summary>CSVの文字コードやExcelとの相性は大丈夫ですか？</summary>
+        <p>読み込みはUTF-8とShift_JIS（日本語Excelの既定）を自動判別し、ダウンロードする変換後CSV・変更レポートCSVはどちらもUTF-8 BOM付き・CRLF改行で出力するため、WindowsのExcelで開いても日本語が文字化けしません。CSVはブラウザ内だけで処理し、サーバーへ送信・保存することはありません。</p>
+      </details>
+      <details>
+        <summary>2027年4月1日より前に契約した定期購入や、総額表示の特例はどう扱いますか？</summary>
+        <p>2027年1月1日前に契約した定期供給で同年4月1日前に対価を領収している部分や、通信販売で2027年1月1日前に条件を提示して4月1日前に申し込まれたものは、経過措置として8%のままです。また、総額表示は準備が間に合わない場合に限り2027年2月1日から5月31日まで8%表示と1%表示の混在が認められています。当ツールは販売価格の一括変換のみを行い、契約日や引渡日による経過措置の判定はしません。個別の請求書・帳簿の処理は税理士等にご確認ください。</p>
+      </details>
+    </div>
+
+    <section class="card partner-card" aria-labelledby="amazon-csv-2027">
+      <p class="promo-note">※ 本ページはプロモーション（PR・広告）を含みます</p>
+      <span class="tag">Amazon.co.jp</span>
+      <h3 id="amazon-csv-2027">CSV・Excelでの価格更新と確定申告の備えを、書籍で確認する</h3>
+      <p>CSVの一括置換やExcelでの商品管理、消費税の仕組みを1冊で確認しておくと、価格改定の作業が慌ただしくなったときにも落ち着いて対応できます。売上や仕入れの記録を整えるタイミングにも役立つ入門書を探せます。</p>
+      <p><a class="btn" href="https://www.amazon.co.jp/s?k=%E6%B6%88%E8%B2%BB%E7%A8%8E%20%E5%80%A4%E4%B8%8A%E3%81%92%20CSV%20Excel%20%E6%9C%AC&amp;tag=moneysetsuzei-22" target="_blank" rel="noopener noreferrer sponsored">Amazonで「消費税 値上げ CSV Excel 本」を探す →</a></p>
+      <p class="disclosure">Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
+    </section>
+
+    <aside class="ad-slot" data-ad-slot="bottom" aria-label="広告">広告</aside>
+
+    <section class="card" aria-labelledby="related">
+      <h3 id="related" style="margin-top:0">あわせて使う</h3>
+      <p><a href="/jp/">マネー節税ハブ — 無料の節税計算機一覧</a> — 新NISA・ふるさと納税・iDeCo・手取り計算・相続税・贈与税など、2026・2027年の制度の数字を計算できるツールをまとめています。</p>
+      <p><a href="/jp/tools/take-home-pay-2026/">手取り計算 2026 シミュレーター（令和8年分）</a> — 年収・賞与・年齢・都道府県から、社会保険料と税金を引いた手取りを計算。値上げ・税率変更時の家計の確認に。</p>
+      <p><a href="/jp/tools/furusato-tax/">ふるさと納税 控除上限額シミュレーター</a> — 年収と家族構成から、自己負担2,000円で済む寄附の上限を計算。2027年1月1日以降の寄附は特例控除の上限が193万円になります。</p>
+      <p><a href="/jp/guides/furusato-2026-guide/">ふるさと納税 2026 控除上限額の早見表と実例</a> — 年収500万円・700万円・1,000万円の早見表とワンストップ特例の落とし穴5つを解説したガイド。</p>
+      <p><a href="/jp/tools/inheritance-tax-2026/">相続税 2026 計算機</a> · <a href="/jp/tools/gift-tax-2026/">贈与税 2026 計算機</a> · <a href="/jp/tools/ideco-2026/">iDeCo 2026 掛金上限・節税シミュレーター</a></p>
+      <p><a href="/jp/">計算機一覧へ</a> · <a href="/jp/about.html">このサイトについて</a> · <a href="/jp/privacy.html">プライバシーポリシー</a> · <a href="/jp/terms.html">利用規約</a></p>
+    </section>
+  </div>
+</main>
+
+<noscript><p style="max-width:1100px;margin:18px auto;padding:12px 18px;border:1px solid #d7dce5;border-radius:10px;font-size:0.9rem">このCSV変換ツールを使うにはJavaScriptが必要です。ブラウザでJavaScriptを有効にすると、CSVの読み込み・価格変換・ダウンロードがブラウザ内だけで動きます。</p></noscript>
+
+<footer class="site-footer">
+  <div class="inner">
+    <nav aria-label="サイト情報">
+      <a href="/jp/">計算機一覧</a>
+      <a href="/jp/about.html">このサイトについて</a>
+      <a href="/jp/privacy.html">プライバシーポリシー</a>
+      <a href="/jp/terms.html">利用規約</a>
+      <a href="mailto:deathyo3@gmail.com">お問い合わせ</a>
+      <a href="https://neminiss.github.io/en/" hreflang="en" lang="en">English</a>
+      <a href="https://neminiss.github.io/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <p class="disclaimer">このツールは、令和8年法律第102号（2026年12月18日公布）と国税庁「消費税率引下げ特設サイト」・Q&amp;A・リーフレット、内閣官房の公表資料をもとに、飲食料品の消費税率8%→1%（2027年4月1日〜2029年3月31日）および1%→8%（2029年4月1日〜）に伴う税込価格の再計算を目安として提供するものです。個別の税務・会計処理の助言ではなく、実際の申告・請求書・帳簿の処理は税務署・税理士等でご確認ください。変換後のCSVは必ずバックアップを取ってからご利用ください。</p>
+    <p class="disclosure-footer">※ 当サイトは計算結果の目安を提供するもので、特定商品の勧誘・投資助言を行うものではありません。リンク先には広告（アフィリエイトリンク）を含みます。CSVはブラウザ内だけで処理され、サーバーへ送信されません。</p>
+    <p>&copy; 2027 マネー節税ハブ. 計算とCSV処理はブラウザ内で実行されます。</p>
+  </div>
+</footer>
+
+<script id="engine">
+/* SHOHIZEI_CSV_ENGINE_START
+   食料品消費税 8%↔1% 税込価格再計算・CSV変換エンジン（純粋関数のみ・DOM非依存）
+   work/shopify-jp-microapp/app/pricing.py の recalc_price / build_preview / preview_to_csv と同じ数学ロジック。
+   金額は BigInt の有理数（num/den）で扱い、浮動小数点を使わない。 */
+var SHOHIZEI_CSV = (function () {
+  "use strict";
+
+  var DIRECTIONS = {
+    cut: { fromPct: 8, toPct: 1, label: "8% → 1%", period: "2027-04-01〜2029-03-31" },
+    "return": { fromPct: 1, toPct: 8, label: "1% → 8%", period: "2029-04-01〜" }
+  };
+  var ROUNDING_LABELS = { floor: "切捨", half_up: "四捨五入", ceil: "切上" };
+  var MODE_LABELS = { net_keep: "税抜価格を維持", half: "差額を折半" };
+  var STATUS_LABELS = {
+    changed: "変更",
+    unchanged: "変更なし",
+    "skip-empty": "スキップ（空欄）",
+    "skip-invalid": "スキップ（数字でない）",
+    "skip-negative": "スキップ（マイナス）",
+    suspect: "要確認",
+    filtered: "対象外（フィルタ）",
+    blank: "空行"
+  };
+
+  function pow10(n) {
+    var r = 1n;
+    for (var i = 0; i < n; i++) r *= 10n;
+    return r;
+  }
+
+  function toHalfWidth(s) {
+    return String(s == null ? "" : s)
+      .replace(/[０-９．，－＋]/g, function (ch) { return String.fromCharCode(ch.charCodeAt(0) - 0xFEE0); })
+      .replace(/\u3000/g, " ");
+  }
+
+  /* 金額文字列を正確な有理数へ。¥・カンマ・空白・全角数字を許容。
+     戻り値: { ok, empty, negative, invalid, num, den } */
+  function parseMoney(value) {
+    var raw = value == null ? "" : String(value);
+    var s = toHalfWidth(raw).trim();
+    if (s === "") return { ok: false, empty: true, negative: false, invalid: false };
+    s = s.replace(/[¥￥,\s]/g, "");
+    var neg = false;
+    if (s.charAt(0) === "-") { neg = true; s = s.slice(1); }
+    else if (s.charAt(0) === "+") { s = s.slice(1); }
+    if (!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(s)) {
+      return { ok: false, empty: false, negative: neg, invalid: true };
+    }
+    var parts = s.split(".");
+    var intPart = parts[0] || "0";
+    var fracPart = parts[1] || "";
+    var num = BigInt((intPart + fracPart) || "0");
+    var den = pow10(fracPart.length);
+    if (neg) {
+      return { ok: false, empty: false, negative: true, invalid: false, num: -num, den: den };
+    }
+    return { ok: true, empty: false, negative: false, invalid: false, num: num, den: den };
+  }
+
+  /* 0以上の分数 num/den を整数円へ丸める */
+  function roundRational(num, den, rounding) {
+    if (num < 0n) num = -num;
+    if (den <= 0n) throw new Error("denominator must be positive");
+    if (rounding === "floor") return num / den;
+    if (rounding === "ceil") return (num + den - 1n) / den;
+    if (rounding === "half_up") return (2n * num + den) / (2n * den);
+    throw new Error("unknown rounding: " + rounding);
+  }
+
+  /* recalc_price 相当。価格文字列 → { ok, value: BigInt } または { ok:false, error } */
+  function recalcPrice(price, fromPct, toPct, rounding, mode) {
+    var pm = parseMoney(price);
+    if (!pm.ok) {
+      return { ok: false, error: pm.empty ? "empty" : (pm.negative ? "negative" : "invalid") };
+    }
+    if (!(fromPct > 0) || !(toPct >= 0)) return { ok: false, error: "rate" };
+    if (!ROUNDING_LABELS[rounding]) return { ok: false, error: "rounding" };
+    if (!MODE_LABELS[mode]) return { ok: false, error: "mode" };
+    if (pm.num === 0n) return { ok: true, value: 0n };
+    var f = BigInt(fromPct);
+    var t = BigInt(toPct);
+    var num, den;
+    if (mode === "net_keep") {
+      num = pm.num * (100n + t);
+      den = pm.den * (100n + f);
+    } else {
+      /* half: (P + P*(1+t)/(1+f)) / 2 */
+      num = pm.num * (200n + f + t);
+      den = pm.den * 2n * (100n + f);
+    }
+    var out = roundRational(num, den, rounding);
+    if (out < 0n) out = 0n;
+    return { ok: true, value: out };
+  }
+
+  /* 表示用の旧価格: 円未満を四捨五入（pricing.py の ROUND_HALF_UP と同じ） */
+  function toIntYen(price) {
+    var pm = parseMoney(price);
+    if (!pm.ok) return null;
+    if (pm.num === 0n) return 0n;
+    return (2n * pm.num + pm.den) / (2n * pm.den);
+  }
+
+  /* 「すでに変換先税率の疑い」: 変換先税率で割り戻した税抜価格が10円単位の整数になる価格 */
+  function isAlreadyTarget(price, toPct) {
+    var pm = parseMoney(price);
+    if (!pm.ok || pm.num === 0n) return false;
+    var numerator = pm.num * 100n;
+    var den = pm.den * (100n + BigInt(toPct));
+    if (numerator % den !== 0n) return false;
+    var net = numerator / den;
+    return net > 0n && (net % 10n === 0n);
+  }
+
+  function csvCell(v) {
+    var s = v == null ? "" : String(v);
+    if (/[",\r\n]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+    return s;
+  }
+
+  function detectDelimiter(text) {
+    var first = "";
+    var inQ = false;
+    for (var i = 0; i < text.length; i++) {
+      var c = text.charAt(i);
+      if (c === '"') { inQ = !inQ; continue; }
+      if (!inQ && (c === "\n" || c === "\r")) break;
+      if (!inQ) first += c;
+    }
+    var cands = [",", "\t", ";"];
+    var best = ",";
+    var bestN = 0;
+    for (var k = 0; k < cands.length; k++) {
+      var n = first.split(cands[k]).length - 1;
+      if (n > bestN) { bestN = n; best = cands[k]; }
+    }
+    return best;
+  }
+
+  /* RFC4180寄りのCSVパーサ。引用符内のカンマ・改行・""エスケープに対応 */
+  function parseCSV(text, delimiter) {
+    if (text == null) text = "";
+    if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+    var delim = delimiter || detectDelimiter(text);
+    var rows = [], row = [], field = "", inQ = false;
+    var i = 0, n = text.length;
+    while (i < n) {
+      var c = text.charAt(i);
+      if (inQ) {
+        if (c === '"') {
+          if (text.charAt(i + 1) === '"') { field += '"'; i += 2; continue; }
+          inQ = false; i++; continue;
+        }
+        field += c; i++; continue;
+      }
+      if (c === '"' && field === "") { inQ = true; i++; continue; }
+      if (c === delim) { row.push(field); field = ""; i++; continue; }
+      if (c === "\r" || c === "\n") {
+        if (c === "\r" && text.charAt(i + 1) === "\n") i++;
+        row.push(field); field = "";
+        rows.push(row); row = []; i++; continue;
+      }
+      field += c; i++;
+    }
+    if (field !== "" || row.length > 0) { row.push(field); rows.push(row); }
+    while (rows.length && rows[rows.length - 1].length === 1 && rows[rows.length - 1][0] === "") rows.pop();
+    return { rows: rows, delimiter: delim };
+  }
+
+  /* rows配列をCSV文字列へ。先頭にUTF-8 BOM、行区切りはCRLF */
+  function toCsvText(rows, delimiter) {
+    var d = delimiter || ",";
+    var out = rows.map(function (r) {
+      return r.map(function (cell) {
+        var s = cell == null ? "" : String(cell);
+        if (/["\r\n]/.test(s) || s.indexOf(d) >= 0) return '"' + s.replace(/"/g, '""') + '"';
+        return s;
+      }).join(d);
+    }).join("\r\n");
+    return "\uFEFF" + out + "\r\n";
+  }
+
+  function normHeader(h) {
+    return String(h == null ? "" : h).replace(/^\uFEFF/, "").trim().toLowerCase();
+  }
+
+  function findColumn(header, aliases) {
+    var list = header || [];
+    var i, k;
+    for (k = 0; k < aliases.length; k++) {
+      for (i = 0; i < list.length; i++) {
+        if (normHeader(list[i]) === aliases[k]) return i;
+      }
+    }
+    return -1;
+  }
+
+  function detectShopifyColumns(header) {
+    var list = header || [];
+    var priceCol = findColumn(list, ["variant price"]);
+    var compareCol = findColumn(list, ["variant compare at price"]);
+    var nameCol = findColumn(list, ["title", "product title", "商品名", "名称"]);
+    var handleCol = findColumn(list, ["handle"]);
+    var skuCol = findColumn(list, ["variant sku", "sku"]);
+    return {
+      priceCol: priceCol,
+      compareCol: compareCol,
+      nameCol: nameCol,
+      handleCol: handleCol,
+      skuCol: skuCol,
+      ok: priceCol >= 0
+    };
+  }
+
+  /* 1行分の価格セルを評価 */
+  function evalPriceCell(raw, fromPct, toPct, forceSuspect, rounding, mode) {
+    var pm = parseMoney(raw);
+    if (!pm.ok) {
+      return { kind: pm.empty ? "skip-empty" : (pm.negative ? "skip-negative" : "skip-invalid"), raw: raw == null ? "" : String(raw) };
+    }
+    var oldInt = toIntYen(raw);
+    var suspect = fromPct !== toPct && isAlreadyTarget(raw, toPct);
+    if (suspect && !forceSuspect) {
+      return { kind: "suspect", oldInt: oldInt, suspect: true, raw: String(raw) };
+    }
+    var r = recalcPrice(raw, fromPct, toPct, rounding, mode);
+    if (!r.ok) return { kind: "skip-invalid", raw: String(raw) };
+    return {
+      kind: r.value === oldInt ? "unchanged" : "changed",
+      oldInt: oldInt,
+      newInt: r.value,
+      suspect: suspect,
+      raw: String(raw)
+    };
+  }
+
+  /* テーブル全体を処理。
+     options: { fromPct, toPct, rounding, mode, priceCol, compareCol, nameCol, filterCol, filterValue,
+                updateCompareAt, forceSuspect } */
+  function processTable(header, dataRows, options) {
+    var o = options || {};
+    var fromPct = o.fromPct, toPct = o.toPct;
+    var rounding = o.rounding || "floor";
+    var mode = o.mode || "net_keep";
+    var priceCol = o.priceCol;
+    var compareCol = (o.compareCol == null) ? -1 : o.compareCol;
+    var nameCol = (o.nameCol == null) ? -1 : o.nameCol;
+    var filterCol = (o.filterCol == null) ? -1 : o.filterCol;
+    var filterValue = String(o.filterValue == null ? "" : o.filterValue).trim().toLowerCase();
+    var updateCompareAt = o.updateCompareAt !== false;
+    var forceSuspect = !!o.forceSuspect;
+
+    var rows = [];
+    var summary = {
+      totalRows: 0, changed: 0, unchanged: 0, skipped: 0, skipEmpty: 0, skipInvalid: 0, skipNegative: 0,
+      suspect: 0, filtered: 0, blank: 0, cmpChanged: 0, suspectForced: 0,
+      sumOld: 0n, sumNew: 0n, diffTotal: 0n, displayLimit: 200
+    };
+
+    for (var i = 0; i < dataRows.length; i++) {
+      var row = dataRows[i] || [];
+      var rowNumber = i + 2; /* ヘッダーが1行目 */
+      var allBlank = true;
+      for (var j = 0; j < row.length; j++) { if (String(row[j] == null ? "" : row[j]).trim() !== "") { allBlank = false; break; } }
+      if (allBlank && row.length <= 1) { summary.blank++; continue; }
+
+      if (filterCol >= 0 && filterValue !== "") {
+        var fv = toHalfWidth(row[filterCol]).toLowerCase();
+        if (fv.indexOf(filterValue) < 0) { summary.filtered++; continue; }
+      }
+
+      summary.totalRows++;
+      var rawPrice = row[priceCol];
+      var name = "";
+      if (nameCol >= 0 && row[nameCol] != null && String(row[nameCol]).trim() !== "") name = String(row[nameCol]).trim();
+      else name = "行" + rowNumber;
+
+      var ev = evalPriceCell(rawPrice, fromPct, toPct, forceSuspect, rounding, mode);
+      var item = {
+        rowNumber: rowNumber,
+        name: name,
+        status: ev.kind === "skip-empty" || ev.kind === "skip-invalid" || ev.kind === "skip-negative" ? "skip" : ev.kind,
+        statusKey: ev.kind,
+        oldPrice: null,
+        newPrice: null,
+        diff: null,
+        oldCompareAt: null,
+        newCompareAt: null,
+        cmpChanged: false,
+        note: "",
+        outPriceCell: null,
+        outCompareCell: null
+      };
+
+      if (ev.oldInt != null) item.oldPrice = ev.oldInt.toString();
+      if (ev.kind === "changed" || ev.kind === "unchanged") {
+        item.newPrice = ev.newInt.toString();
+        item.diff = (ev.newInt - ev.oldInt).toString();
+        item.outPriceCell = (ev.kind === "changed") ? ev.newInt.toString() : null;
+        if (ev.suspect) { item.note = "すでに" + toPct + "%の可能性（変換済み）"; summary.suspectForced++; }
+        summary.sumOld += ev.oldInt;
+        summary.sumNew += ev.newInt;
+        if (ev.kind === "changed") summary.changed++; else summary.unchanged++;
+      } else if (ev.kind === "suspect") {
+        item.note = "すでに" + toPct + "%の可能性";
+        summary.suspect++;
+      } else if (ev.kind === "skip-empty") {
+        item.note = "価格が空欄";
+        summary.skipped++; summary.skipEmpty++;
+      } else if (ev.kind === "skip-negative") {
+        item.note = "マイナス価格";
+        summary.skipped++; summary.skipNegative++;
+      } else if (ev.kind === "skip-invalid") {
+        item.note = "数字として読めない";
+        summary.skipped++; summary.skipInvalid++;
+      }
+
+      /* 割引前価格（compare-at） */
+      if (compareCol >= 0 && compareCol < row.length) {
+        var rawCmp = row[compareCol];
+        var cmpParsed = parseMoney(rawCmp);
+        if (cmpParsed.ok) {
+          var oldCmpInt = toIntYen(rawCmp);
+          if (oldCmpInt != null && oldCmpInt > 0n) {
+            item.oldCompareAt = oldCmpInt.toString();
+            if (updateCompareAt) {
+              if (ev.kind === "changed" || ev.kind === "unchanged") {
+                var newPriceBig = BigInt(ev.newInt);
+                var cr = recalcPrice(rawCmp, fromPct, toPct, rounding, mode);
+                if (cr.ok) {
+                  var newCmp = cr.value;
+                  var oldPriceBig = ev.oldInt;
+                  if (newCmp <= newPriceBig) {
+                    if (oldCmpInt > oldPriceBig) {
+                      var gap = oldCmpInt - oldPriceBig;
+                      if (gap < 1n) gap = 1n;
+                      newCmp = newPriceBig + gap;
+                    } else {
+                      newCmp = null;
+                    }
+                  }
+                  if (newCmp === null) {
+                    item.newCompareAt = null;
+                    item.cmpChanged = true;
+                    item.outCompareCell = "";
+                    summary.cmpChanged++;
+                  } else {
+                    item.newCompareAt = newCmp.toString();
+                    if (newCmp !== oldCmpInt) {
+                      item.cmpChanged = true;
+                      item.outCompareCell = newCmp.toString();
+                      summary.cmpChanged++;
+                    }
+                  }
+                }
+              }
+            } else {
+              item.newCompareAt = oldCmpInt.toString();
+              item.note = (item.note ? item.note + " · " : "") + "割引前価格は変更しない設定";
+            }
+          }
+        } else if (!cmpParsed.empty) {
+          item.note = (item.note ? item.note + " · " : "") + "割引前価格が数字として読めない";
+        }
+      }
+
+      rows.push(item);
+    }
+
+    summary.diffTotal = summary.sumNew - summary.sumOld;
+    return { rows: rows, summary: summary };
+  }
+
+  /* 変換後CSV: 元の行構成・ヘッダーを保ち、priceCol/compareCol だけ書き換える */
+  function buildConvertedRows(header, dataRows, result, options) {
+    var o = options || {};
+    var priceCol = o.priceCol;
+    var compareCol = (o.compareCol == null) ? -1 : o.compareCol;
+    var out = [header.slice()];
+    for (var i = 0; i < dataRows.length; i++) {
+      var src = (dataRows[i] || []).slice();
+      var width = Math.max(header.length, src.length);
+      while (src.length < width) src.push("");
+      out.push(src);
+    }
+    for (var k = 0; k < result.rows.length; k++) {
+      var r = result.rows[k];
+      var idx = r.rowNumber - 2 + 1; /* out[0] はヘッダー */
+      if (idx < 1 || idx >= out.length) continue;
+      if (r.outPriceCell !== null && priceCol >= 0) out[idx][priceCol] = r.outPriceCell;
+      if (r.outCompareCell !== null && compareCol >= 0) out[idx][compareCol] = r.outCompareCell;
+    }
+    return out;
+  }
+
+  function buildConvertedCSV(header, dataRows, result, options) {
+    var rows = buildConvertedRows(header, dataRows, result, options);
+    return toCsvText(rows, (options && options.delimiter) || ",");
+  }
+
+  function statusLabel(row) {
+    if (row.statusKey === "suspect") return "要確認（すでに変換先税率の疑い）";
+    return STATUS_LABELS[row.statusKey] || row.statusKey;
+  }
+
+  /* 変更レポートCSV（UTF-8 BOM・CRLF・カンマ区切り） */
+  function buildReportCSV(result, options) {
+    var o = options || {};
+    var header = ["行番号", "商品名", "旧価格(税込)", "新価格(税込)", "差額", "旧割引前価格", "新割引前価格", "判定", "備考"];
+    var rows = [header];
+    for (var i = 0; i < result.rows.length; i++) {
+      var r = result.rows[i];
+      var st = r.statusKey === "changed" ? "変更"
+        : r.statusKey === "unchanged" ? "変更なし"
+        : r.statusKey === "suspect" ? "要確認"
+        : r.statusKey === "skip-empty" ? "スキップ(空欄)"
+        : r.statusKey === "skip-invalid" ? "スキップ(数字でない)"
+        : r.statusKey === "skip-negative" ? "スキップ(マイナス)"
+        : r.statusKey || "";
+      rows.push([
+        String(r.rowNumber),
+        r.name || "",
+        r.oldPrice == null ? "" : r.oldPrice,
+        r.newPrice == null ? "" : r.newPrice,
+        r.diff == null ? "" : r.diff,
+        r.oldCompareAt == null ? "" : r.oldCompareAt,
+        r.newCompareAt == null ? "" : r.newCompareAt,
+        st,
+        r.note || ""
+      ]);
+    }
+    return toCsvText(rows, ",");
+  }
+
+  return {
+    DIRECTIONS: DIRECTIONS,
+    ROUNDING_LABELS: ROUNDING_LABELS,
+    MODE_LABELS: MODE_LABELS,
+    STATUS_LABELS: STATUS_LABELS,
+    parseMoney: parseMoney,
+    recalcPrice: recalcPrice,
+    toIntYen: toIntYen,
+    isAlreadyTarget: isAlreadyTarget,
+    roundRational: roundRational,
+    parseCSV: parseCSV,
+    detectDelimiter: detectDelimiter,
+    toCsvText: toCsvText,
+    csvCell: csvCell,
+    detectShopifyColumns: detectShopifyColumns,
+    findColumn: findColumn,
+    processTable: processTable,
+    buildConvertedRows: buildConvertedRows,
+    buildConvertedCSV: buildConvertedCSV,
+    buildReportCSV: buildReportCSV,
+    statusLabel: statusLabel
+  };
+})();
+/* SHOHIZEI_CSV_ENGINE_END */
+if (typeof window !== "undefined") window.SHOHIZEI_CSV = SHOHIZEI_CSV;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var E = window.SHOHIZEI_CSV;
+  function $(id) { return document.getElementById(id); }
+
+  var SAMPLE_CSV = [
+    'Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Variant Barcode',
+    'dashi-pack-30,だしパック 30袋,"かつお節と昆布の合わせだし。保存料・化学調味料不使用。",ヤマト食品,食品・飲料,"だし, 和食, 送料無料",TRUE,内容量,30袋,DASHI-30,180,shopify,24,deny,manual,1080.0,1200.0,TRUE,TRUE,',
+    'shiitake-50,干し椎茸 50g,"国産原木栽培の干し椎茸。戻しやすい薄切りタイプ。",ヤマト食品,食品・飲料,"乾物, 国産",TRUE,内容量,50g,SHII-50,50,shopify,40,deny,manual,432,,TRUE,TRUE,',
+    'shiitake-100,干し椎茸 100g,"国産原木栽培の干し椎茸。戻しやすい薄切りタイプ。",ヤマト食品,食品・飲料,"乾物, 国産",TRUE,内容量,100g,SHII-100,100,shopify,30,deny,manual,810,,TRUE,TRUE,',
+    'honey-300,はちみつ 300g,"国産アカシアはちみつ。非加熱・無添加。",ヤマト食品,食品・飲料,"はちみつ, ギフト",TRUE,内容量,300g,HONEY-300,300,shopify,18,deny,manual,1350,1500,TRUE,TRUE,',
+    'rice-5kg,有機米 5kg,"化学肥料・農薬を使わずに栽培したコシヒカリ。",ヤマト食品,食品・飲料,"お米, 有機",TRUE,内容量,5kg,RICE-5K,5000,shopify,12,deny,manual,5400,,TRUE,TRUE,',
+    'green-tea-756,緑茶ティーバッグ 50包,"静岡茶葉を100%使用したティーバッグ。水出しも可能。",ヤマト食品,食品・飲料,"お茶, 水出し",TRUE,内容量,50包,TEA-50,150,shopify,26,deny,manual,756,,TRUE,TRUE,',
+    'apple-juice-6,りんごジュース 1L×6本,"青森県産ふじりんごを搾ったストレートジュース。",ヤマト食品,食品・飲料,"ジュース, ギフト",TRUE,内容量,1L×6本,JUICE-6,6000,shopify,10,deny,manual,1280,1400,TRUE,TRUE,',
+    'gift-box,ギフト箱 1個,"のし対応の化粧箱です。",ヤマト食品,食品・飲料,ギフト,TRUE,サイズ,1個,BOX-1,200,shopify,50,deny,manual,0,,TRUE,TRUE,',
+    'gift-set-tbd,詰め合わせギフト（価格未定）,"内容量は季節により変わります。",ヤマト食品,食品・飲料,"ギフト, 期間限定",FALSE,内容量,詰め合わせ,GIFT-TBD,800,shopify,0,deny,manual,,,,TRUE,TRUE,'
+  ].join("\r\n") + "\r\n";
+
+  var state = {
+    fileName: "",
+    encoding: "",
+    header: [],
+    rows: [],
+    delimiter: ",",
+    result: null,
+    options: null
+  };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" })[c];
+    });
+  }
+  function yen(numStr) {
+    if (numStr == null || numStr === "") return "—";
+    var neg = numStr.charAt(0) === "-";
+    var digits = (neg ? numStr.slice(1) : numStr).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "−¥" : "¥") + digits;
+  }
+  function signedYen(numStr) {
+    if (numStr == null || numStr === "") return "—";
+    var n = BigInt(numStr);
+    if (n === 0n) return "¥0";
+    var neg = n < 0n;
+    var digits = (neg ? (-n).toString() : n.toString()).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "−¥" : "+¥") + digits;
+  }
+
+  var fileInput = $("fileInput"), dropzone = $("dropzone"), fileStatus = $("fileStatus");
+  var previewBody = $("previewBody"), previewNote = $("previewNote");
+  var btnCsv = $("btnDownloadCsv"), btnReport = $("btnDownloadReport");
+
+  function setStatus(text, cls) {
+    fileStatus.textContent = text;
+    fileStatus.className = "file-status" + (cls ? " " + cls : "");
+  }
+
+  function decodeBuffer(buf) {
+    try {
+      var utf8 = new TextDecoder("utf-8", { fatal: true }).decode(buf);
+      return { text: utf8, encoding: "UTF-8" };
+    } catch (e) {
+      try {
+        var sjis = new TextDecoder("shift_jis").decode(buf);
+        return { text: sjis, encoding: "Shift_JIS" };
+      } catch (e2) {
+        return { text: new TextDecoder("utf-8").decode(buf), encoding: "UTF-8（推定）" };
+      }
+    }
+  }
+
+  function readFile(file) {
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      var dec = decodeBuffer(reader.result);
+      loadText(dec.text, file.name, dec.encoding);
+    };
+    reader.onerror = function () { setStatus("ファイルを読み込めませんでした。", "err"); };
+    reader.readAsArrayBuffer(file);
+  }
+
+  function loadText(text, fileName, encoding) {
+    var parsed = E.parseCSV(text);
+    if (!parsed.rows.length) {
+      setStatus("CSVにデータがありません。", "err");
+      state.header = []; state.rows = []; state.result = null;
+      renderAll();
+      return;
+    }
+    state.fileName = fileName || "input.csv";
+    state.encoding = encoding || "UTF-8";
+    state.delimiter = parsed.delimiter;
+    state.header = parsed.rows[0].map(function (h) { return String(h == null ? "" : h).replace(/^\uFEFF/, ""); });
+    state.rows = parsed.rows.slice(1);
+    if (state.rows.length === 0) {
+      setStatus("ヘッダー行だけが読み込まれました。データ行のあるCSVを選んでください。", "err");
+    } else {
+      setStatus(fileName + " を読み込みました（" + state.rows.length + "行・" + state.header.length + "列・" + (state.encoding) + "・区切り " + (state.delimiter === "\t" ? "タブ" : state.delimiter === ";" ? "セミコロン" : "カンマ") + "）", "ok");
+    }
+    populateGenericColumns();
+    if ($("preset").value === "shopify") {
+      var det = E.detectShopifyColumns(state.header);
+      if (!det.ok && parsed.rows.length) {
+        setStatus(fileName + " を読み込みましたが、Shopifyの「Variant Price」列が見つかりません。プリセットを「汎用EC CSV」にして価格列を選んでください。", "err");
+      }
+    }
+    renderAll();
+  }
+
+  function populateSelect(sel, headers, opts) {
+    var html = "";
+    if (opts.noneLabel != null) html += '<option value="' + opts.noneValue + '"' + (opts.selected === opts.noneValue ? " selected" : "") + '>' + esc(opts.noneLabel) + "</option>";
+    for (var i = 0; i < headers.length; i++) {
+      html += '<option value="' + i + '"' + (String(i) === String(opts.selected) ? " selected" : "") + ">" + (i + 1) + "列目: " + esc(headers[i] || "（無名）") + "</option>";
+    }
+    sel.innerHTML = html;
+  }
+
+  function populateGenericColumns() {
+    var headers = state.header;
+    var prevPrice = $("priceCol").value;
+    var prevCmp = $("compareCol").value;
+    var prevName = $("nameCol").value;
+    var prevFilter = $("filterCol").value;
+    var autoPrice = E.findColumn(headers, ["price", "variant price", "価格", "価格(税込)", "税込価格", "単価", "料金"]);
+    var autoName = E.findColumn(headers, ["title", "name", "商品名", "名称", "品名"]);
+    var autoCmp = E.findColumn(headers, ["compare at price", "variant compare at price", "割引前価格", "定価", "通常価格"]);
+    populateSelect($("priceCol"), headers, { noneLabel: "価格列を選択", noneValue: "", selected: prevPrice !== "" ? prevPrice : String(autoPrice >= 0 ? autoPrice : "") });
+    populateSelect($("compareCol"), headers, { noneLabel: "使わない", noneValue: "-1", selected: prevCmp !== "" ? prevCmp : String(autoCmp >= 0 ? autoCmp : -1) });
+    populateSelect($("nameCol"), headers, { noneLabel: "使わない", noneValue: "-1", selected: prevName !== "" ? prevName : String(autoName >= 0 ? autoName : -1) });
+    populateSelect($("filterCol"), headers, { noneLabel: "絞り込まない", noneValue: "-1", selected: prevFilter !== "" ? prevFilter : "-1" });
+  }
+
+  function currentOptions() {
+    var preset = $("preset").value;
+    var dir = E.DIRECTIONS[$("direction").value] || E.DIRECTIONS.cut;
+    var rounding = $("rounding").value;
+    var mode = $("mode").value;
+    var o = {
+      preset: preset,
+      fromPct: dir.fromPct,
+      toPct: dir.toPct,
+      rounding: rounding,
+      mode: mode,
+      priceCol: -1,
+      compareCol: -1,
+      nameCol: -1,
+      filterCol: -1,
+      filterValue: "",
+      updateCompareAt: $("updateCompareAt").checked,
+      forceSuspect: preset === "shopify" ? $("forceSuspect").checked : $("forceSuspectGeneric").checked,
+      delimiter: state.delimiter
+    };
+    if (preset === "shopify") {
+      var det = E.detectShopifyColumns(state.header);
+      o.priceCol = det.priceCol;
+      o.compareCol = det.compareCol;
+      o.nameCol = det.nameCol;
+      if (det.priceCol < 0) o.invalid = "Variant Price 列が見つかりません";
+    } else {
+      o.priceCol = $("priceCol").value === "" ? -1 : parseInt($("priceCol").value, 10);
+      o.compareCol = parseInt($("compareCol").value, 10);
+      o.nameCol = parseInt($("nameCol").value, 10);
+      o.filterCol = parseInt($("filterCol").value, 10);
+      o.filterValue = $("filterValue").value;
+      if (o.priceCol < 0) o.invalid = "価格列を選択してください";
+    }
+    return o;
+  }
+
+  function renderAll() {
+    var preset = $("preset").value;
+    $("genericFields").classList.toggle("hidden", preset !== "generic");
+    $("shopifyFields").classList.toggle("hidden", preset !== "shopify");
+    $("genericSuspectField").classList.toggle("hidden", preset !== "generic");
+
+    if (!state.header.length || !state.rows.length) {
+      state.result = null;
+      renderSummary(null);
+      renderPreview(null);
+      return;
+    }
+    var o = currentOptions();
+    if (o.invalid) {
+      state.result = null;
+      renderSummary(null);
+      renderPreview(null);
+      $("verdict").className = "verdict warn";
+      $("verdict").textContent = o.invalid + "。CSVのプリセットまたは列の選択を確認してください。";
+      return;
+    }
+    state.options = o;
+    state.result = E.processTable(state.header, state.rows, o);
+    renderSummary(state.result, o);
+    renderPreview(state.result, o);
+    btnCsv.disabled = false;
+    btnReport.disabled = false;
+    $("downloadState").textContent = "2種類ダウンロードできます";
+  }
+
+  function renderSummary(result, o) {
+    if (!result) {
+      $("headlineValue").textContent = state.header.length ? "条件を確認してください" : "CSVを読み込んでください";
+      $("headlineSub").textContent = "変更行数と差額の合計を表示します";
+      ["kpiChanged", "kpiUnchanged", "kpiSkipped", "kpiSuspect"].forEach(function (id) { $(id).textContent = "0"; });
+      $("kpiSkippedN").textContent = "空欄・数字でない・マイナス";
+      $("rowTotal").textContent = "0行";
+      $("sumPrices").textContent = "—";
+      $("sumDiff").textContent = "—";
+      $("cmpChanged").textContent = "0行";
+      $("downloadState").textContent = "CSVを読み込むと有効になります";
+      var v = $("verdict");
+      v.className = "verdict";
+      v.textContent = "CSVを読み込むと、ここに変換の結果と注意点を表示します。";
+      btnCsv.disabled = true;
+      btnReport.disabled = true;
+      return;
+    }
+    var s = result.summary;
+    var dir = E.DIRECTIONS[$("direction").value] || E.DIRECTIONS.cut;
+    $("headlineValue").textContent = s.changed + "行を変換（全" + s.totalRows + "行）";
+    $("headlineSub").textContent = dir.label + "・" + E.ROUNDING_LABELS[o.rounding] + "・" + E.MODE_LABELS[o.mode] + "・差額合計 " + signedYen(s.diffTotal.toString()) + "（税込・行合計）";
+    $("kpiChanged").textContent = s.changed + "行";
+    $("kpiChangedN").textContent = "旧 " + yen(s.sumOld.toString()) + " → 新 " + yen(s.sumNew.toString());
+    $("kpiUnchanged").textContent = s.unchanged + "行";
+    $("kpiSkipped").textContent = s.skipped + "行";
+    $("kpiSkippedN").textContent = "空欄 " + s.skipEmpty + "・数字でない " + s.skipInvalid + "・マイナス " + s.skipNegative;
+    $("kpiSuspect").textContent = s.suspect + "行";
+    $("rowTotal").textContent = s.totalRows + "行" + (s.filtered ? "（フィルタ除外 " + s.filtered + "行）" : "");
+    $("sumPrices").textContent = yen(s.sumOld.toString()) + " → " + yen(s.sumNew.toString());
+    $("sumDiff").textContent = signedYen(s.diffTotal.toString());
+    $("cmpChanged").textContent = s.cmpChanged + "行";
+
+    var v = $("verdict");
+    var msgs = [];
+    var cls = "verdict good";
+    if (s.changed === 0 && s.suspect === 0) {
+      cls = "verdict warn";
+      msgs.push("変更できる価格がありませんでした。変換方向・列の選択・読み込んだCSVを確認してください。");
+    } else {
+      msgs.push("変更 " + s.changed + "行・変更なし " + s.unchanged + "行" + (s.cmpChanged ? "・割引前価格の変更 " + s.cmpChanged + "行" : "") + "。差額合計は " + signedYen(s.diffTotal.toString()) + " です。");
+    }
+    if (s.skipped > 0) { cls = "verdict warn"; msgs.push("スキップ " + s.skipped + "行（空欄 " + s.skipEmpty + "・数字でない " + s.skipInvalid + "・マイナス " + s.skipNegative + "）は変換せず元の値を残します。"); }
+    if (s.suspect > 0) { cls = "verdict warn"; msgs.push("要確認 " + s.suspect + "行は、すでに" + dir.toPct + "%に変換済みの可能性があるため変換していません。変換する場合はチェックを入れてください。"); }
+    if (s.suspectForced > 0) { cls = "verdict warn"; msgs.push("要確認 " + s.suspectForced + "行をチェックにより変換しました。二重変換になっていないか確認してください。"); }
+    if (s.filtered > 0) msgs.push("対象フィルタで " + s.filtered + "行を対象外にしました（元の値のまま出力）。");
+    v.className = cls;
+    v.textContent = msgs.join(" ");
+  }
+
+  function statusChip(r, toPct) {
+    if (r.statusKey === "changed") return '<span class="tag-chip good">変更</span>';
+    if (r.statusKey === "unchanged") return '<span class="tag-chip mute">変更なし</span>' + (r.suspect ? ' <span class="tag-chip warn">' + toPct + '%の疑い→変換</span>' : "");
+    if (r.statusKey === "suspect") return '<span class="tag-chip warn">要確認</span>';
+    if (r.statusKey === "skip-empty") return '<span class="tag-chip bad">スキップ（空欄）</span>';
+    if (r.statusKey === "skip-invalid") return '<span class="tag-chip bad">スキップ（数字でない）</span>';
+    if (r.statusKey === "skip-negative") return '<span class="tag-chip bad">スキップ（マイナス）</span>';
+    return '<span class="tag-chip">' + esc(E.statusLabel(r)) + "</span>";
+  }
+
+  function renderPreview(result, o) {
+    if (!result) {
+      previewBody.innerHTML = '<tr><td colspan="7">CSVを読み込むと、行ごとの変換前後の価格を表示します（表示は先頭200行まで、集計は全行）。</td></tr>';
+      previewNote.textContent = "";
+      return;
+    }
+    var limit = result.summary.displayLimit;
+    var rows = result.rows.slice(0, limit);
+    var html = rows.map(function (r) {
+      var cmp = "—";
+      if (r.oldCompareAt != null) {
+        if (r.newCompareAt != null) cmp = yen(r.oldCompareAt) + " → " + yen(r.newCompareAt);
+        else cmp = yen(r.oldCompareAt) + " → （空欄）";
+      }
+      var diffCls = "";
+      var diffTxt = "—";
+      if (r.diff != null) {
+        diffTxt = signedYen(r.diff);
+        diffCls = r.diff.charAt(0) === "-" ? "tag-bad" : (r.diff === "0" ? "" : "tag-good");
+      }
+      return "<tr>" +
+        '<td class="mono">' + r.rowNumber + "</td>" +
+        "<td>" + esc(r.name) + (r.note ? '<div class="preview-note">' + esc(r.note) + "</div>" : "") + "</td>" +
+        '<td class="num mono">' + yen(r.oldPrice) + "</td>" +
+        '<td class="num mono">' + yen(r.newPrice) + "</td>" +
+        '<td class="num mono ' + diffCls + '">' + diffTxt + "</td>" +
+        '<td class="num mono">' + cmp + "</td>" +
+        "<td>" + statusChip(r, o.toPct) + "</td>" +
+        "</tr>";
+    }).join("");
+    previewBody.innerHTML = html || '<tr><td colspan="7">変換対象の行がありません。</td></tr>';
+    var shown = Math.min(result.rows.length, limit);
+    previewNote.textContent = "全" + result.rows.length + "行中 " + shown + "行を表示" + (result.rows.length > limit ? "（残り " + (result.rows.length - limit) + "行はCSVに含まれます）" : "") + " · 判定は主な価格列（Variant Price / 価格列）に対する結果です。";
+  }
+
+  function downloadText(filename, text) {
+    var blob = new Blob([text], { type: "text/csv;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+  }
+
+  function baseName() {
+    var n = state.fileName || "shohizei-1percent";
+    return n.replace(/\.csv$/i, "").replace(/[\\/:*?"<>|]/g, "_");
+  }
+
+  btnCsv.addEventListener("click", function () {
+    if (!state.result || !state.options) return;
+    var csv = E.buildConvertedCSV(state.header, state.rows, state.result, state.options);
+    downloadText(baseName() + "-shohizei1pct.csv", csv);
+  });
+  btnReport.addEventListener("click", function () {
+    if (!state.result || !state.options) return;
+    var csv = E.buildReportCSV(state.result, state.options);
+    downloadText(baseName() + "-report.csv", csv);
+  });
+
+  dropzone.addEventListener("click", function (e) {
+    if (e.target && e.target.tagName === "INPUT") return;
+    fileInput.click();
+  });
+  dropzone.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInput.click(); }
+  });
+  fileInput.addEventListener("change", function () { if (fileInput.files && fileInput.files[0]) readFile(fileInput.files[0]); fileInput.value = ""; });
+  ["dragenter", "dragover"].forEach(function (ev) {
+    dropzone.addEventListener(ev, function (e) { e.preventDefault(); e.stopPropagation(); dropzone.classList.add("drag"); });
+  });
+  ["dragleave", "drop"].forEach(function (ev) {
+    dropzone.addEventListener(ev, function (e) { e.preventDefault(); e.stopPropagation(); dropzone.classList.remove("drag"); });
+  });
+  dropzone.addEventListener("drop", function (e) {
+    var dt = e.dataTransfer;
+    if (dt && dt.files && dt.files[0]) readFile(dt.files[0]);
+  });
+
+  $("btnSample").addEventListener("click", function () {
+    $("preset").value = "shopify";
+    loadText(SAMPLE_CSV, "sample-shopify-products.csv", "UTF-8（サンプル）");
+  });
+  $("btnReset").addEventListener("click", function () {
+    state.fileName = ""; state.encoding = ""; state.header = []; state.rows = []; state.result = null; state.options = null;
+    $("filterValue").value = "";
+    setStatus("まだCSVが読み込まれていません。サンプルCSVで試せます。", "");
+    renderAll();
+  });
+
+  ["preset", "direction", "rounding", "mode", "updateCompareAt", "forceSuspect", "forceSuspectGeneric", "priceCol", "compareCol", "nameCol", "filterCol", "filterValue"].forEach(function (id) {
+    var el = $(id);
+    if (!el) return;
+    el.addEventListener("change", function () { if (id === "preset") populateGenericColumns(); renderAll(); });
+    if (id === "filterValue") el.addEventListener("input", function () { renderAll(); });
+  });
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

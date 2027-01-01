@@ -6,7 +6,7 @@
 - [루트 허브](https://neminiss.github.io/): 한국어 계산기와 English tools로 가는 목록.
 - [절세ETF허브 — 한국어 계산기 대문](https://neminiss.github.io/jeolse-etf-hub/): 계산기 26종 + 허브 안 계산기 3종.
 - [English tools 대문](https://neminiss.github.io/en/): 글로벌 툴 16종.
-- [日本語 マネー節税ハブ 대문](https://neminiss.github.io/jp/): 일본어 계산기 8종(新NISA·ふるさと納税·iDeCo·医療費控除·手取り計算·住宅ローン控除·贈与税·相続税).
+- [日本語 マネー節税ハブ 대문](https://neminiss.github.io/jp/): 일본어 계산기 9종(新NISA·ふるさと納税·iDeCo·医療費控除·手取り計算·住宅ローン控除·贈与税·相続税·消費税1%CSV).
 - [절세 가이드](https://neminiss.github.io/jeolse-etf-hub/guides/): 한국어 심층 해설 5편.
 - [日本語ガイド](https://neminiss.github.io/jp/guides/): 일본어 가이드 1편.
 
@@ -72,8 +72,9 @@
 - [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/): LTV:CAC, CAC payback in months, break-even customers and Rule of 40 from MRR, margin, churn and CAC, with 2026 SaaS benchmarks.
 - [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/): What Etsy actually keeps per sale in 2026 (listing, transaction, processing, Offsite Ads), profit per order, and the order volume where your own Shopify store becomes cheaper.
 
-## 日本語ツール (8종)
+## 日本語ツール (9종)
 
+- [食料品 消費税1% CSV価格変換ツール 2027｜Shopify対応・ブラウザ完結](https://neminiss.github.io/jp/tools/shohizei-1percent-csv/): 2027年4月1日から2029年3月31日まで飲食料品（酒類を除く）の消費税率が8%→1%になる令和8年法律第102号に合わせ、Shopify商品CSV（Variant Price・Variant Compare At Price自動検出）やECのCSVの税込価格を一括変換。1,080円→1,010円・432円→404円・756円→707円・1,350円→1,262円（切捨）を計算し、端数処理は切捨・四捨五入・切上、価格方式は税抜維持と差額折半、8%→1%と1%→8%の双方向、空欄・非数値・マイナス・すでに変換済みの疑いをレポート。変換後CSVと変更レポートをUTF-8 BOM付きでダウンロードでき、CSVはブラウザ内だけで処理します。
 - [相続税 2026 計算機｜基礎控除・配偶者の税額軽減・法定相続人別早見表](https://neminiss.github.io/jp/tools/inheritance-tax-2026/): 2026年（令和8年）の相続税 計算機。遺産総額と相続人（配偶者・子・父母・兄弟姉妹）から、基礎控除（3,000万円＋600万円×法定相続人の数）、課税遺産総額、法定相続分に按分した速算表（10〜55%）、相続税の総額、配偶者の税額軽減（1億6,000万円または法定相続分まで）、兄弟姉妹の2割加算、生命保険金の非課税500万円×法定相続人、相続人ごとの納付税額と申告期限（死亡日の翌日から10か月）を計算します。遺産1億円・子2人なら配偶者あり315万円・なし770万円（基礎控除4,800万円・4,200万円）。遺産額×法定相続人の構成の早見表つき。
 - [贈与税 2026 計算機｜暦年課税と相続時精算課税（2,500万円）を比較](https://neminiss.github.io/jp/tools/gift-tax-2026/): 2026年（令和8年）の贈与税 計算機。暦年課税は基礎控除110万円と速算表（特例贈与財産用：18歳以上・直系尊属から10〜55%、一般贈与財産用：それ以外10〜55%）、相続時精算課税は年110万円の基礎控除（令和6年1月1日以後の贈与）と累計2,500万円の特別控除・超過分一律20%で、同じ贈与額の税額を並べて比較します。1,000万円の一括贈与は暦年課税（特例税率）177万円・相続時精算課税0円（基礎控除後の890万円を相続財産に加算）。贈与額別早見表、申告期限（翌年2月1日〜3月15日）、生前贈与の加算期間も掲載。
 - [住宅ローン控除 2026 節税シミュレーター｜最大年35万円・13年・省エネ基準](https://neminiss.github.io/jp/tools/housing-loan-deduction-2026/): 2026年（令和8年）入居の住宅ローン控除（住宅借入金等特別控除）シミュレーター。借入額・金利・返済期間と住宅の性能（認定長期優良・低炭素住宅、ZEH水準省エネ住宅、省エネ基準適合住宅、その他）・子育て世帯等の上乗せから、年末残高×0.7%（100円未満切り捨て）の控除額を年ごとに計算。令和8年・令和9年は新築の省エネ基準適合住宅も2,000万円（子育て世帯等3,000万円）・13年・年14万円（同21万円）が対象で、認定住宅は4,500万円（5,000万円）・年31.5万円（35万円）。所得税から引ききれない分は住民税から（課税総所得金額等の5%・最高9.75万円）。2028年以降の改正点と中古住宅の拡充も表示します。

@@ -44,7 +44,7 @@
       "isAccessibleForFree": true,
       "description": "年収・賞与の割合・年齢・都道府県（協会けんぽ令和8年度料率）・扶養家族を入れると、2026年（令和8年分）の社会保険料（健康保険9.85%・子ども・子育て支援金0.23%・介護保険1.62%・厚生年金18.3%・雇用保険0.5%の本人負担分）と、所得税（基礎控除104万円・給与所得控除最低74万円・税率5〜45%×1.021）・住民税（基礎控除43万円・所得割10%・均等割5,000円）を計算し、手取り年額・月額と内訳、年収300万〜1,200万円の早見表を表示します。",
       "featureList": [
-        "令和8年分の給与所得控除（最低74万円）と所得税の基礎控除（104万円・67万円・62万円）を反映",
+        "令和8年分の給与所得控除（最低74万円）と所得税の基礎控除（104万円・67万円・62万円、合計所得2,350万円超は逓減）を反映",
         "2026年度の協会けんぽ健康保険料率（47都道府県、東京都9.85%）と子ども・子育て支援金0.23%（2026年4月分から）",
         "介護保険料1.62%（40〜64歳）・厚生年金18.3%（標準報酬月額65万円上限）・雇用保険0.5%（令和8年度・本人負担）",
         "賞与の割合（年収の0〜30%）を入れて月給と賞与の社会保険料を分けて計算",
@@ -54,7 +54,7 @@
         "JP-05 ショート動画「手取り計算 2026」へのリンク"
       ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
-      "dateModified": "2026-12-25",
+      "dateModified": "2027-01-01",
       "publisher": {
         "@type": "Organization",
         "name": "マネー節税ハブ",
@@ -80,7 +80,7 @@
         {
           "@type": "Question",
           "name": "2026年（令和8年分）の税制改正で手取りはどう変わる？",
-          "acceptedAnswer": { "@type": "Answer", "text": "令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円）に上がり、給与所得控除の最低保障額が65万円から74万円に上がりました（令和8年分・令和9年分に適用）。年収500万円の独身会社員なら所得税が約2.8万円下がります。一方、2026年4月分から子ども・子育て支援金0.23%（本人負担0.115%）が加わり、介護保険料は1.62%（本人0.81%）に上がりました。雇用保険料は令和8年度から本人負担0.5%に下がり、協会けんぽ東京都の健康保険料率は9.91%→9.85%になりました。改正は年末調整（12月）で精算されます。" }
+          "acceptedAnswer": { "@type": "Answer", "text": "令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円、2,350万円超は48万・32万・16万円・0円と逓減）に上がり、給与所得控除の最低保障額が65万円から74万円に上がりました（令和8年分・令和9年分に適用）。年収500万円の独身会社員なら所得税が約2.8万円下がります。一方、2026年4月分から子ども・子育て支援金0.23%（本人負担0.115%）が加わり、介護保険料は1.62%（本人0.81%）に上がりました。雇用保険料は令和8年度から本人負担0.5%に下がり、協会けんぽ東京都の健康保険料率は9.91%→9.85%になりました。改正は年末調整（12月）で精算されます。" }
         },
         {
           "@type": "Question",
@@ -115,7 +115,7 @@
         {
           "@type": "Question",
           "name": "この計算機に含まれていないものは？",
-          "acceptedAnswer": { "@type": "Answer", "text": "健康保険組合の独自料率、住民税の自治体ごとの差（均等割の上乗せなど）、住民税の調整控除の細かな人的控除差（この計算機は基礎5万円・配偶者5万円・一般扶養5万円・特定扶養18万円で概算）、生命保険料控除・iDeCo・住宅ローン控除などのその他の所得控除（入力欄に合計額を入れてください）、源泉徴収票の社会保険料の端数処理、標準報酬月額の等級表による細かな丸め、賞与が3回以上の場合、退職金・事業所得・給与以外の所得は含んでいません。実際の手取りは給与明細・源泉徴収票・住民税決定通知書で確認してください。" }
+          "acceptedAnswer": { "@type": "Answer", "text": "健康保険組合の独自料率、住民税の自治体ごとの差（均等割の上乗せなど）、住民税の調整控除の細かな人的控除差（この計算機は基礎5万円・配偶者5万円・一般扶養5万円・特定扶養18万円の人的控除差に5%を掛け、課税所得200万円超は逓減・下限2,500円・所得割額を上限として計算）、生命保険料控除・iDeCo・住宅ローン控除などのその他の所得控除（入力欄に合計額を入れてください）、源泉徴収票の社会保険料の端数処理、標準報酬月額の等級表による細かな丸め、賞与が3回以上の場合、退職金・事業所得・給与以外の所得は含んでいません。実際の手取りは給与明細・源泉徴収票・住民税決定通知書で確認してください。" }
         }
       ]
     }
@@ -241,7 +241,7 @@
           </div>
         </form>
         <div class="note" style="margin-bottom:0">
-          <p><strong>計算の前提</strong>：会社員（協会けんぽ加入）・給与収入のみ。社会保険料は令和8年度の本人負担分（健康保険は都道府県別協会けんぽ料率の半分、子ども・子育て支援金0.23%の半分、介護保険1.62%の半分、厚生年金18.3%の半分、雇用保険0.5%）。標準報酬月額は月給を1万円単位に切り下げ、厚生年金は65万円・健康保険等は139万円が上限。所得税は令和8年分の給与所得控除（最低74万円）・基礎控除（合計所得489万円以下104万円、655万円以下67万円、2,350万円以下62万円）・税率5〜45%に復興特別所得税2.1%を上乗せ。住民税は所得割10%・基礎控除43万円・調整控除・均等割4,000円＋森林環境税1,000円。社会保険料は2026年度料率を1年分に適用しています。</p>
+          <p><strong>計算の前提</strong>：会社員（協会けんぽ加入）・給与収入のみ。社会保険料は令和8年度の本人負担分（健康保険は都道府県別協会けんぽ料率の半分、子ども・子育て支援金0.23%の半分、介護保険1.62%の半分、厚生年金18.3%の半分、雇用保険0.5%）。標準報酬月額は月給を1万円単位に切り下げ、厚生年金は65万円・健康保険等は139万円が上限。所得税は令和8年分の給与所得控除（最低74万円）・基礎控除（合計所得489万円以下104万円、655万円以下67万円、2,350万円以下62万円、2,350万円超は48万・32万・16万円・0円）・税率5〜45%に復興特別所得税2.1%を上乗せ。住民税は所得割10%・基礎控除43万円（合計所得2,400万円超は29万・15万円・0円）・調整控除（地方税法の逓減式）・均等割4,000円＋森林環境税1,000円。標準報酬月額は月給を1万円単位に切り下げ、健康保険は下限58,000円、厚生年金は下限88,000円を使います。社会保険料は2026年度料率を1年分に適用しています。</p>
         </div>
       </div>
 
@@ -318,7 +318,7 @@
           <tr><td>850万円超</td><td class="num">195万円（上限）</td></tr>
         </tbody>
       </table>
-      <p class="note">所得税の基礎控除は合計所得489万円以下104万円・655万円以下67万円・2,350万円以下62万円（令和8年分、令和8年12月1日施行）。住民税の基礎控除は43万円です。給与所得控除の最低額は65万円→74万円に上がりました（令和8年・9年分）。</p>
+      <p class="note">所得税の基礎控除は合計所得489万円以下104万円・655万円以下67万円・2,350万円以下62万円（令和8年分、令和8年12月1日施行）で、2,350万円超は48万円・32万円・16万円・0円と逓減します。住民税の基礎控除は43万円（合計所得2,400万円超は29万円・15万円・0円）です。給与所得控除の最低額は65万円→74万円に上がりました（令和8年・9年分）。</p>
     </div>
 
     <div class="table-wrap" style="margin-top:18px">
@@ -355,7 +355,7 @@
       <p>賞与の割合が大きいほど毎月の手取りは減りますが、年収が同じなら1年の手取りはほぼ同じです（厚生年金の上限の関係で若干変わります）。40歳になると介護保険料（本人0.81%）で年約3.4万円減ります。配偶者控除・扶養控除は税金だけを下げ、年収500万円・40〜64歳で配偶者と扶養1人なら約6万円の手取り増です。</p>
       <h3>5. 手取りを増やす制度はこちら</h3>
       <p>iDeCoの掛金は全額が所得控除になります（<a href="/jp/tools/ideco-2026/">iDeCo 2026 掛金上限・節税シミュレーター</a>）。ふるさと納税は上限の範囲で寄附すれば自己負担2,000円（<a href="/jp/tools/furusato-tax/">ふるさと納税 控除上限額シミュレーター</a>）。医療費が10万円を超えたら医療費控除（<a href="/jp/tools/medical-deduction-2026/">医療費控除 2026 還付金シミュレーター</a>）。運用益を非課税にするなら新NISA（<a href="/jp/tools/nisa-2026/">新NISA 積立・非課税メリット計算機</a>）を確認してください。</p>
-      <p class="source-note">出典：国税庁「令和8年 源泉所得税の改正のあらまし」「令和8年分 年末調整のしかた」、国税庁タックスアンサー No.1410（給与所得控除）・No.1199（基礎控除）・No.2260（所得税の税率）、協会けんぽ「令和8年度都道府県単位保険料率」「介護保険料率」「子ども・子育て支援金率」、厚生労働省「令和8年度 雇用保険料率」、日本年金機構（厚生年金保険料率18.3%）、総務省・地方税法（住民税）。数字は2026年12月24日確認時点です。</p>
+      <p class="source-note">出典：国税庁「令和8年 源泉所得税の改正のあらまし」「令和8年分 年末調整のしかた」、国税庁タックスアンサー No.1410（給与所得控除）・No.1199（基礎控除）・No.2260（所得税の税率）、協会けんぽ「令和8年度都道府県単位保険料率」「介護保険料率」「子ども・子育て支援金率」、厚生労働省「令和8年度 雇用保険料率」、日本年金機構（厚生年金保険料率18.3%）、総務省・地方税法（住民税）。数字は2027年1月1日確認時点です。</p>
     </div>
 
     <h2>手取り計算 2026 のよくある質問</h2>
@@ -366,7 +366,7 @@
       </details>
       <details>
         <summary>2026年（令和8年分）の税制改正で手取りはどう変わる？</summary>
-        <p>令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円）に上がり、給与所得控除の最低保障額が65万円から74万円に上がりました（令和8年分・令和9年分に適用）。年収500万円の独身会社員なら所得税が約2.8万円下がります。一方、2026年4月分から子ども・子育て支援金0.23%（本人負担0.115%）が加わり、介護保険料は1.62%（本人0.81%）に上がりました。雇用保険料は令和8年度から本人負担0.5%に下がり、協会けんぽ東京都の健康保険料率は9.91%→9.85%になりました。改正は年末調整（12月）で精算されます。</p>
+        <p>令和8年度税制改正で、所得税の基礎控除が合計所得489万円以下104万円（489万超655万以下67万円、655万超2,350万以下62万円、2,350万円超は48万・32万・16万円・0円と逓減）に上がり、給与所得控除の最低保障額が65万円から74万円に上がりました（令和8年分・令和9年分に適用）。年収500万円の独身会社員なら所得税が約2.8万円下がります。一方、2026年4月分から子ども・子育て支援金0.23%（本人負担0.115%）が加わり、介護保険料は1.62%（本人0.81%）に上がりました。雇用保険料は令和8年度から本人負担0.5%に下がり、協会けんぽ東京都の健康保険料率は9.91%→9.85%になりました。改正は年末調整（12月）で精算されます。</p>
       </details>
       <details>
         <summary>社会保険料はどうやって計算していますか？</summary>
@@ -394,7 +394,7 @@
       </details>
       <details>
         <summary>この計算機に含まれていないものは？</summary>
-        <p>健康保険組合の独自料率、住民税の自治体ごとの差（均等割の上乗せなど）、住民税の調整控除の細かな人的控除差（この計算機は基礎5万円・配偶者5万円・一般扶養5万円・特定扶養18万円で概算）、生命保険料控除・iDeCo・住宅ローン控除などのその他の所得控除（入力欄に合計額を入れてください）、源泉徴収票の社会保険料の端数処理、標準報酬月額の等級表による細かな丸め、賞与が3回以上の場合、退職金・事業所得・給与以外の所得は含んでいません。実際の手取りは給与明細・源泉徴収票・住民税決定通知書で確認してください。</p>
+        <p>健康保険組合の独自料率、住民税の自治体ごとの差（均等割の上乗せなど）、住民税の調整控除の細かな人的控除差（この計算機は基礎5万円・配偶者5万円・一般扶養5万円・特定扶養18万円の人的控除差に5%を掛け、課税所得200万円超は逓減・下限2,500円・所得割額を上限として計算）、生命保険料控除・iDeCo・住宅ローン控除などのその他の所得控除（入力欄に合計額を入れてください）、源泉徴収票の社会保険料の端数処理、標準報酬月額の等級表による細かな丸め、賞与が3回以上の場合、退職金・事業所得・給与以外の所得は含んでいません。実際の手取りは給与明細・源泉徴収票・住民税決定通知書で確認してください。</p>
       </details>
     </div>
 
@@ -499,7 +499,10 @@
       { max: 4890000, val: 1040000 },
       { max: 6550000, val: 670000 },
       { max: 23500000, val: 620000 },
-      { max: Infinity, val: 620000 }
+      { max: 24000000, val: 480000 },
+      { max: 24500000, val: 320000 },
+      { max: 25000000, val: 160000 },
+      { max: Infinity, val: 0 }
     ],
     kisoResident: 430000,
     seido: 10000,
@@ -542,16 +545,26 @@
     for (var i = 0; i < RATES.kisoIncome.length; i++) {
       if (totalIncome <= RATES.kisoIncome[i].max) return RATES.kisoIncome[i].val;
     }
-    return RATES.kisoIncome[RATES.kisoIncome.length - 1].val;
+    return 0;
+  }
+
+  /* 令和8年度 住民税の基礎控除（43万円、合計所得2,400万円超は29万・15万・0円と逓減） */
+  function residentBasicDeduction(totalIncome) {
+    if (totalIncome <= 24000000) return RATES.kisoResident;
+    if (totalIncome <= 24500000) return 290000;
+    if (totalIncome <= 25000000) return 150000;
+    return 0;
   }
 
   /* 社会保険料（本人負担分・年額） */
   function socialInsurance(o) {
     var bonus = o.annual * o.bonusPct / 100;
     var monthlyPay = (o.annual - bonus) / 12;
-    var stdMonthly = Math.floor(monthlyPay / 10000) * 10000;
-    if (stdMonthly < 58000) stdMonthly = 58000;
+    var rawMonthly = Math.floor(monthlyPay / 10000) * 10000;
+    /* 健康保険の標準報酬月額は下限 58,000円、厚生年金の標準報酬月額は下限 88,000円 */
+    var stdMonthly = Math.max(rawMonthly, 58000);
     if (stdMonthly > RATES.kenkoMaxMonthly) stdMonthly = RATES.kenkoMaxMonthly;
+    var pensionStdMonthly = Math.max(rawMonthly, 88000);
 
     var bonusFloor = Math.floor(bonus / 1000) * 1000;
     var kenkoBonusBase = Math.min(bonusFloor, RATES.kenkoMaxBonusYear);
@@ -559,7 +572,7 @@
     var nenkinBonusBase = nenkinBonusOnce * 2;
 
     var kenkoBase = stdMonthly * 12 + kenkoBonusBase;
-    var nenkinBase = Math.min(stdMonthly, RATES.nenkinMaxMonthly) * 12 + nenkinBonusBase;
+    var nenkinBase = Math.min(pensionStdMonthly, RATES.nenkinMaxMonthly) * 12 + nenkinBonusBase;
 
     var prefIdx = clamp(Math.round(o.pref), 0, PREFS.length - 1);
     var kenkoRate = PREFS[prefIdx][1] / 100 / 2;
@@ -575,7 +588,7 @@
 
     var total = Math.floor(kenko + shien + kaigo + nenkin + koyo + 1e-6);
     return {
-      bonus: bonus, monthlyPay: monthlyPay, stdMonthly: stdMonthly,
+      bonus: bonus, monthlyPay: monthlyPay, stdMonthly: stdMonthly, pensionStdMonthly: pensionStdMonthly,
       kenko: Math.floor(kenko + 1e-6), shien: Math.floor(shien + 1e-6), kaigo: Math.floor(kaigo + 1e-6),
       nenkin: Math.floor(nenkin + 1e-6), koyo: Math.floor(koyo + 1e-6),
       total: total, prefName: PREFS[prefIdx][0], prefRate: PREFS[prefIdx][1], kenkoRate: kenkoRate
@@ -609,12 +622,17 @@
     var incomeTaxTotal = incomeTaxBase + fukko;
 
     /* 住民税 */
-    var taxableResident = Math.max(0, si - soc.total - RATES.kisoResident - spouseResident - depGenResident - depSpecResident - other);
+    var kisoResident = residentBasicDeduction(si);
+    var taxableResident = Math.max(0, si - soc.total - kisoResident - spouseResident - depGenResident - depSpecResident - other);
     taxableResident = Math.floor(taxableResident);
     var diffHuman = 50000 + (spouseIncome > 0 ? 50000 : 0) + 50000 * o.depGeneral + 180000 * o.depSpecific;
     var adjust;
-    if (si <= 2000000) adjust = Math.floor(Math.min(diffHuman, taxableResident) * 0.05);
-    else adjust = Math.max(2500, Math.floor(diffHuman * 0.05));
+    if (taxableResident <= 2000000) {
+      adjust = Math.floor(Math.min(diffHuman, taxableResident) * 0.05);
+    } else {
+      adjust = Math.max(2500, Math.floor((diffHuman - Math.max(0, taxableResident - 2000000)) * 0.05));
+    }
+    adjust = Math.min(adjust, Math.floor(taxableResident * RATES.shotokuWariRate));
     var shotokuWariRaw = Math.max(0, taxableResident * RATES.shotokuWariRate - adjust);
     var shotokuWari = Math.floor(shotokuWariRaw / 100) * 100;
     var residentTotal = shotokuWari + RATES.kintou;
@@ -627,7 +645,7 @@
       basicDeduction: kiso, spouseDeduction: spouseIncome, depGeneralDeduction: depGenIncome, depSpecificDeduction: depSpecIncome,
       otherDeduction: other, taxableIncome: taxableIncome, bracket: br, incomeTaxBase: incomeTaxBase,
       fukko: fukko, incomeTaxTotal: incomeTaxTotal,
-      residentBasic: RATES.kisoResident, residentSpouse: spouseResident, residentDepGen: depGenResident, residentDepSpec: depSpecResident,
+      residentBasic: kisoResident, residentSpouse: spouseResident, residentDepGen: depGenResident, residentDepSpec: depSpecResident,
       taxableResident: taxableResident, humanDiff: diffHuman, adjust: adjust, shotokuWari: shotokuWari, kintou: RATES.kintou,
       residentTotal: residentTotal, takeHome: takeHome, takeHomeMonthly: takeHomeMonthly,
       netRate: annual > 0 ? takeHome / annual : 0,
@@ -775,6 +793,7 @@
     salaryDeduction: salaryDeduction,
     salaryIncome: salaryIncome,
     basicDeductionIncome: basicDeductionIncome,
+    residentBasicDeduction: residentBasicDeduction,
     socialInsurance: socialInsurance,
     calc: calc,
     readForm: readForm,

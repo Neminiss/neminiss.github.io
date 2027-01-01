@@ -94,4 +94,4 @@
 - [이용약관](https://neminiss.github.io/jeolse-etf-hub/terms.html): 결과의 성격(참고용 추정값)과 책임 범위.
 - [전체 문서(llms-full.txt)](https://neminiss.github.io/llms-full.txt): 계산기별 입력 항목과 자주 묻는 질문·답 전체.
 
-최종 갱신: 2026-12-31 · 문의: deathyo3@gmail.com
+최종 갱신: 2027-01-01 · 문의: deathyo3@gmail.com

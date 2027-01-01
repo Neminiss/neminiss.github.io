@@ -48,31 +48,32 @@
 31. [연금저축 600만 vs IRP 900만 vs ISA 만기 전환 300만 총정리 (2026)](https://neminiss.github.io/jeolse-etf-hub/guides/pension-saving-irp-isa-2026/)
 32. [월배당 ETF 1억 투자, 금융소득 2,000만원·건보료 피부양자 방어 (2026)](https://neminiss.github.io/jeolse-etf-hub/guides/dividend-etf-20m-health-insurance-2026/)
 33. [연봉 3천~1억, 실수령액은 얼마나 달라질까 — 2026·2027 4대보험·퇴직금](https://neminiss.github.io/jeolse-etf-hub/guides/salary-take-home-30m-100m-2026/)
-34. [HDHP vs PPO Calculator 2026–2027](https://neminiss.github.io/en/tools/hdhp-vs-ppo/)
-35. [HSA Calculator 2026–2027](https://neminiss.github.io/en/tools/hsa-2026/)
-36. [US Social Security Calculator 2027](https://neminiss.github.io/en/tools/social-security-2027/)
-37. [Roth IRA Growth & Income Limit Calculator 2026–2027](https://neminiss.github.io/en/tools/roth-ira/)
-38. [401(k) Growth & Employer Match Calculator 2026–2027](https://neminiss.github.io/en/tools/401k-retirement/)
-39. [Mortgage Payment Calculator 2026–2027](https://neminiss.github.io/en/tools/mortgage-payment/)
-40. [Capital Gains Tax Calculator 2026–2027](https://neminiss.github.io/en/tools/capital-gains-tax/)
-41. [Paycheck Calculator 2026–2027](https://neminiss.github.io/en/tools/paycheck-net/)
-42. [Dropshipping Profit Calculator 2026](https://neminiss.github.io/en/tools/dropshipping-profit/)
-43. [Print on Demand Profit Calculator 2026](https://neminiss.github.io/en/tools/pod-cost/)
-44. [Shopify vs WooCommerce Cost Calculator 2026](https://neminiss.github.io/en/tools/store-platform-cost/)
-45. [Payment Processing Fee Calculator 2026](https://neminiss.github.io/en/tools/payment-fees/)
-46. [AI API Token Cost Calculator](https://neminiss.github.io/en/tools/ai-token-cost/)
-47. [1099 & Freelancer Tax Calculator (2026–2027)](https://neminiss.github.io/en/tools/freelance-tax/)
-48. [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/)
-49. [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/)
-50. [相続税 2026 計算機｜基礎控除・配偶者の税額軽減・法定相続人別早見表](https://neminiss.github.io/jp/tools/inheritance-tax-2026/)
-51. [贈与税 2026 計算機｜暦年課税と相続時精算課税（2,500万円）を比較](https://neminiss.github.io/jp/tools/gift-tax-2026/)
-52. [住宅ローン控除 2026 節税シミュレーター｜最大年35万円・13年・省エネ基準](https://neminiss.github.io/jp/tools/housing-loan-deduction-2026/)
-53. [手取り計算 2026 シミュレーター｜令和8年分 給与・賞与・社会保険料](https://neminiss.github.io/jp/tools/take-home-pay-2026/)
-54. [医療費控除 2026 還付金シミュレーター｜10万円の壁・セルフメディケーション比較](https://neminiss.github.io/jp/tools/medical-deduction-2026/)
-55. [iDeCo 2026 掛金上限・節税シミュレーター｜月6.2万円・年22万円の節税](https://neminiss.github.io/jp/tools/ideco-2026/)
-56. [新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円](https://neminiss.github.io/jp/tools/nisa-2026/)
-57. [ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算](https://neminiss.github.io/jp/tools/furusato-tax/)
-58. [ふるさと納税 2026 控除上限額の早見表と実例](https://neminiss.github.io/jp/guides/furusato-2026-guide/)
+34. [2026·2027 양도세·종부세 개편 핵심 정리 — 바뀌는 것과 그대로인 것](https://neminiss.github.io/jeolse-etf-hub/guides/capital-gains-jongbu-reform-2026/)
+35. [HDHP vs PPO Calculator 2026–2027](https://neminiss.github.io/en/tools/hdhp-vs-ppo/)
+36. [HSA Calculator 2026–2027](https://neminiss.github.io/en/tools/hsa-2026/)
+37. [US Social Security Calculator 2027](https://neminiss.github.io/en/tools/social-security-2027/)
+38. [Roth IRA Growth & Income Limit Calculator 2026–2027](https://neminiss.github.io/en/tools/roth-ira/)
+39. [401(k) Growth & Employer Match Calculator 2026–2027](https://neminiss.github.io/en/tools/401k-retirement/)
+40. [Mortgage Payment Calculator 2026–2027](https://neminiss.github.io/en/tools/mortgage-payment/)
+41. [Capital Gains Tax Calculator 2026–2027](https://neminiss.github.io/en/tools/capital-gains-tax/)
+42. [Paycheck Calculator 2026–2027](https://neminiss.github.io/en/tools/paycheck-net/)
+43. [Dropshipping Profit Calculator 2026](https://neminiss.github.io/en/tools/dropshipping-profit/)
+44. [Print on Demand Profit Calculator 2026](https://neminiss.github.io/en/tools/pod-cost/)
+45. [Shopify vs WooCommerce Cost Calculator 2026](https://neminiss.github.io/en/tools/store-platform-cost/)
+46. [Payment Processing Fee Calculator 2026](https://neminiss.github.io/en/tools/payment-fees/)
+47. [AI API Token Cost Calculator](https://neminiss.github.io/en/tools/ai-token-cost/)
+48. [1099 & Freelancer Tax Calculator (2026–2027)](https://neminiss.github.io/en/tools/freelance-tax/)
+49. [SaaS LTV, CAC Payback & ROI Calculator (2026 Benchmarks)](https://neminiss.github.io/en/tools/saas-unit-economics/)
+50. [Etsy Fee & Profit Calculator 2026](https://neminiss.github.io/en/tools/etsy-fees/)
+51. [相続税 2026 計算機｜基礎控除・配偶者の税額軽減・法定相続人別早見表](https://neminiss.github.io/jp/tools/inheritance-tax-2026/)
+52. [贈与税 2026 計算機｜暦年課税と相続時精算課税（2,500万円）を比較](https://neminiss.github.io/jp/tools/gift-tax-2026/)
+53. [住宅ローン控除 2026 節税シミュレーター｜最大年35万円・13年・省エネ基準](https://neminiss.github.io/jp/tools/housing-loan-deduction-2026/)
+54. [手取り計算 2026 シミュレーター｜令和8年分 給与・賞与・社会保険料](https://neminiss.github.io/jp/tools/take-home-pay-2026/)
+55. [医療費控除 2026 還付金シミュレーター｜10万円の壁・セルフメディケーション比較](https://neminiss.github.io/jp/tools/medical-deduction-2026/)
+56. [iDeCo 2026 掛金上限・節税シミュレーター｜月6.2万円・年22万円の節税](https://neminiss.github.io/jp/tools/ideco-2026/)
+57. [新NISA 2026 積立・非課税メリット計算機｜年360万円・生涯1,800万円](https://neminiss.github.io/jp/tools/nisa-2026/)
+58. [ふるさと納税 控除上限額シミュレーター 2026｜年収・家族構成で計算](https://neminiss.github.io/jp/tools/furusato-tax/)
+59. [ふるさと納税 2026 控除上限額の早見表と実例](https://neminiss.github.io/jp/guides/furusato-2026-guide/)
 
 ## 허브 페이지 안 계산기 3종 (한국어)
 
@@ -1160,7 +1161,7 @@ URL: https://neminiss.github.io/jeolse-etf-hub/tools/car-insurance/
 
 보험다모아에서 갱신 계약을 비교 조회하려면 현재 계약 만기가 30일 이내여야 하고, 실제 갱신 계약은 만기 45일 전부터 체결할 수 있습니다. 만기가 두 달 남았는데 결과가 비어 있다면 조회 조건이 맞지 않는 것입니다. 새 요율은 보험시작일 기준으로 적용되므로 만기 일주일 전에 내 보험사 요율 시행일을 확인하세요.
 
-## 한국어 절세 가이드 4편
+## 한국어 절세 가이드 5편
 
 ### 1. 연말정산 환급액, 12월 마지막 주에 더 받는 체크리스트 (2026)
 
@@ -1185,6 +1186,12 @@ URL: https://neminiss.github.io/jeolse-etf-hub/guides/dividend-etf-20m-health-in
 URL: https://neminiss.github.io/jeolse-etf-hub/guides/salary-take-home-30m-100m-2026/
 
 연봉 3,000만·5,000만·7,000만·1억원의 4대보험·근로소득세와 월 실수령액 비교, 2027년 국민연금 5.0%·장기요양 13.90% 인상 영향, 연봉 1억원 5년 근무 퇴직금 세전·세후 계산을 예시 3개와 계산기 기준으로 정리한 가이드.
+
+### 5. 2026·2027 양도세·종부세 개편 핵심 정리 — 바뀌는 것과 그대로인 것
+
+URL: https://neminiss.github.io/jeolse-etf-hub/guides/capital-gains-jongbu-reform-2026/
+
+2026·2027 양도세·종부세 개편을 법률 확정 사항과 시행령 확정 전 사항으로 나눠 정리한 가이드. 조정대상지역 다주택 중과 한시 완화(2027년 +5%p·+10%p, 2029년 +20%p·+30%p 복귀), 장기거주 1주택 기본공제 2,500만원, 종부세 거주 1주택 14억·부부 각 9억 공제, 공정시장가액비율 하한 70%, 예시 3개와 취득 당시 조정대상지역 거주 2년 요건.
 
 ## English tools
 
